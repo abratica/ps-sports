@@ -17,7 +17,12 @@
       "oppRecord": "16–4",
       "time": "4:00 PM",
       "tv": "NBC Sports Boston · NBA TV",
-      "venue": "Frost Bank Center"
+      "venue": "Frost Bank Center",
+      "radio": {
+        "name": "105.7 WROR",
+        "url": "https://wror.com",
+        "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/WRORFMAACIHR.aac"
+      }
     },
     {
       "teamKey": "patriots",
@@ -41,9 +46,8 @@
       "tv": "NESN",
       "venue": "TD Garden",
       "radio": {
-        "name": "105.7 WROR",
-        "url": "https://wror.com",
-        "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/WRORFMAACIHR.aac"
+        "name": "Country 102.5",
+        "url": "https://country1025.com"
       }
     }
   ],
