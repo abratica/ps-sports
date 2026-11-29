@@ -47,7 +47,8 @@
       "venue": "TD Garden",
       "radio": {
         "name": "Country 102.5",
-        "url": "https://country1025.com"
+        "url": "https://country1025.com/listen/",
+        "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/WKLBFMAACIHR.aac"
       }
     }
   ],
