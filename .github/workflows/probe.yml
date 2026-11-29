@@ -14,28 +14,23 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, urllib.request, os
-          H={'User-Agent':'Mozilla/5.0'}
-          def raw(u,extra=None):
-              with urllib.request.urlopen(urllib.request.Request(u, headers={**H,**(extra or {})}), timeout=30) as r: return r.read(), r.headers
-          def get(u): return json.loads(raw(u)[0])
-          os.makedirs('probe/th', exist_ok=True)
-          base='https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/'
-          sb=get(base+'scoreboard?dates=20261108'); json.dump(sb, open('probe/sb_nhl_20261108.json','w'))
-          ev=[e for e in sb['events'] if any(c['team']['abbreviation']=='BOS' for c in e['competitions'][0]['competitors'])][0]
-          s=get(base+'summary?event='+ev['id']); json.dump(s, open('probe/sum_nhl_20261108.json','w'))
-          rep=[]
-          for i,v in enumerate(s.get('videos',[])):
+          os.makedirs('probe', exist_ok=True); rep=[]
+          for m in ['WKLBFM','WKLBFMAAC','WKLBFMAACIHR','WKLBFMAAC_SC','WKLB_FM']:
+              for ext in ('.aac','.mp3',''):
+                  u=f'https://playerservices.streamtheworld.com/api/livestream-redirect/{m}{ext}'
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0'}), timeout=8) as r:
+                          b=r.read(2048); rep.append((u, r.status, r.headers.get('Content-Type'), r.geturl()[:120], len(b)))
+                  except Exception as e: rep.append((u, str(e)[:80]))
+          for u in ['https://country1025.com/listen/','https://country1025.com/listen-live/','https://country1025.com/']:
               try:
-                  b,_=raw(v['thumbnail']); open(f'probe/th/{v["id"]}.jpg','wb').write(b)
-              except Exception as e: rep.append(('thumb',v['id'],str(e)))
-          v=s['videos'][0]; mp4=v['links']['source']['href']
-          for ref in (None,'https://abratica.github.io/'):
-              try:
-                  b,h=raw(mp4,{'Range':'bytes=0-1023',**({'Referer':ref} if ref else {})}); rep.append(('mp4',ref,h.get('Content-Type'),h.get('Content-Range'),h.get('Access-Control-Allow-Origin')))
-              except Exception as e: rep.append(('mp4',ref,str(e)))
-          json.dump(rep, open('probe/report.json','w')); print(rep)
+                  with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0'}), timeout=15) as r:
+                      h=r.read().decode('utf8','ignore'); import re
+                      rep.append((u, r.status, r.geturl(), sorted(set(re.findall(r'https?://[^"\' <>]*(?:stream|\.aac|\.mp3|m3u8|listen)[^"\' <>]*', h)))[:25]))
+              except Exception as e: rep.append((u, str(e)[:80]))
+          json.dump(rep, open('probe/radio.json','w'), indent=1); print(rep)
           PY
       - name: Commit
         run: |
           git config user.name "probe" && git config user.email "probe@users.noreply.github.com"
-          git add probe && git commit -qm "probe nhl clips 2" && git push -q origin HEAD:probe-espn
+          git add probe && git commit -qm "probe radio" && git push -q origin HEAD:probe-espn
