@@ -1,0 +1,665 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Geekie's power-play goal in OT lifts Bruins past Canucks",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 4
+  },
+  "opp": {
+    "abbr": "VAN",
+    "name": "Canucks",
+    "score": 3,
+    "record": "6–21–2"
+  },
+  "result": "W",
+  "record": "16–9–1",
+  "takeaway": "Morgan Geekie one-timed JJ Peterka's feed on the power play 2:47 into overtime after Vancouver tied it with 2:19 left, and Boston won 4–3 to snap a two-game skid. Elias Lindholm left in the first period with a right-arm injury.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "OT"
+    ],
+    "boston": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "opp": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 2, VAN 0",
+        "text": "Pavel Zacha one-timed Geekie's drop pass on the power play at 2:47 for a 1–0 lead. Zacha then sent Peterka in alone and he lifted it over Leevi Merilainen at 8:10, 2–0. Lindholm left late in the period after colliding with Tom Willander along the wall and did not return."
+      },
+      {
+        "label": "2nd period",
+        "score": "BOS 2, VAN 2",
+        "text": "Vancouver scored twice in 57 seconds. Zeev Buium's shot came off the end boards and in off Michael DiPietro's pad at 5:15, and Marco Rossi tipped Brock Boeser's point shot in at 6:12 to tie it 2–2."
+      },
+      {
+        "label": "3rd period",
+        "score": "BOS 3, VAN 3",
+        "text": "James Hagens, back after missing eight games with a back injury, tapped in Tanner Jeannot's wraparound feed at 10:03 for a 3–2 lead. With Merilainen pulled for a 6-on-4, Liam Ohgren scored on a rebound at 17:41 to tie it 3–3."
+      },
+      {
+        "label": "Overtime",
+        "score": "Final: BOS 4, VAN 3",
+        "text": "On the power play, Peterka found Geekie for a one-timer from the left circle at 2:47. Boston went 2-for-4 on the power play; Vancouver went 1-for-7."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/bruins/news/vancouver-canucks-boston-bruins-game-recap-november-29-2026-x4566"
+      },
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nhl/recap/_/gameId/401892824"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Morgan Geekie",
+      "line": "1 G · 1 A · 4 SOG",
+      "note": "Scored the winner and set up Zacha's opening power-play goal."
+    },
+    {
+      "name": "James Hagens",
+      "line": "1 G · 2 SOG · 12:00 TOI",
+      "note": "Scored the go-ahead goal in his first game since Nov. 5."
+    },
+    {
+      "name": "Michael DiPietro",
+      "line": "20 saves on 23 shots · .870",
+      "note": "Held Vancouver to 23 shots, but the tying goal came on a 6-on-4."
+    }
+  ],
+  "oppLine": "Zeev Buium and Marco Rossi each had a goal and an assist, and Leevi Merilainen made 34 saves.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401892824"
+    },
+    "boston": {
+      "name": "Bruins",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Charlie McAvoy",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                3,
+                1,
+                1,
+                "26:20"
+              ]
+            },
+            {
+              "name": "Nikita Zadorov",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                3,
+                1,
+                1,
+                "22:06"
+              ]
+            },
+            {
+              "name": "Pavel Zacha",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                2,
+                1,
+                0,
+                "20:44"
+              ]
+            },
+            {
+              "name": "JJ Peterka",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                5,
+                0,
+                0,
+                "20:40"
+              ]
+            },
+            {
+              "name": "Will Borgen",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                4,
+                1,
+                "20:08"
+              ]
+            },
+            {
+              "name": "Hampus Lindholm",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                0,
+                0,
+                "19:50"
+              ]
+            },
+            {
+              "name": "Fraser Minten",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                0,
+                0,
+                "18:40"
+              ]
+            },
+            {
+              "name": "Morgan Geekie",
+              "values": [
+                1,
+                1,
+                2,
+                "0",
+                4,
+                1,
+                0,
+                "18:38"
+              ]
+            },
+            {
+              "name": "Casey Mittelstadt",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                3,
+                1,
+                0,
+                "17:59"
+              ]
+            },
+            {
+              "name": "Mason Lohrei",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                2,
+                1,
+                1,
+                "16:56"
+              ]
+            },
+            {
+              "name": "Jonathan Aspirot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                2,
+                3,
+                "15:46"
+              ]
+            },
+            {
+              "name": "Marat Khusnutdinov",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                3,
+                0,
+                1,
+                "13:55"
+              ]
+            },
+            {
+              "name": "Tanner Jeannot",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                2,
+                1,
+                1,
+                "12:38"
+              ]
+            },
+            {
+              "name": "Matthew Poitras",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                3,
+                0,
+                2,
+                "12:26"
+              ]
+            },
+            {
+              "name": "James Hagens",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                2,
+                0,
+                0,
+                "12:00"
+              ]
+            },
+            {
+              "name": "Sean Kuraly",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                1,
+                0,
+                "10:50"
+              ]
+            },
+            {
+              "name": "Mark Kastelic",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                0,
+                1,
+                "8:28"
+              ]
+            },
+            {
+              "name": "Elias Lindholm",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                0,
+                "5:37"
+              ]
+            }
+          ],
+          "totals": [
+            4,
+            7,
+            11,
+            "",
+            38,
+            14,
+            12,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Michael DiPietro",
+              "values": [
+                23,
+                20,
+                ".870",
+                "62:47"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Canucks",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Filip Hronek",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                7,
+                2,
+                1,
+                "33:37"
+              ]
+            },
+            {
+              "name": "Zeev Buium",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                1,
+                0,
+                0,
+                "24:25"
+              ]
+            },
+            {
+              "name": "Brock Boeser",
+              "values": [
+                0,
+                1,
+                1,
+                "2",
+                1,
+                1,
+                0,
+                "23:06"
+              ]
+            },
+            {
+              "name": "Marco Rossi",
+              "values": [
+                1,
+                1,
+                2,
+                "2",
+                3,
+                0,
+                0,
+                "22:12"
+              ]
+            },
+            {
+              "name": "Drew O'Connor",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                2,
+                1,
+                1,
+                "19:37"
+              ]
+            },
+            {
+              "name": "Liam Ohgren",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                4,
+                3,
+                1,
+                "19:27"
+              ]
+            },
+            {
+              "name": "Jake DeBrusk",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                1,
+                1,
+                0,
+                "19:18"
+              ]
+            },
+            {
+              "name": "Jonathan Lekkerimaki",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                1,
+                0,
+                "18:25"
+              ]
+            },
+            {
+              "name": "Tom Willander",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                1,
+                0,
+                "18:13"
+              ]
+            },
+            {
+              "name": "Jamie Oleksiak",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                0,
+                0,
+                "17:33"
+              ]
+            },
+            {
+              "name": "Linus Karlsson",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                0,
+                1,
+                "16:04"
+              ]
+            },
+            {
+              "name": "Ty Mueller",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                1,
+                1,
+                "14:58"
+              ]
+            },
+            {
+              "name": "Jacob Quillan",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                1,
+                1,
+                "11:18"
+              ]
+            },
+            {
+              "name": "Paul Cotter",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                3,
+                0,
+                "11:08"
+              ]
+            },
+            {
+              "name": "Luke Schenn",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                0,
+                0,
+                0,
+                "9:29"
+              ]
+            },
+            {
+              "name": "Elias N. Pettersson",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                1,
+                1,
+                "8:11"
+              ]
+            },
+            {
+              "name": "Chase Wouters",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                3,
+                0,
+                "7:51"
+              ]
+            },
+            {
+              "name": "Cole Reinhardt",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                3,
+                0,
+                "6:59"
+              ]
+            }
+          ],
+          "totals": [
+            3,
+            6,
+            9,
+            "",
+            23,
+            22,
+            7,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Leevi Merilainen",
+              "values": [
+                38,
+                34,
+                ".895",
+                "61:48"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-11-29-bruins-van",
+  "date": "2026-11-29"
+}

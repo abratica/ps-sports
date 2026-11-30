@@ -1,6 +1,48 @@
 {
   "games": [
     {
+      "id": "2026-11-29-patriots-lac",
+      "team": "patriots",
+      "date": "2026-11-29",
+      "home": false,
+      "opp": "Chargers",
+      "oppAbbr": "LAC",
+      "bos": 35,
+      "oppScore": 10,
+      "result": "W",
+      "record": "6–5",
+      "headline": "Stevenson's four touchdowns carry Patriots past Chargers",
+      "ot": false
+    },
+    {
+      "id": "2026-11-29-celtics-sa",
+      "team": "celtics",
+      "date": "2026-11-29",
+      "home": false,
+      "opp": "Spurs",
+      "oppAbbr": "SA",
+      "bos": 105,
+      "oppScore": 126,
+      "result": "L",
+      "record": "12–8",
+      "headline": "Wembanyama's 40 and seven blocks bury Celtics",
+      "ot": false
+    },
+    {
+      "id": "2026-11-29-bruins-van",
+      "team": "bruins",
+      "date": "2026-11-29",
+      "home": true,
+      "opp": "Canucks",
+      "oppAbbr": "VAN",
+      "bos": 4,
+      "oppScore": 3,
+      "result": "W",
+      "record": "16–9–1",
+      "headline": "Geekie's power-play goal in OT lifts Bruins past Canucks",
+      "ot": true
+    },
+    {
       "id": "2026-11-27-celtics-atl",
       "team": "celtics",
       "date": "2026-11-27",

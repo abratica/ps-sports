@@ -1,0 +1,555 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Wembanyama's 40 and seven blocks bury Celtics",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 105
+  },
+  "opp": {
+    "abbr": "SA",
+    "name": "Spurs",
+    "score": 126,
+    "record": "17–4"
+  },
+  "result": "L",
+  "record": "12–8",
+  "takeaway": "Victor Wembanyama had 40 points, 10 rebounds and seven blocks, and San Antonio opened the fourth on an 11–2 run to pull away 126–105. Boston has lost six of seven and plays at Dallas tonight.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      28,
+      31,
+      29,
+      17
+    ],
+    "opp": [
+      24,
+      36,
+      34,
+      32
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 28, SA 24",
+        "text": "San Antonio shot 7-for-21 in the quarter, and Boston led 28–24 after one."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "SA 60, BOS 59",
+        "text": "Derrick White's three made it 42–38 Boston before Dylan Harper, Devin Vassell and Carter Bryant hit threes on three straight trips for a 47–42 Spurs lead. Wembanyama's tip dunk, layup and three made it 54–46, and Boston answered with nine of the next 10 points to tie it 55–55. De'Aaron Fox's basket with 4 seconds left put the Spurs up 60–59 at the half."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "SA 94, BOS 88",
+        "text": "Wembanyama scored 11 in the quarter, including a three-point play on a reverse alley-oop dunk while Chris Cenac Jr. grabbed his arm. Jayson Tatum scored 15 in the period to keep Boston within 94–88."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: SA 126, BOS 105",
+        "text": "With Tatum resting, San Antonio opened on an 11–2 run, eight of them from Wembanyama, to lead 105–90 with 8:48 left. Tatum never returned, and it was 113–92 by the 6:19 mark."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nba/recap/_/gameId/401910052"
+      },
+      {
+        "name": "Boston.com",
+        "url": "https://www.boston.com/sports/boston-celtics/2026/11/29/celtics-takeaways-victor-wembanyamas-huge-night-lifts-spurs/"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Jayson Tatum",
+      "line": "23 PTS · 7 REB · 7 AST · 8-18 FG · 1-7 3PT · 5 TO",
+      "note": "Scored 15 in the third to keep Boston close, then sat the entire fourth."
+    },
+    {
+      "name": "Derrick White",
+      "line": "14 PTS · 5 REB · 5 AST · 5-9 FG · 2-3 3PT",
+      "note": "Boston's most efficient scorer, with several finishes over Wembanyama."
+    },
+    {
+      "name": "Paul George",
+      "line": "12 PTS · 4 AST · 4-13 FG · 1-5 3PT · −9",
+      "note": "The Spurs blocked him six times, his second rough game in a row."
+    }
+  ],
+  "oppLine": "Victor Wembanyama had 40 points (13-of-23, 13-of-15 FT), 10 rebounds and 7 blocks; Dylan Harper added 21 and Stephon Castle 17 with 9 assists.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910052"
+    },
+    "boston": {
+      "name": "Celtics",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "rows": [
+            {
+              "name": "Paul George",
+              "values": [
+                26,
+                12,
+                3,
+                4,
+                "4-13",
+                "1-5",
+                "3-4",
+                1,
+                0,
+                3,
+                "-9"
+              ]
+            },
+            {
+              "name": "Jayson Tatum",
+              "values": [
+                31,
+                23,
+                7,
+                7,
+                "8-18",
+                "1-7",
+                "6-6",
+                0,
+                0,
+                5,
+                "-3"
+              ]
+            },
+            {
+              "name": "Neemias Queta",
+              "values": [
+                21,
+                12,
+                6,
+                0,
+                "6-7",
+                "0-0",
+                "0-0",
+                0,
+                0,
+                2,
+                "-23"
+              ]
+            },
+            {
+              "name": "Derrick White",
+              "values": [
+                27,
+                14,
+                5,
+                5,
+                "5-9",
+                "2-3",
+                "2-2",
+                1,
+                0,
+                1,
+                "-12"
+              ]
+            },
+            {
+              "name": "Hugo Gonzalez",
+              "values": [
+                17,
+                0,
+                0,
+                1,
+                "0-4",
+                "0-3",
+                "0-0",
+                1,
+                0,
+                3,
+                "-7"
+              ]
+            },
+            {
+              "name": "Sam Hauser",
+              "values": [
+                27,
+                8,
+                5,
+                1,
+                "3-9",
+                "2-6",
+                "0-0",
+                0,
+                0,
+                0,
+                "-18"
+              ]
+            },
+            {
+              "name": "Payton Pritchard",
+              "values": [
+                27,
+                9,
+                2,
+                9,
+                "3-9",
+                "3-7",
+                "0-0",
+                0,
+                0,
+                1,
+                "-24"
+              ]
+            },
+            {
+              "name": "Baylor Scheierman",
+              "values": [
+                18,
+                10,
+                2,
+                1,
+                "4-8",
+                "2-3",
+                "0-0",
+                1,
+                0,
+                1,
+                "-6"
+              ]
+            },
+            {
+              "name": "Luka Garza",
+              "values": [
+                15,
+                6,
+                0,
+                0,
+                "2-3",
+                "2-3",
+                "0-0",
+                0,
+                0,
+                0,
+                "+6"
+              ]
+            },
+            {
+              "name": "Chris Cenac Jr.",
+              "values": [
+                12,
+                0,
+                5,
+                2,
+                "0-4",
+                "0-2",
+                "0-0",
+                0,
+                0,
+                1,
+                "-4"
+              ]
+            },
+            {
+              "name": "Ron Harper Jr.",
+              "values": [
+                12,
+                5,
+                1,
+                0,
+                "2-4",
+                "0-2",
+                "1-1",
+                0,
+                0,
+                0,
+                "-3"
+              ]
+            },
+            {
+              "name": "Mike Conley",
+              "values": [
+                7,
+                6,
+                1,
+                0,
+                "2-2",
+                "2-2",
+                "0-0",
+                1,
+                0,
+                0,
+                "-2"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            105,
+            37,
+            30,
+            "39-90",
+            "15-43",
+            "12-13",
+            5,
+            0,
+            17,
+            ""
+          ],
+          "starters": 5
+        }
+      ]
+    },
+    "opp": {
+      "name": "Spurs",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "rows": [
+            {
+              "name": "Julian Champagnie",
+              "values": [
+                30,
+                14,
+                10,
+                0,
+                "5-9",
+                "2-6",
+                "2-3",
+                1,
+                0,
+                4,
+                "+23"
+              ]
+            },
+            {
+              "name": "Victor Wembanyama",
+              "values": [
+                31,
+                40,
+                10,
+                3,
+                "13-23",
+                "1-5",
+                "13-15",
+                2,
+                7,
+                1,
+                "+21"
+              ]
+            },
+            {
+              "name": "De'Aaron Fox",
+              "values": [
+                26,
+                2,
+                0,
+                3,
+                "1-4",
+                "0-2",
+                "0-0",
+                0,
+                0,
+                3,
+                "-2"
+              ]
+            },
+            {
+              "name": "Devin Vassell",
+              "values": [
+                23,
+                8,
+                2,
+                3,
+                "2-7",
+                "2-5",
+                "2-2",
+                0,
+                1,
+                0,
+                "+2"
+              ]
+            },
+            {
+              "name": "Stephon Castle",
+              "values": [
+                31,
+                17,
+                4,
+                9,
+                "6-11",
+                "3-6",
+                "2-2",
+                0,
+                1,
+                0,
+                "+8"
+              ]
+            },
+            {
+              "name": "Dylan Harper",
+              "values": [
+                27,
+                21,
+                5,
+                6,
+                "9-15",
+                "3-5",
+                "0-0",
+                1,
+                0,
+                1,
+                "+24"
+              ]
+            },
+            {
+              "name": "Carter Bryant",
+              "values": [
+                25,
+                9,
+                8,
+                3,
+                "3-7",
+                "3-7",
+                "0-0",
+                2,
+                0,
+                1,
+                "+8"
+              ]
+            },
+            {
+              "name": "Keldon Johnson",
+              "values": [
+                21,
+                9,
+                2,
+                1,
+                "3-5",
+                "1-2",
+                "2-2",
+                1,
+                0,
+                2,
+                "+17"
+              ]
+            },
+            {
+              "name": "Luke Kornet",
+              "values": [
+                11,
+                0,
+                1,
+                3,
+                "0-0",
+                "0-0",
+                "0-0",
+                0,
+                0,
+                0,
+                "0"
+              ]
+            },
+            {
+              "name": "Tarris Reed Jr.",
+              "values": [
+                6,
+                0,
+                1,
+                0,
+                "0-1",
+                "0-0",
+                "0-0",
+                0,
+                0,
+                0,
+                "0"
+              ]
+            },
+            {
+              "name": "Harrison Barnes",
+              "values": [
+                5,
+                6,
+                0,
+                1,
+                "2-2",
+                "2-2",
+                "0-0",
+                0,
+                0,
+                0,
+                "+2"
+              ]
+            },
+            {
+              "name": "Jordan McLaughlin",
+              "values": [
+                5,
+                0,
+                1,
+                2,
+                "0-1",
+                "0-1",
+                "0-0",
+                2,
+                0,
+                1,
+                "+2"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            126,
+            44,
+            34,
+            "44-85",
+            "17-41",
+            "21-24",
+            9,
+            9,
+            13,
+            ""
+          ],
+          "starters": 5
+        }
+      ]
+    }
+  },
+  "id": "2026-11-29-celtics-sa",
+  "date": "2026-11-29"
+}

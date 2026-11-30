@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "teams": {
   "celtics": {
    "season": "2026–27",
@@ -1040,7 +1040,7 @@
      "time": "9:00 PM",
      "home": false,
      "opp": "Mammoth",
-     "oppAbbr": "UTAH",
+     "oppAbbr": "UTA",
      "tv": "NESN"
     },
     {
@@ -1417,7 +1417,7 @@
      "home": false,
      "opp": "Chiefs",
      "oppAbbr": "KC",
-     "tv": "ESPN"
+     "tv": "ESPN · ABC"
     },
     {
      "date": "2026-12-27",

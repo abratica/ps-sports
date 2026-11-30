@@ -1,0 +1,560 @@
+{
+  "teamKey": "patriots",
+  "sport": "NFL",
+  "headline": "Stevenson's four touchdowns carry Patriots past Chargers",
+  "home": false,
+  "boston": {
+    "abbr": "NE",
+    "score": 35
+  },
+  "opp": {
+    "abbr": "LAC",
+    "name": "Chargers",
+    "score": 10,
+    "record": "1–10"
+  },
+  "result": "W",
+  "record": "6–5",
+  "takeaway": "Rhamondre Stevenson ran for three touchdowns and caught a fourth as New England scored 28 straight points after falling behind 7–0, snapping a two-game skid. Tommy DeVito went 17-of-22 for 188 yards and two scores.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      0,
+      21,
+      7,
+      7
+    ],
+    "opp": [
+      7,
+      0,
+      3,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "LAC 7, NE 0",
+        "text": "The teams traded punts on their first four possessions before DJ Uiagalelei, making his first career start, led a seven-play, 67-yard drive capped by Omarion Hampton's 4-yard run for a 7–0 Chargers lead. Late in the quarter Elijah Ponder strip-sacked Uiagalelei and Dre'Mont Jones recovered at the Los Angeles 12."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "NE 21, LAC 7",
+        "text": "Stevenson's 6-yard run 4 seconds into the quarter tied it 7–7. Uiagalelei fumbled on the Chargers' next possession, and DeVito hit Stevenson for a 7-yard touchdown and a 14–7 lead. DeVito then found Mack Hollins from 11 yards with 1:46 left to finish an 87-yard drive, 21–7."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "NE 28, LAC 10",
+        "text": "Stevenson went in untouched from 15 yards early in the third, his third touchdown, for a 28–7 lead. Cameron Dicker's 28-yard field goal made it 28–10."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: NE 35, LAC 10",
+        "text": "Stevenson's 2-yard run 5 seconds into the quarter made it 35–10, and Charles Woods intercepted Uiagalelei to seal it. New England went 5-for-5 in the red zone."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nfl/recap/_/gameId/401873093"
+      },
+      {
+        "name": "Patriots.com",
+        "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-blowout-win-over-the-chargers-in-week-12"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Rhamondre Stevenson",
+      "line": "18 car · 109 yds · 3 TD · 4 rec · 31 yds · 1 TD",
+      "note": "His four touchdowns tied the franchise record, joining Randy Moss and Jonas Gray, and were the first four-TD game by a non-quarterback in the NFL this season."
+    },
+    {
+      "name": "Tommy DeVito",
+      "line": "17/22 · 188 yds · 2 TD · 1 INT · sacked 2x",
+      "note": "Efficient in the Patriots' first game without Drake Maye, though Cam Hart picked him off once."
+    },
+    {
+      "name": "Elijah Ponder",
+      "line": "1 sack · 1 forced fumble",
+      "note": "His strip-sack with the Patriots down 7–0 flipped the game and gave him a team-leading 8.5 sacks."
+    }
+  ],
+  "oppLine": "Omarion Hampton ran for 100 yards and a touchdown on 22 carries; DJ Uiagalelei went 15-of-34 for 180 yards with an interception in his first career start.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093"
+    },
+    "boston": {
+      "name": "Patriots",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                "17/22",
+                188,
+                2,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                18,
+                109,
+                3,
+                24
+              ]
+            },
+            {
+              "name": "Corey Kiner",
+              "values": [
+                7,
+                28,
+                0,
+                11
+              ]
+            },
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                2,
+                12,
+                0,
+                12
+              ]
+            },
+            {
+              "name": "Lan Larison",
+              "values": [
+                2,
+                4,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "DeMario Douglas",
+              "values": [
+                1,
+                2,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Behren Morton",
+              "values": [
+                3,
+                -3,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "Eli Raridon",
+              "values": [
+                3,
+                69,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Hunter Henry",
+              "values": [
+                5,
+                38,
+                0,
+                5
+              ]
+            },
+            {
+              "name": "Mack Hollins",
+              "values": [
+                3,
+                32,
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                4,
+                31,
+                1,
+                5
+              ]
+            },
+            {
+              "name": "DeMario Douglas",
+              "values": [
+                2,
+                18,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Kyle Williams",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Kevin Byard",
+              "values": [
+                9,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Christian Elliss",
+              "values": [
+                7,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Christian Gonzalez",
+              "values": [
+                7,
+                0,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Dre'Mont Jones",
+              "values": [
+                7,
+                1,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Robert Spillane",
+              "values": [
+                6,
+                0,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Jaylen Reed",
+              "values": [
+                4,
+                0,
+                0,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Chargers",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "DJ Uiagalelei",
+              "values": [
+                "15/34",
+                180,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Omarion Hampton",
+              "values": [
+                22,
+                100,
+                1,
+                24
+              ]
+            },
+            {
+              "name": "DJ Uiagalelei",
+              "values": [
+                5,
+                25,
+                0,
+                13
+              ]
+            },
+            {
+              "name": "Kimani Vidal",
+              "values": [
+                5,
+                19,
+                0,
+                10
+              ]
+            },
+            {
+              "name": "Derius Davis",
+              "values": [
+                1,
+                -3,
+                0,
+                -3
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "Tre' Harris",
+              "values": [
+                6,
+                57,
+                0,
+                8
+              ]
+            },
+            {
+              "name": "Ladd McConkey",
+              "values": [
+                2,
+                38,
+                0,
+                6
+              ]
+            },
+            {
+              "name": "KeAndre Lambert-Smith",
+              "values": [
+                1,
+                24,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Quentin Johnston",
+              "values": [
+                1,
+                22,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Kimani Vidal",
+              "values": [
+                3,
+                20,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "Omarion Hampton",
+              "values": [
+                2,
+                19,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "David Njoku",
+              "values": [
+                0,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Charlie Kolar",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "name": "Oronde Gadsden",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Del'Shawn Phillips",
+              "values": [
+                9,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Tony Jefferson",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Teair Tart",
+              "values": [
+                4,
+                1,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Marlowe Wax",
+              "values": [
+                4,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Jamaree Caldwell",
+              "values": [
+                4,
+                1,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "RJ Mickens",
+              "values": [
+                3,
+                0,
+                0,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-11-29-patriots-lac",
+  "date": "2026-11-29"
+}
