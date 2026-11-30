@@ -1,4 +1,28 @@
 {
-  "issue": "2026-11-29",
-  "games": {}
+  "issue": "2026-11-30",
+  "games": {
+    "patriots": {
+      "box": "ok",
+      "video_notes": [
+        "feeds: found gSWdSNw_3UE"
+      ],
+      "video": "added gSWdSNw_3UE (New England Patriots)"
+    },
+    "bruins": {
+      "box": "ok",
+      "video_notes": [
+        "feeds: found KcAQrPIaXWg"
+      ],
+      "video": "added KcAQrPIaXWg (Sportsnet)"
+    },
+    "celtics": {
+      "box": "ok",
+      "video_notes": [
+        "feeds: found ONcHNR137To",
+        "search '\"Celtics at Spurs\" full game highlights November 29, 2026': 19 results",
+        "search hit jVzL9SO-Q7Q [NBA]: CELTICS at SPURS | FULL GAME HIGHLIGHTS | November 29, 2026"
+      ],
+      "video": "added jVzL9SO-Q7Q (NBA)"
+    }
+  }
 }

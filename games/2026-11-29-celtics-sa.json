@@ -550,6 +550,14 @@
       ]
     }
   },
+  "videos": [
+    {
+      "id": "jVzL9SO-Q7Q",
+      "title": "Celtics at Spurs: full game highlights",
+      "channel": "NBA",
+      "kind": "full"
+    }
+  ],
   "id": "2026-11-29-celtics-sa",
   "date": "2026-11-29"
 }
