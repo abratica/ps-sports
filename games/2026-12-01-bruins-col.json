@@ -1,0 +1,91 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Avalanche spoil Bergeron's night at the Garden",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 3
+  },
+  "opp": {
+    "abbr": "COL",
+    "name": "Avalanche",
+    "score": 6,
+    "record": "17–7–3"
+  },
+  "result": "L",
+  "record": "16–10–1",
+  "takeaway": "Colorado scored twice in 3:19 of the second period and held on for a 6–3 win on the night Patrice Bergeron's No. 37 was retired. Boston has lost three of four and lost Casey Mittelstadt to a lower-body injury.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      1,
+      1,
+      1
+    ],
+    "opp": [
+      1,
+      2,
+      3
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 1, COL 1",
+        "text": "Gabriel Landeskog tipped Brett Kulak's point shot past Jeremy Swayman 1:14 in. Boston answered on the power play at 9:23: with eight seconds left on Adam Beckman's high-sticking double minor on Sean Kuraly, Mark Kastelic redirected a Charlie McAvoy shot for his first career power-play goal. Casey Mittelstadt left late in the period with a lower-body injury and did not return."
+      },
+      {
+        "label": "2nd period",
+        "score": "COL 3, BOS 2",
+        "text": "With Riley Duran off for holding, Cale Makar scored on the power play at 9:04 for a 2–1 Colorado lead. Nazem Kadri finished Nicolas Roy's backhand pass at 12:23 to make it 3–1. Kuraly pulled Boston within one at 14:04, pushing in the rebound of a Mason Lohrei shot for his first goal of the season."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: COL 6, BOS 3",
+        "text": "Jaden Schwartz scored on a rebound of a Brent Burns shot at 7:04 for a 4–2 lead. JJ Peterka cut it to 4–3 at 9:51, but with Swayman pulled for an extra attacker, Makar (18:23) and T.J. Hughes (19:51) scored into the empty net."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/news/colorado-avalanche-boston-bruins-game-recap-december-1-2026"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/01/sports/bruins-avalanche-patrice-bergeron-nhl-hockey/"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-01-boston-bruins-colorado-avalanche-game-27-recap/"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nhl/recap/_/gameId/401892835"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Jeremy Swayman",
+      "line": "34 SV · 38 SA",
+      "note": "Stopped three breakaways, but Makar's goal came from 39 feet out, and it was his third straight loss."
+    },
+    {
+      "name": "Mark Kastelic",
+      "line": "1 G · 1 A",
+      "note": "His power-play goal tied it in the first, his first on the power play in 314 career games, and the puck went off his skate on Kuraly's goal."
+    },
+    {
+      "name": "Sean Kuraly",
+      "line": "1 G · 1 A",
+      "note": "His first goal of the season made it 3–2 in the second period."
+    }
+  ],
+  "oppLine": "Cale Makar scored twice (one into an empty net), Gabriel Landeskog had a goal and two assists, and Nazem Kadri a goal and an assist; Mackenzie Blackwood made 20 saves.",
+  "id": "2026-12-01-bruins-col",
+  "date": "2026-12-01"
+}
