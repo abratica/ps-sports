@@ -1,9 +1,12 @@
 {
-  "issue": "2026-12-01",
+  "issue": "2026-12-02",
   "games": {
-    "celtics": {
-      "box": "ok",
-      "video": "ok"
+    "bruins": {
+      "box": "not yet: shots don't match goalies: (23, 38) vs (40, 23)",
+      "video_notes": [
+        "feeds: found FRVcRIFCMuc"
+      ],
+      "video": "added FRVcRIFCMuc (Sportsnet)"
     }
   }
 }
