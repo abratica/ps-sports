@@ -1,0 +1,99 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "George and the Celtics hold off the Hornets",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 105
+  },
+  "opp": {
+    "abbr": "CHA",
+    "name": "Hornets",
+    "score": 99,
+    "record": "5–15"
+  },
+  "result": "W",
+  "record": "14–8",
+  "takeaway": "Paul George scored 21, nine in the fourth quarter, and Jayson Tatum's jumper with 31.7 seconds left made it 99–94 as Boston held off Charlotte. It's a second straight win before Saturday's NBA Cup quarterfinal in Detroit.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      23,
+      28,
+      27,
+      27
+    ],
+    "opp": [
+      25,
+      21,
+      26,
+      27
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "CHA 25, BOS 23",
+        "text": "Charlotte crashed the offensive glass early and scored 11 second-chance points in the quarter; Grayson Allen and Coby White hit threes. Boston closed the quarter with a Tatum jumper and a Sam Hauser three to trail by two."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 51, CHA 46",
+        "text": "Derrick White and George hit threes as Boston won the quarter 28–21 to take a five-point lead at halftime. Mike Conley made the 2,000th three of his career. White had 11 points and George 10 at the break."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 78, CHA 72",
+        "text": "Boston opened the half with a 7–0 run capped by a Hauser three off a Payton Pritchard assist. Pritchard, scoreless in the first half, started to heat up, and with Tatum resting for the last four minutes the bench outscored Charlotte by four."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 105, CHA 99",
+        "text": "George scored nine in the quarter, and his spurt gave Boston its first double-digit lead, 94–84, with just under five minutes left. Charlotte cut it to 97–94 on a Grant Williams three, but Tatum's fadeaway made it 99–94 with 31.7 seconds left, and after Williams missed an open three, Tatum hit two free throws."
+      }
+    ],
+    "sources": [
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nba/recap?gameId=401910078"
+      },
+      {
+        "name": "MassLive",
+        "url": "https://sports.yahoo.com/nba/articles/4-takeaways-celtics-beat-hornets-031124327.html"
+      },
+      {
+        "name": "The Boston Report",
+        "url": "https://thebostonreport.com/2026/12/02/celtics-beat-hornets-105-99-george-pritchard-december-2-2026"
+      },
+      {
+        "name": "Celtics On SI",
+        "url": "https://www.si.com/nba/celtics/onsi/payton-pritchard-derrick-white-come-alive-to-beat-hornets-what-the-box-score-won-t-tell-you-01m8x430g67m"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Paul George",
+      "line": "21 PTS · 5 AST · 8-18 FG",
+      "note": "Back from a night off, he scored nine in the fourth, including the spurt that made it 94–84."
+    },
+    {
+      "name": "Derrick White",
+      "line": "18 PTS · 4-8 3PT",
+      "note": "Had 11 by halftime and kept playing after taking a shot to the face that needed a cut man."
+    },
+    {
+      "name": "Jayson Tatum",
+      "line": "17 PTS · 11 REB · 7 AST",
+      "note": "Hit the jumper that made it 99–94 and the clinching free throws, but shot 5-of-18 and 0-for-6 from three."
+    }
+  ],
+  "oppLine": "Coby White scored 25 with four threes; Grant Williams added 13, and Brandon Miller had 12 on 5-of-18 shooting.",
+  "id": "2026-12-02-celtics-cha",
+  "date": "2026-12-02"
+}

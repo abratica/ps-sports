@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-02-celtics-cha",
+      "team": "celtics",
+      "date": "2026-12-02",
+      "home": true,
+      "opp": "Hornets",
+      "oppAbbr": "CHA",
+      "bos": 105,
+      "oppScore": 99,
+      "result": "W",
+      "record": "14–8",
+      "headline": "George and the Celtics hold off the Hornets",
+      "ot": false
+    },
+    {
       "id": "2026-12-01-bruins-col",
       "team": "bruins",
       "date": "2026-12-01",
