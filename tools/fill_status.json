@@ -2,13 +2,8 @@
   "issue": "2026-12-03",
   "games": {
     "celtics": {
-      "box": "added",
-      "video_notes": [
-        "feeds: nothing",
-        "search '\"Hornets at Celtics\" full game highlights December 2, 2026': 20 results",
-        "search hit gn-A0ujyycU [NBA]: HORNETS at CELTICS | FULL GAME HIGHLIGHTS | December 2, 2026"
-      ],
-      "video": "added gn-A0ujyycU (NBA)"
+      "box": "ok",
+      "video": "ok"
     }
   }
 }
