@@ -36,8 +36,10 @@
   const SPORTS_HUB = { name: "98.5 The Sports Hub", url: "https://985thesportshub.com/listen",
     stream: "https://playerservices.streamtheworld.com/api/livestream-redirect/WBZFMAAC.aac" };
   /* Patriots games are left off 98.5's regular web stream (NFL streaming rights), so for the Patriots
-     the bar opens the team's own live stream of the 98.5 broadcast instead of playing in-app. */
-  const PATS_RADIO = { name: "98.5 The Sports Hub", url: "https://www.patriots.com/video/live-98-5-fm-in-game-radio-broadcast" };
+     the bar plays the team's own HLS stream of the 98.5 broadcast (live only during the game), with ↗ opening
+     the Patriots' page as a backup. */
+  const PATS_RADIO = { name: "98.5 The Sports Hub", url: "https://www.patriots.com/video/live-98-5-fm-in-game-radio-broadcast",
+    stream: "https://d9niegl7fwj8t.cloudfront.net/out/v1/c6c57dbb4f6344d28626ad767f0c8150/index.m3u8" };
   const RADIO = { patriots: PATS_RADIO, celtics: SPORTS_HUB, bruins: SPORTS_HUB };
   const CL_PLAY = `<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>`;
   const STAT_ICON = `<svg class="ic-stat" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>`;
@@ -70,7 +72,21 @@
   }
 
   // One audio player for the whole app, so it keeps playing while you move between tabs and recaps.
-  const PLAYER = { audio: null, src: "", state: "idle" };   // state: idle | loading | playing | error
+  const PLAYER = { audio: null, src: "", state: "idle", hls: null };
+  // HLS (.m3u8) streams play natively in Safari/iOS; elsewhere hls.js is loaded the first time one is needed.
+  const isHls = (u) => /\.m3u8(\?|$)/i.test(u);
+  let hlsLoad = null;
+  function loadHls() {
+    if (window.Hls) return Promise.resolve(window.Hls);
+    return hlsLoad || (hlsLoad = new Promise((ok, fail) => {
+      const sc = document.createElement("script");
+      sc.src = "https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js";
+      sc.onload = () => window.Hls ? ok(window.Hls) : fail(new Error("hls.js missing"));
+      sc.onerror = () => { hlsLoad = null; fail(new Error("hls.js failed to load")); };
+      document.head.appendChild(sc);
+    }));
+  }
+  function dropHls() { if (PLAYER.hls) { try { PLAYER.hls.destroy(); } catch { /* ignore */ } PLAYER.hls = null; } }   // state: idle | loading | playing | error
   const LABEL = { idle: "Listen live", loading: "Connecting…", playing: "Live", error: "Couldn't connect · tap to retry" };
   function setListenUI() {
     document.querySelectorAll(".board-listen").forEach((el) => {
@@ -93,10 +109,26 @@
       a.addEventListener("error", () => { if (PLAYER.state !== "idle") setState("error"); });
       PLAYER.audio = a;
     }
+    dropHls();
     PLAYER.src = src;
     setState("loading");
-    PLAYER.audio.src = src;
-    PLAYER.audio.play().catch(() => { if (PLAYER.state !== "idle") setState("error"); });
+    const a = PLAYER.audio;
+    const fail = () => { if (PLAYER.src === src && PLAYER.state !== "idle") setState("error"); };
+    if (isHls(src) && !a.canPlayType("application/vnd.apple.mpegurl")) {
+      loadHls().then((Hls) => {
+        if (PLAYER.src !== src || PLAYER.state === "idle") return;
+        if (!Hls.isSupported()) return fail();
+        const h = new Hls({ lowLatencyMode: false });
+        PLAYER.hls = h;
+        h.on(Hls.Events.ERROR, (_, d) => { if (d && d.fatal) fail(); });
+        h.loadSource(src);
+        h.attachMedia(a);
+        a.play().catch(fail);
+      }).catch(fail);
+    } else {
+      a.src = src;
+      a.play().catch(fail);
+    }
     if ("mediaSession" in navigator) {
       try {
         navigator.mediaSession.metadata = new MediaMetadata({ title, artist: station, album: "PS Sports",
@@ -110,6 +142,7 @@
   function stopStream() {
     if (!PLAYER.audio) return;
     setState("idle");   // set first, so the error fired by clearing the source is ignored
+    dropHls();
     PLAYER.audio.pause();
     PLAYER.audio.removeAttribute("src");   // drop the buffer so pressing play again rejoins the live broadcast
     PLAYER.audio.load();
