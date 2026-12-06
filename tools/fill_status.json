@@ -2,18 +2,12 @@
   "issue": "2026-12-06",
   "games": {
     "celtics": {
-      "box": "added",
-      "video_notes": [
-        "feeds: found SX6K9DxiW2M"
-      ],
-      "video": "added SX6K9DxiW2M (NBA)"
+      "box": "ok",
+      "video": "ok"
     },
     "bruins": {
       "box": "not yet: shots don't match goalies: (21, 31) vs (31, 20)",
-      "video_notes": [
-        "feeds: found 6Zs_x9oFwNQ"
-      ],
-      "video": "added 6Zs_x9oFwNQ (Sportsnet)"
+      "video": "ok"
     }
   }
 }
