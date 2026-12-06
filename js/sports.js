@@ -35,7 +35,10 @@
      games overlap and one moves to WZLX); without a stream, the bar just opens that page. */
   const SPORTS_HUB = { name: "98.5 The Sports Hub", url: "https://985thesportshub.com/listen",
     stream: "https://playerservices.streamtheworld.com/api/livestream-redirect/WBZFMAAC.aac" };
-  const RADIO = { patriots: SPORTS_HUB, celtics: SPORTS_HUB, bruins: SPORTS_HUB };
+  /* Patriots games are left off 98.5's regular web stream (NFL streaming rights), so for the Patriots
+     the bar opens the team's own live stream of the 98.5 broadcast instead of playing in-app. */
+  const PATS_RADIO = { name: "98.5 The Sports Hub", url: "https://www.patriots.com/video/live-98-5-fm-in-game-radio-broadcast" };
+  const RADIO = { patriots: PATS_RADIO, celtics: SPORTS_HUB, bruins: SPORTS_HUB };
   const CL_PLAY = `<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>`;
   const STAT_ICON = `<svg class="ic-stat" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>`;
   const RADIO_ICON = `<svg class="ic-radio" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 8l10-4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="15.5" cy="14" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6.5 12.5h4M6.5 15.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
