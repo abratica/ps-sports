@@ -1,0 +1,99 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Celtics storm back to reach their first NBA Cup semifinal",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 117
+  },
+  "opp": {
+    "abbr": "DET",
+    "name": "Pistons",
+    "score": 103,
+    "record": "14–8"
+  },
+  "result": "W",
+  "record": "15–8",
+  "takeaway": "Down 59–51 at halftime, Boston won the third quarter 38–23, capped by Payton Pritchard's buzzer-beater, and beat short-handed Detroit behind Jayson Tatum's 27. It's the Celtics' first NBA Cup semifinal, Tuesday at Atlanta.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      25,
+      26,
+      38,
+      28
+    ],
+    "opp": [
+      28,
+      31,
+      23,
+      21
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "DET 28, BOS 25",
+        "text": "Tatum came out firing with 12 points on 5-of-8 shooting, but Daniss Jenkins answered with eight on 3-of-3 and Detroit, without Cade Cunningham and Jalen Duren, led after one."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "DET 59, BOS 51",
+        "text": "Detroit made 8 of 14 threes in the half to Boston's 5 of 16, and Jenkins went into the break with 16 points on 6-of-6 shooting. Jordan Walsh had 11 and Pritchard 10 to keep Boston within eight."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 89, DET 82",
+        "text": "Neemias Queta's three-point play with 4:18 left gave Boston a 75–74 lead, and after Detroit went back in front, the Celtics closed the quarter on a 12–3 run capped by Pritchard's buzzer-beater. The Pistons lost Javonte Green (left groin tightness) and Paul Reed, who landed on Paul George's foot."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 117, DET 103",
+        "text": "Boston led 100–86 with under nine minutes left and 109–100 with 3:33 to go, then closed it out. Paul George had words with a courtside fan, who was escorted out of the arena."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://sports.yahoo.com/nba/articles/tatum-pritchard-lead-celtics-past-065631303.html"
+      },
+      {
+        "name": "NBA.com",
+        "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
+      },
+      {
+        "name": "Detroit Free Press",
+        "url": "https://sports.yahoo.com/nba/articles/celtics-oust-injury-riddled-pistons-032525610.html"
+      },
+      {
+        "name": "The Bay Area Brief",
+        "url": "https://thebayareabrief.com/articles/celtics-117-103-pistons-nba-cup-quarterfinals-tatum-dec-5-2026"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Jayson Tatum",
+      "line": "27 PTS · 6 REB · 6 AST · 3 BLK · 10-20 FG · 4-6 3PT",
+      "note": "Scored 12 in the first quarter to keep Boston close and added three blocks."
+    },
+    {
+      "name": "Payton Pritchard",
+      "line": "23 PTS · 11-18 FG",
+      "note": "Came off the bench and hit the buzzer-beater that put Boston up 89–82 after three."
+    },
+    {
+      "name": "Jordan Walsh",
+      "line": "17 PTS · 7-9 FG · 3-3 3PT",
+      "note": "Had 11 in the first half, when Boston's other shooters were cold from three."
+    }
+  ],
+  "oppLine": "Daniss Jenkins scored 22 (16 in the first half on 6-of-6 shooting), Isaiah Joe had 21 with five threes, and Ausar Thompson had a triple-double: 18 points, 13 rebounds and 10 assists.",
+  "id": "2026-12-05-celtics-det",
+  "date": "2026-12-05"
+}

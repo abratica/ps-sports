@@ -1,0 +1,87 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Pastrnak returns and Geekie scores twice in a 6–3 win",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 6
+  },
+  "opp": {
+    "abbr": "DET",
+    "name": "Red Wings",
+    "score": 3,
+    "record": "10–16–3"
+  },
+  "result": "W",
+  "record": "17–10–1",
+  "takeaway": "David Pastrnak came back from injury to set up Casey Mittelstadt's go-ahead goal, Morgan Geekie scored twice and Boston beat Detroit 6–3. The win closed a six-game homestand at 3–3–0 before a trip to Florida.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      2,
+      2,
+      2
+    ],
+    "opp": [
+      1,
+      0,
+      2
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 2, DET 1",
+        "text": "Andrew Copp put Detroit ahead on the power play at 6:48, poking the puck through Jeremy Swayman. James Hagens tied it 1–1 on a power play at 10:35 after JJ Peterka won the puck on the boards, and at 15:49 Pastrnak picked off a pass and fed Mittelstadt on a two-on-one for a five-hole goal and a 2–1 lead."
+      },
+      {
+        "label": "2nd period",
+        "score": "BOS 4, DET 1",
+        "text": "Geekie made it 3–1 at 4:04, set up by Peterka and Fraser Minten. Mason Lohrei scored from the high slot at 10:49, seconds after a power play ended, for his first goal since Halloween and a 4–1 lead."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: BOS 6, DET 3",
+        "text": "Geekie's second goal at 2:12 made it 5–1. Detroit scored twice within 1:19, from Keegan Kolesar and then Copp off Hagens, to get within 5–3 and force a Boston timeout. Minten sealed it with an empty-netter at 18:27."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/bruins/news/bruins-close-out-homestand-with-6-3-win-over-red-wings"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-05-boston-bruins-detroit-red-wings-game-28-recap/"
+      },
+      {
+        "name": "Boston.com",
+        "url": "https://www.boston.com/sports/boston-bruins/2026/12/05/boston-bruins-takeaways-win-detroit-red-wings-pastrnak-minten-tolle/"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Morgan Geekie",
+      "line": "2 G · 1 A",
+      "note": "Scored twice in his first extended game on a line with Peterka and Minten."
+    },
+    {
+      "name": "JJ Peterka",
+      "line": "3 A",
+      "note": "Set up Hagens' tying power-play goal and Geekie's first, stretching his point streak to four games."
+    },
+    {
+      "name": "Jeremy Swayman",
+      "line": "28 SV · 31 SA",
+      "note": "His 12th win, and his first since Nov. 21, though Detroit got two quick ones late."
+    }
+  ],
+  "oppLine": "Andrew Copp scored twice, once on the power play, and Keegan Kolesar added a goal; John Gibson allowed five goals before the empty-netter.",
+  "id": "2026-12-05-bruins-det",
+  "date": "2026-12-05"
+}

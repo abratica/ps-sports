@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "teams": {
   "celtics": {
    "season": "2026–27",
@@ -188,6 +188,15 @@
      "oppAbbr": "DET",
      "tv": "Prime Video",
      "note": "NBA Cup quarterfinal"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "7:00 PM",
+     "home": false,
+     "opp": "Hawks",
+     "oppAbbr": "ATL",
+     "tv": "Prime Video",
+     "note": "NBA Cup semifinal"
     },
     {
      "date": "2026-12-13",
