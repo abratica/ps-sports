@@ -1,12 +1,8 @@
 {
-  "issue": "2026-12-06",
+  "issue": "2026-12-07",
   "games": {
-    "celtics": {
+    "patriots": {
       "box": "ok",
-      "video": "ok"
-    },
-    "bruins": {
-      "box": "not yet: shots don't match goalies: (21, 31) vs (31, 20)",
       "video": "ok"
     }
   }
