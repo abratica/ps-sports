@@ -72,7 +72,7 @@
   }
 
   // One audio player for the whole app, so it keeps playing while you move between tabs and recaps.
-  const PLAYER = { audio: null, src: "", state: "idle", hls: null };
+  const PLAYER = { audio: null, src: "", state: "idle", hls: null, want: null, retries: 0, switching: false };
   // HLS (.m3u8) streams play natively in Safari/iOS; elsewhere hls.js is loaded the first time one is needed.
   const isHls = (u) => /\.m3u8(\?|$)/i.test(u);
   let hlsLoad = null;
@@ -99,21 +99,54 @@
       if (b) b.setAttribute("aria-pressed", String(st === "playing"));
     });
   }
-  function setState(st) { PLAYER.state = st; setListenUI(); }
-  function playStream(src, title, station) {
+  function setState(st) {
+    PLAYER.state = st; setListenUI();
+    if ("mediaSession" in navigator) {
+      try { navigator.mediaSession.playbackState = st === "idle" ? "none" : st === "error" ? "paused" : "playing"; } catch { /* ignore */ }
+    }
+  }
+  /* Keep listening when the app is in the background: if the phone pauses or drops the stream (switching
+     apps, locking the screen, a network change), reconnect on its own a few times, and again as soon as the
+     app comes back to the front. Only the Listen/pause button or the lock-screen pause stops it for good. */
+  let retryTimer = null;
+  function reconnect() {
+    if (PLAYER.state === "idle" || !PLAYER.want || retryTimer) return;
+    if (PLAYER.retries >= 6) { setState("error"); return; }
+    const wait = 1500 * 2 ** PLAYER.retries++;
+    setState("loading");
+    retryTimer = setTimeout(() => {
+      retryTimer = null;
+      if (PLAYER.state !== "idle" && PLAYER.want) playStream(PLAYER.want.src, PLAYER.want.title, PLAYER.want.station, true);
+    }, wait);
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden || PLAYER.state === "idle" || !PLAYER.want || !PLAYER.audio) return;
+    if (PLAYER.audio.paused || PLAYER.state === "error") {
+      PLAYER.retries = 0;
+      if (retryTimer) { clearTimeout(retryTimer); retryTimer = null; }
+      playStream(PLAYER.want.src, PLAYER.want.title, PLAYER.want.station, true);
+    }
+  });
+  function playStream(src, title, station, isRetry) {
     if (!PLAYER.audio) {
       const a = new Audio();
       a.preload = "none";
-      a.addEventListener("playing", () => setState("playing"));
+      a.setAttribute("playsinline", "");
+      a.addEventListener("playing", () => { PLAYER.retries = 0; setState("playing"); });
       a.addEventListener("waiting", () => { if (PLAYER.state === "playing") setState("loading"); });
-      a.addEventListener("error", () => { if (PLAYER.state !== "idle") setState("error"); });
+      a.addEventListener("error", () => { if (PLAYER.state !== "idle" && !PLAYER.switching) reconnect(); });
+      a.addEventListener("ended", () => { if (PLAYER.state !== "idle") reconnect(); });
+      a.addEventListener("pause", () => { if (PLAYER.state === "playing") reconnect(); });   // paused by the phone, not by us
       PLAYER.audio = a;
     }
+    if (!isRetry) PLAYER.retries = 0;
+    PLAYER.want = { src, title, station };
+    PLAYER.switching = true;
     dropHls();
     PLAYER.src = src;
     setState("loading");
     const a = PLAYER.audio;
-    const fail = () => { if (PLAYER.src === src && PLAYER.state !== "idle") setState("error"); };
+    const fail = () => { if (PLAYER.src === src && PLAYER.state !== "idle") reconnect(); };
     if (isHls(src) && !a.canPlayType("application/vnd.apple.mpegurl")) {
       loadHls().then((Hls) => {
         if (PLAYER.src !== src || PLAYER.state === "idle") return;
@@ -123,10 +156,12 @@
         h.on(Hls.Events.ERROR, (_, d) => { if (d && d.fatal) fail(); });
         h.loadSource(src);
         h.attachMedia(a);
+        PLAYER.switching = false;
         a.play().catch(fail);
-      }).catch(fail);
+      }).catch(() => { PLAYER.switching = false; fail(); });
     } else {
       a.src = src;
+      PLAYER.switching = false;
       a.play().catch(fail);
     }
     if ("mediaSession" in navigator) {
@@ -142,6 +177,8 @@
   function stopStream() {
     if (!PLAYER.audio) return;
     setState("idle");   // set first, so the error fired by clearing the source is ignored
+    PLAYER.want = null;
+    if (retryTimer) { clearTimeout(retryTimer); retryTimer = null; }
     dropHls();
     PLAYER.audio.pause();
     PLAYER.audio.removeAttribute("src");   // drop the buffer so pressing play again rejoins the live broadcast
@@ -151,7 +188,7 @@
     const b = e.target.closest("button.bl-play");
     if (!b) return;
     const src = b.closest(".board-listen").dataset.stream;
-    if (PLAYER.src === src && (PLAYER.state === "playing" || PLAYER.state === "loading")) stopStream();
+    if (PLAYER.src === src && PLAYER.state !== "idle" && PLAYER.state !== "error") stopStream();
     else playStream(src, b.dataset.title, b.dataset.station);
   });
 
