@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-06-patriots-buf",
+      "team": "patriots",
+      "date": "2026-12-06",
+      "home": true,
+      "opp": "Bills",
+      "oppAbbr": "BUF",
+      "bos": 26,
+      "oppScore": 24,
+      "result": "W",
+      "record": "7–5",
+      "headline": "Patriots stuff Allen at the goal line to sweep the Bills",
+      "ot": false
+    },
+    {
       "id": "2026-12-05-celtics-det",
       "team": "celtics",
       "date": "2026-12-05",

@@ -1,0 +1,554 @@
+{
+  "teamKey": "patriots",
+  "sport": "NFL",
+  "headline": "Patriots stuff Allen at the goal line to sweep the Bills",
+  "home": true,
+  "boston": {
+    "abbr": "NE",
+    "score": 26
+  },
+  "opp": {
+    "abbr": "BUF",
+    "name": "Bills",
+    "score": 24,
+    "record": "10–2"
+  },
+  "result": "W",
+  "record": "7–5",
+  "takeaway": "New England stopped Josh Allen on third- and fourth-down sneaks at the goal line with under two minutes left to hold on 26–24, after Tommy DeVito's two touchdowns and four Andy Borregales field goals. It's the Patriots' first sweep of Buffalo since 2019.",
+  "videos": [
+    {
+      "id": "0G8aLm2bOV0",
+      "title": "Bills at Patriots: game highlights",
+      "channel": "New England Patriots",
+      "kind": "full"
+    }
+  ],
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      7,
+      13,
+      3,
+      3
+    ],
+    "opp": [
+      7,
+      3,
+      7,
+      7
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "NE 7, BUF 7",
+        "text": "Eli Raridon's 60-yard catch was first ruled down at the 1, and he was credited with a 1-yard touchdown from Tommy DeVito for a 7–0 lead. Buffalo answered 94 seconds later when Khalil Shakir took a third-down pass 61 yards for a touchdown after Kevin Byard took a bad angle."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "NE 20, BUF 10",
+        "text": "After Buffalo was flagged for roughing the passer and pass interference, DeVito hit Hunter Henry for a 25-yard touchdown and a 14–7 lead. A touchdown pass to Romeo Doubs was wiped out, so Andy Borregales kicked a 30-yarder for 17–7, and after Marcus Jones intercepted Allen and returned it 30 yards to the Bills' 17, Borregales made it 20–7. Tyler Bass hit a 49-yarder with 30 seconds left."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "NE 23, BUF 17",
+        "text": "DeVito converted a fourth-and-3 with an 8-yard pass to Henry, and Borregales made a 54-yard field goal for 23–10. Jones intercepted Allen again, but a roughing-the-passer penalty on Cory Durden wiped it out, and Jones briefly went to the medical tent. Allen then hit Dalton Kincaid for a 7-yard touchdown to make it 23–17."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: NE 26, BUF 24",
+        "text": "James Cook's 5-yard run capped a 10-play, 82-yard drive and gave Buffalo a 24–23 lead with 11:27 left. Lan Larison's 43-yard kickoff return and DeVito's 16-yard scramble on fourth-and-3 set up Borregales' 41-yarder for a 26–24 lead with 7:13 to go. Two straight too-many-men penalties gave Buffalo third-and-goal at the 1, but Allen was stopped on third and fourth down, and Stevenson's 52-yard run sealed it."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nfl/recap?gameId=401873105"
+      },
+      {
+        "name": "Boston.com",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/06/new-england-patriots-bills-score-update-takeaways-highlights-nfl-football/"
+      },
+      {
+        "name": "Patriots.com",
+        "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-upset-win-over-the-bills-in-week-13"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Tommy DeVito",
+      "line": "19/25 · 265 YDS · 2 TD · 0 INT · 31 rush YDS",
+      "note": "Improved to 2–0 as the starter and kept the winning drive alive with a fourth-down scramble, though he was sacked six times."
+    },
+    {
+      "name": "Andy Borregales",
+      "line": "4/4 FG · long 54 · 2/2 XP · 14 PTS",
+      "note": "Scored all of New England's second-half points, including the 41-yarder that won it."
+    },
+    {
+      "name": "Christian Elliss",
+      "line": "12 TCKL · 1 PD",
+      "note": "Broke up a fourth-down pass in the first half and was credited with the goal-line stop on Allen, with Leonard Taylor III."
+    }
+  ],
+  "oppLine": "Josh Allen threw for 217 yards and two touchdowns with an interception and ran for 70 yards; Khalil Shakir had 90 receiving yards and Ed Oliver and TJ Parker each had 1.5 sacks.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105"
+    },
+    "boston": {
+      "name": "Patriots",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                "19/25",
+                265,
+                2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                17,
+                92,
+                0,
+                52
+              ]
+            },
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                6,
+                31,
+                0,
+                16
+              ]
+            },
+            {
+              "name": "Corey Kiner",
+              "values": [
+                6,
+                16,
+                0,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "DeMario Douglas",
+              "values": [
+                5,
+                76,
+                0,
+                7
+              ]
+            },
+            {
+              "name": "Eli Raridon",
+              "values": [
+                2,
+                61,
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Mack Hollins",
+              "values": [
+                5,
+                42,
+                0,
+                5
+              ]
+            },
+            {
+              "name": "Hunter Henry",
+              "values": [
+                2,
+                33,
+                1,
+                2
+              ]
+            },
+            {
+              "name": "Romeo Doubs",
+              "values": [
+                1,
+                29,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                4,
+                24,
+                0,
+                5
+              ]
+            },
+            {
+              "name": "Kyle Williams",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Christian Elliss",
+              "values": [
+                12,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Robert Spillane",
+              "values": [
+                11,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Craig Woodson",
+              "values": [
+                7,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Charles Woods",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Marcus Jones",
+              "values": [
+                5,
+                0,
+                0,
+                1,
+                ""
+              ]
+            },
+            {
+              "name": "Leonard Taylor III",
+              "values": [
+                3,
+                0,
+                0,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Bills",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "Josh Allen",
+              "values": [
+                "18/31",
+                217,
+                2,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Josh Allen",
+              "values": [
+                8,
+                70,
+                0,
+                20
+              ]
+            },
+            {
+              "name": "James Cook III",
+              "values": [
+                15,
+                53,
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Greg Dortch",
+              "values": [
+                1,
+                7,
+                0,
+                7
+              ]
+            },
+            {
+              "name": "Ty Johnson",
+              "values": [
+                2,
+                6,
+                0,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "Khalil Shakir",
+              "values": [
+                5,
+                90,
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Dalton Kincaid",
+              "values": [
+                4,
+                41,
+                1,
+                7
+              ]
+            },
+            {
+              "name": "DJ Moore",
+              "values": [
+                4,
+                35,
+                0,
+                5
+              ]
+            },
+            {
+              "name": "Dawson Knox",
+              "values": [
+                1,
+                20,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Ty Johnson",
+              "values": [
+                1,
+                11,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Tyrell Shavers",
+              "values": [
+                1,
+                10,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "James Cook III",
+              "values": [
+                2,
+                10,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Jackson Hawes",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "name": "Skyler Bell",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Dorian Williams",
+              "values": [
+                7,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Christian Benford",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Ed Oliver",
+              "values": [
+                6,
+                1.5,
+                2,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Davison Igbinosun",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Cole Bishop",
+              "values": [
+                5,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Jordan Hancock",
+              "values": [
+                5,
+                0,
+                0,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-06-patriots-buf",
+  "date": "2026-12-06"
+}
