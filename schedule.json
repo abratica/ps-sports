@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "teams": {
   "celtics": {
    "season": "2026–27",
@@ -197,6 +197,14 @@
      "oppAbbr": "ATL",
      "tv": "Prime Video",
      "note": "NBA Cup semifinal"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "8:00 PM",
+     "opp": "Spurs",
+     "oppAbbr": "SA",
+     "tv": "Prime Video",
+     "note": "NBA Cup final, Indianapolis"
     },
     {
      "date": "2026-12-13",

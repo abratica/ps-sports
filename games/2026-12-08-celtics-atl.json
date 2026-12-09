@@ -1,0 +1,99 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Tatum's seven threes send Boston to its first NBA Cup final",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 111
+  },
+  "opp": {
+    "abbr": "ATL",
+    "name": "Hawks",
+    "score": 97,
+    "record": "14–9"
+  },
+  "result": "W",
+  "record": "16–8",
+  "takeaway": "Jayson Tatum hit a season-high seven threes for 33 points and Payton Pritchard scored 11 of his 20 in the fourth as Boston beat Atlanta 111–97, reaching its first NBA Cup final, Friday against San Antonio.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      32,
+      30,
+      27,
+      22
+    ],
+    "opp": [
+      23,
+      22,
+      38,
+      14
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 32, ATL 23",
+        "text": "Onyeka Okongwu's layup gave Atlanta its only lead in the first 20 seconds, and Derrick White answered with a three; Boston never trailed again. The Celtics went up 27–13, Atlanta ran off 10 straight to make it 27–23, and Boston scored the quarter's last five points, ending with Pritchard's step-back three at the buzzer."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 62, ATL 45",
+        "text": "Hugo Gonzalez opened the quarter with three free throws and a three. White took an elbow to the face but stayed in, and Boston closed the half on a 9–0 run capped by Tatum's buzzer-beating three from the logo; he had 19 points at the break."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 89, ATL 83",
+        "text": "Atlanta made 7 of 13 threes and outscored Boston 38–27 to get within six. Jalen Johnson left with 8:02 to go in the quarter and returned at 5:13."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 111, ATL 97",
+        "text": "Pritchard opened the quarter with back-to-back jumpers and scored 11 in it, and Atlanta missed its first eight shots of the period as Boston held the Hawks to 14 points."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nba/live/celtics-hawks-nba-cup-live-updates-score-semifinals-stats-highlights-231713589.html"
+      },
+      {
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nba/articles/celtics-beat-hawks-111-97-023911526.html"
+      },
+      {
+        "name": "CBS Sports",
+        "url": "https://www.cbssports.com/nba/news/jayson-tatum-leads-celtics-past-hawks-into-first-nba-cup-final/"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Jayson Tatum",
+      "line": "33 PTS · 10 REB · 3 AST · 2 STL · 10-17 FG · 7-11 3PT",
+      "note": "Had 19 by halftime, including the buzzer-beater that capped a 9–0 run, and made a season-high seven threes."
+    },
+    {
+      "name": "Payton Pritchard",
+      "line": "20 PTS · 5 AST",
+      "note": "Came off the bench to score 11 in the fourth after Atlanta had cut it to six."
+    },
+    {
+      "name": "Derrick White",
+      "line": "16 PTS · 5 AST · 1 STL · 1 BLK",
+      "note": "Hit the three that put Boston ahead for good in the opening minute and played through an elbow to the face."
+    }
+  ],
+  "oppLine": "Nickeil Alexander-Walker scored 20 and Onyeka Okongwu had 19 points, 14 rebounds and 8 assists; Atlanta shot 36% and committed 17 turnovers.",
+  "id": "2026-12-08-celtics-atl",
+  "date": "2026-12-08"
+}

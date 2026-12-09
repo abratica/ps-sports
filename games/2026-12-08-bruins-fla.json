@@ -1,0 +1,91 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Panthers score five in 6:49 to bury Boston",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 3
+  },
+  "opp": {
+    "abbr": "FLA",
+    "name": "Panthers",
+    "score": 7,
+    "record": "18–10–3"
+  },
+  "result": "L",
+  "record": "17–11–1",
+  "takeaway": "Boston led 3–2 midway through the second before Florida scored four straight in 3:44, three on Brady Tkachuk's hat trick, in a 7–3 loss. The Panthers moved four points ahead of the Bruins in the Atlantic.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      1,
+      2,
+      0
+    ],
+    "opp": [
+      1,
+      5,
+      1
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 1, FLA 1",
+        "text": "Carter Verhaeghe's shot went in off Matthew Tkachuk at 7:36 for a 1–0 Florida lead. Mark Kastelic tied it at 11:19, finishing Tanner Jeannot's backhand pass in the slot."
+      },
+      {
+        "label": "2nd period",
+        "score": "FLA 6, BOS 3",
+        "text": "Matthew Poitras put Boston ahead 2–1 at 3:06, and after Brady Tkachuk tied it, Casey Mittelstadt's power-play goal at 6:22 made it 3–2. Aleksander Barkov tied it at 8:11; then Hampus Lindholm and David Pastrnak went off together, and Brady Tkachuk scored on the 5-on-3 at 10:30 and again at 11:12 for 5–3. Eetu Luostarinen made it 6–3 at 11:55, Florida's fifth goal in 6:49, a franchise record. Florida outshot Boston 20–5 in the period."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: FLA 7, BOS 3",
+        "text": "Luostarinen scored again at 18:12."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/news/boston-bruins-florida-panthers-game-recap-december-8-2026"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nhl/recap?gameId=401892883"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/08/sports/bruins-panthers-nhl-hockey/"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-08-boston-bruins-florida-panthers-game-29-recap/"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Casey Mittelstadt",
+      "line": "1 G (PPG)",
+      "note": "Cut through the defense for a power-play goal and Boston's last lead, 3–2."
+    },
+    {
+      "name": "Matthew Poitras",
+      "line": "1 G",
+      "note": "Gave Boston a 2–1 lead early in the second off James Hagens' feed."
+    },
+    {
+      "name": "Jeremy Swayman",
+      "line": "31 SV · 7 GA",
+      "note": "Played the whole game but had little help as Florida scored five times in under seven minutes."
+    }
+  ],
+  "oppLine": "Brady Tkachuk had a hat trick, Luostarinen scored twice, Matthew Tkachuk had a goal and two assists, Sam Reinhart had three assists and Jacob Markstrom made 18 saves.",
+  "id": "2026-12-08-bruins-fla",
+  "date": "2026-12-08"
+}
