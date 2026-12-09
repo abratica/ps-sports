@@ -1,4 +1,19 @@
 {
-  "issue": "2026-12-08",
-  "games": {}
+  "issue": "2026-12-09",
+  "games": {
+    "celtics": {
+      "box": "added",
+      "video_notes": [
+        "feeds: found XFXKAYDZ2ZQ"
+      ],
+      "video": "added XFXKAYDZ2ZQ (NBA)"
+    },
+    "bruins": {
+      "box": "added",
+      "video_notes": [
+        "feeds: found Trnfpk3m5Ks"
+      ],
+      "video": "added Trnfpk3m5Ks (Sportsnet)"
+    }
+  }
 }

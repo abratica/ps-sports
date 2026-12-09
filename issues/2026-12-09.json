@@ -147,7 +147,383 @@
           "note": "Hit the three that put Boston ahead for good in the opening minute and played through an elbow to the face."
         }
       ],
-      "oppLine": "Nickeil Alexander-Walker scored 20 and Onyeka Okongwu had 19 points, 14 rebounds and 8 assists; Atlanta shot 36% and committed 17 turnovers."
+      "oppLine": "Nickeil Alexander-Walker scored 20 and Onyeka Okongwu had 19 points, 14 rebounds and 8 assists; Atlanta shot 36% and committed 17 turnovers.",
+      "box": {
+        "source": {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401937079"
+        },
+        "boston": {
+          "name": "Celtics",
+          "groups": [
+            {
+              "label": "",
+              "columns": [
+                "MIN",
+                "PTS",
+                "REB",
+                "AST",
+                "FG",
+                "3PT",
+                "FT",
+                "STL",
+                "BLK",
+                "TO",
+                "+/-"
+              ],
+              "rows": [
+                {
+                  "name": "Paul George",
+                  "values": [
+                    34,
+                    9,
+                    5,
+                    3,
+                    "3-15",
+                    "1-8",
+                    "2-2",
+                    3,
+                    0,
+                    2,
+                    "+19"
+                  ]
+                },
+                {
+                  "name": "Jayson Tatum",
+                  "values": [
+                    37,
+                    33,
+                    10,
+                    3,
+                    "10-17",
+                    "7-11",
+                    "6-7",
+                    2,
+                    0,
+                    4,
+                    "+5"
+                  ]
+                },
+                {
+                  "name": "Neemias Queta",
+                  "values": [
+                    27,
+                    8,
+                    6,
+                    3,
+                    "3-3",
+                    "1-1",
+                    "1-2",
+                    0,
+                    1,
+                    2,
+                    "-12"
+                  ]
+                },
+                {
+                  "name": "Derrick White",
+                  "values": [
+                    32,
+                    16,
+                    1,
+                    5,
+                    "5-12",
+                    "2-7",
+                    "4-6",
+                    1,
+                    1,
+                    0,
+                    "+18"
+                  ]
+                },
+                {
+                  "name": "Jordan Walsh",
+                  "values": [
+                    13,
+                    2,
+                    0,
+                    0,
+                    "1-3",
+                    "0-1",
+                    "0-0",
+                    1,
+                    0,
+                    0,
+                    "+1"
+                  ]
+                },
+                {
+                  "name": "Payton Pritchard",
+                  "values": [
+                    33,
+                    20,
+                    2,
+                    5,
+                    "9-19",
+                    "2-6",
+                    "0-0",
+                    1,
+                    0,
+                    2,
+                    "+5"
+                  ]
+                },
+                {
+                  "name": "Mitchell Robinson",
+                  "values": [
+                    21,
+                    7,
+                    15,
+                    0,
+                    "2-3",
+                    "0-0",
+                    "3-4",
+                    1,
+                    1,
+                    1,
+                    "+26"
+                  ]
+                },
+                {
+                  "name": "Baylor Scheierman",
+                  "values": [
+                    19,
+                    2,
+                    2,
+                    2,
+                    "1-2",
+                    "0-0",
+                    "0-0",
+                    1,
+                    0,
+                    1,
+                    "+4"
+                  ]
+                },
+                {
+                  "name": "Sam Hauser",
+                  "values": [
+                    13,
+                    3,
+                    2,
+                    1,
+                    "1-5",
+                    "1-5",
+                    "0-0",
+                    2,
+                    0,
+                    0,
+                    "-5"
+                  ]
+                },
+                {
+                  "name": "Hugo Gonzalez",
+                  "values": [
+                    12,
+                    11,
+                    1,
+                    0,
+                    "3-3",
+                    "2-2",
+                    "3-4",
+                    0,
+                    1,
+                    0,
+                    "+9"
+                  ]
+                }
+              ],
+              "totals": [
+                "",
+                111,
+                44,
+                22,
+                "38-82",
+                "16-41",
+                "19-25",
+                12,
+                4,
+                12,
+                ""
+              ],
+              "starters": 5
+            }
+          ]
+        },
+        "opp": {
+          "name": "Hawks",
+          "groups": [
+            {
+              "label": "",
+              "columns": [
+                "MIN",
+                "PTS",
+                "REB",
+                "AST",
+                "FG",
+                "3PT",
+                "FT",
+                "STL",
+                "BLK",
+                "TO",
+                "+/-"
+              ],
+              "rows": [
+                {
+                  "name": "Onyeka Okongwu",
+                  "values": [
+                    37,
+                    19,
+                    14,
+                    8,
+                    "7-15",
+                    "5-12",
+                    "0-0",
+                    0,
+                    0,
+                    4,
+                    "-6"
+                  ]
+                },
+                {
+                  "name": "Jalen Johnson",
+                  "values": [
+                    37,
+                    14,
+                    7,
+                    4,
+                    "5-14",
+                    "1-5",
+                    "3-3",
+                    0,
+                    0,
+                    5,
+                    "-9"
+                  ]
+                },
+                {
+                  "name": "Nickeil Alexander-Walker",
+                  "values": [
+                    36,
+                    20,
+                    6,
+                    4,
+                    "5-16",
+                    "1-7",
+                    "9-10",
+                    0,
+                    1,
+                    2,
+                    "-14"
+                  ]
+                },
+                {
+                  "name": "Dyson Daniels",
+                  "values": [
+                    36,
+                    11,
+                    10,
+                    4,
+                    "4-10",
+                    "0-2",
+                    "3-3",
+                    2,
+                    0,
+                    4,
+                    "-4"
+                  ]
+                },
+                {
+                  "name": "Kingston Flemings",
+                  "values": [
+                    25,
+                    5,
+                    0,
+                    3,
+                    "1-5",
+                    "1-4",
+                    "2-2",
+                    1,
+                    0,
+                    2,
+                    "-15"
+                  ]
+                },
+                {
+                  "name": "Aaron Wiggins",
+                  "values": [
+                    34,
+                    16,
+                    0,
+                    2,
+                    "6-18",
+                    "4-12",
+                    "0-0",
+                    1,
+                    0,
+                    0,
+                    "-9"
+                  ]
+                },
+                {
+                  "name": "Corey Kispert",
+                  "values": [
+                    24,
+                    11,
+                    8,
+                    0,
+                    "4-8",
+                    "1-4",
+                    "2-2",
+                    0,
+                    0,
+                    0,
+                    "-5"
+                  ]
+                },
+                {
+                  "name": "Zuby Ejiofor",
+                  "values": [
+                    11,
+                    1,
+                    1,
+                    0,
+                    "0-2",
+                    "0-1",
+                    "1-2",
+                    0,
+                    0,
+                    0,
+                    "-8"
+                  ]
+                }
+              ],
+              "totals": [
+                "",
+                97,
+                46,
+                25,
+                "32-88",
+                "13-47",
+                "20-22",
+                4,
+                1,
+                17,
+                ""
+              ],
+              "starters": 5
+            }
+          ]
+        }
+      },
+      "videos": [
+        {
+          "id": "XFXKAYDZ2ZQ",
+          "title": "Celtics at Hawks: full game highlights",
+          "channel": "NBA",
+          "kind": "full"
+        }
+      ]
     },
     {
       "teamKey": "bruins",
@@ -236,7 +612,589 @@
           "note": "Played the whole game but had little help as Florida scored five times in under seven minutes."
         }
       ],
-      "oppLine": "Brady Tkachuk had a hat trick, Luostarinen scored twice, Matthew Tkachuk had a goal and two assists, Sam Reinhart had three assists and Jacob Markstrom made 18 saves."
+      "oppLine": "Brady Tkachuk had a hat trick, Luostarinen scored twice, Matthew Tkachuk had a goal and two assists, Sam Reinhart had three assists and Jacob Markstrom made 18 saves.",
+      "box": {
+        "source": {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nhl/boxscore/_/gameId/401892883"
+        },
+        "boston": {
+          "name": "Bruins",
+          "groups": [
+            {
+              "label": "Skaters",
+              "columns": [
+                "G",
+                "A",
+                "PTS",
+                "+/-",
+                "SOG",
+                "HIT",
+                "BLK",
+                "TOI"
+              ],
+              "rows": [
+                {
+                  "name": "Charlie McAvoy",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "-2",
+                    1,
+                    2,
+                    0,
+                    "23:29"
+                  ]
+                },
+                {
+                  "name": "Pavel Zacha",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "-1",
+                    1,
+                    0,
+                    0,
+                    "20:38"
+                  ]
+                },
+                {
+                  "name": "David Pastrnak",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-1",
+                    0,
+                    0,
+                    0,
+                    "20:13"
+                  ]
+                },
+                {
+                  "name": "Casey Mittelstadt",
+                  "values": [
+                    1,
+                    0,
+                    1,
+                    "-1",
+                    1,
+                    0,
+                    0,
+                    "19:24"
+                  ]
+                },
+                {
+                  "name": "Will Borgen",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-2",
+                    3,
+                    2,
+                    1,
+                    "18:45"
+                  ]
+                },
+                {
+                  "name": "Morgan Geekie",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-2",
+                    1,
+                    0,
+                    0,
+                    "18:23"
+                  ]
+                },
+                {
+                  "name": "Mason Lohrei",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-1",
+                    2,
+                    2,
+                    0,
+                    "18:19"
+                  ]
+                },
+                {
+                  "name": "Nikita Zadorov",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "0",
+                    0,
+                    2,
+                    1,
+                    "18:03"
+                  ]
+                },
+                {
+                  "name": "Hampus Lindholm",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-1",
+                    0,
+                    0,
+                    1,
+                    "17:55"
+                  ]
+                },
+                {
+                  "name": "Connor Clifton",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "0",
+                    1,
+                    2,
+                    1,
+                    "17:15"
+                  ]
+                },
+                {
+                  "name": "Sean Kuraly",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "-1",
+                    0,
+                    1,
+                    0,
+                    "14:51"
+                  ]
+                },
+                {
+                  "name": "Fraser Minten",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-2",
+                    1,
+                    0,
+                    0,
+                    "13:49"
+                  ]
+                },
+                {
+                  "name": "James Hagens",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "1",
+                    3,
+                    0,
+                    0,
+                    "13:20"
+                  ]
+                },
+                {
+                  "name": "Marat Khusnutdinov",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "0",
+                    2,
+                    1,
+                    0,
+                    "12:38"
+                  ]
+                },
+                {
+                  "name": "JJ Peterka",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-3",
+                    3,
+                    0,
+                    0,
+                    "12:34"
+                  ]
+                },
+                {
+                  "name": "Mark Kastelic",
+                  "values": [
+                    1,
+                    0,
+                    1,
+                    "0",
+                    1,
+                    2,
+                    2,
+                    "12:02"
+                  ]
+                },
+                {
+                  "name": "Matthew Poitras",
+                  "values": [
+                    1,
+                    0,
+                    1,
+                    "1",
+                    1,
+                    1,
+                    2,
+                    "11:23"
+                  ]
+                },
+                {
+                  "name": "Tanner Jeannot",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "0",
+                    4,
+                    3,
+                    1,
+                    "11:21"
+                  ]
+                }
+              ],
+              "totals": [
+                3,
+                5,
+                8,
+                "",
+                25,
+                18,
+                9,
+                ""
+              ]
+            },
+            {
+              "label": "Goalies",
+              "columns": [
+                "SA",
+                "SV",
+                "SV%",
+                "TOI"
+              ],
+              "rows": [
+                {
+                  "name": "Jeremy Swayman",
+                  "values": [
+                    38,
+                    31,
+                    ".816",
+                    "60:00"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "opp": {
+          "name": "Panthers",
+          "groups": [
+            {
+              "label": "Skaters",
+              "columns": [
+                "G",
+                "A",
+                "PTS",
+                "+/-",
+                "SOG",
+                "HIT",
+                "BLK",
+                "TOI"
+              ],
+              "rows": [
+                {
+                  "name": "Seth Jones",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "0",
+                    2,
+                    2,
+                    0,
+                    "23:21"
+                  ]
+                },
+                {
+                  "name": "Aaron Ekblad",
+                  "values": [
+                    0,
+                    2,
+                    2,
+                    "3",
+                    1,
+                    2,
+                    0,
+                    "22:23"
+                  ]
+                },
+                {
+                  "name": "Gustav Forsling",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "2",
+                    2,
+                    0,
+                    4,
+                    "20:51"
+                  ]
+                },
+                {
+                  "name": "Niko Mikkola",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "-1",
+                    0,
+                    2,
+                    0,
+                    "20:29"
+                  ]
+                },
+                {
+                  "name": "Aleksander Barkov",
+                  "values": [
+                    1,
+                    1,
+                    2,
+                    "2",
+                    2,
+                    1,
+                    0,
+                    "18:45"
+                  ]
+                },
+                {
+                  "name": "Sam Reinhart",
+                  "values": [
+                    0,
+                    3,
+                    3,
+                    "2",
+                    5,
+                    0,
+                    0,
+                    "18:23"
+                  ]
+                },
+                {
+                  "name": "Anton Lundell",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "1",
+                    1,
+                    1,
+                    1,
+                    "17:23"
+                  ]
+                },
+                {
+                  "name": "Eetu Luostarinen",
+                  "values": [
+                    2,
+                    0,
+                    2,
+                    "1",
+                    5,
+                    1,
+                    2,
+                    "17:05"
+                  ]
+                },
+                {
+                  "name": "Sam Bennett",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "0",
+                    3,
+                    3,
+                    0,
+                    "17:01"
+                  ]
+                },
+                {
+                  "name": "Carter Verhaeghe",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "0",
+                    4,
+                    0,
+                    0,
+                    "16:52"
+                  ]
+                },
+                {
+                  "name": "Matthew Tkachuk",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    "0",
+                    3,
+                    3,
+                    0,
+                    "16:26"
+                  ]
+                },
+                {
+                  "name": "Brady Tkachuk",
+                  "values": [
+                    3,
+                    0,
+                    3,
+                    "2",
+                    4,
+                    6,
+                    1,
+                    "14:56"
+                  ]
+                },
+                {
+                  "name": "Dmitry Kulikov",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "1",
+                    0,
+                    1,
+                    4,
+                    "14:43"
+                  ]
+                },
+                {
+                  "name": "Uvis Balinskis",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "1",
+                    2,
+                    2,
+                    1,
+                    "13:24"
+                  ]
+                },
+                {
+                  "name": "Sandis Vilmanis",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "0",
+                    0,
+                    1,
+                    0,
+                    "12:29"
+                  ]
+                },
+                {
+                  "name": "Brad Marchand",
+                  "values": [
+                    0,
+                    1,
+                    1,
+                    "1",
+                    3,
+                    0,
+                    0,
+                    "12:28"
+                  ]
+                },
+                {
+                  "name": "Bokondji Imama",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "0",
+                    1,
+                    3,
+                    0,
+                    "9:23"
+                  ]
+                },
+                {
+                  "name": "Lars Eller",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    "0",
+                    0,
+                    1,
+                    0,
+                    "6:47"
+                  ]
+                }
+              ],
+              "totals": [
+                7,
+                12,
+                19,
+                "",
+                38,
+                29,
+                13,
+                ""
+              ]
+            },
+            {
+              "label": "Goalies",
+              "columns": [
+                "SA",
+                "SV",
+                "SV%",
+                "TOI"
+              ],
+              "rows": [
+                {
+                  "name": "Jacob Markstrom",
+                  "values": [
+                    25,
+                    22,
+                    ".880",
+                    "59:55"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "videos": [
+        {
+          "id": "Trnfpk3m5Ks",
+          "title": "Bruins at Panthers: game highlights",
+          "channel": "Sportsnet",
+          "kind": "full"
+        }
+      ]
     }
   ],
   "teamNews": {
