@@ -1,0 +1,107 @@
+{
+  "teamKey": "patriots",
+  "sport": "NFL",
+  "headline": "Late interception seals Patriots' 10–9 loss to Minnesota",
+  "home": true,
+  "boston": {
+    "abbr": "NE",
+    "score": 9
+  },
+  "opp": {
+    "abbr": "MIN",
+    "name": "Vikings",
+    "score": 10,
+    "record": "10–3"
+  },
+  "result": "L",
+  "record": "7–6",
+  "takeaway": "Jacob Thomas intercepted Tommy DeVito on New England's final drive to seal Minnesota's 10–9 win; Andy Borregales' three field goals, including a 60-yarder, were all the Patriots managed, and they slip half a game behind Cleveland for the AFC's last wild-card spot.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      0,
+      3,
+      0,
+      6
+    ],
+    "opp": [
+      0,
+      0,
+      7,
+      3
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "NE 0, MIN 0",
+        "text": "Minnesota drove to the New England 13 on its first possession, but Kirk Cousins' fourth-and-2 pass fell incomplete under pressure from Leonard Taylor III."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "NE 3, MIN 0",
+        "text": "Right tackles Morgan Moses and Caleb Lomu were both hurt on the same snap at 14:07; Moses returned, Lomu didn't. Craig Woodson and Christian Gonzalez each intercepted Cousins, and Gonzalez's pick set up a 10-play drive that ended in Andy Borregales' 47-yard field goal with 2:41 left. Tommy DeVito's deep throw for Romeo Doubs was intercepted at the end of the half."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "MIN 7, NE 3",
+        "text": "New England ran 16 plays for 1 yard, with DeVito 1-for-9 for minus-3 yards. Minnesota went ahead on Jordan Mason's 3-yard touchdown run with 6:09 left in the quarter."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: MIN 10, NE 9",
+        "text": "Borregales hit a 60-yarder, the longest field goal in Gillette Stadium's regular-season history, to make it 7–6 at 14:45. A pass interference call on Marcus Jones on third-and-7 kept Minnesota's next drive alive, and Will Reichard's 57-yarder made it 10–6 with 11:03 left. Borregales' third field goal cut it to 10–9 with 5:49 to go. New England got the ball back with 1:30 left, but DeVito's pass for Efton Chism was tipped and intercepted by Thomas."
+      }
+    ],
+    "sources": [
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nfl/recap?gameId=401873109"
+      },
+      {
+        "name": "Boston.com",
+        "url": "https://boston.com/new-england-patriots/live/patriots-vs-vikings-live-coverage-can-tommy-devito-keep-it-going-against-minnesotas-blitz-happy-defense"
+      },
+      {
+        "name": "98.5 The Sports Hub",
+        "url": "https://985thesportshub.com/2026/12/10/patriots-lose-1-point-rock-fight-to-vikings-in-prime-time/"
+      },
+      {
+        "name": "98.5 The Sports Hub",
+        "url": "https://985thesportshub.com/2026/12/11/5-takeaways-after-patriots-come-up-short-against-vikings/"
+      },
+      {
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-vikings-hold-043649969.html"
+      },
+      {
+        "name": "Patriots.com",
+        "url": "https://www.patriots.com/news/game-notes-andy-borregales-connects-on-a-career-best-60-yard-field-goal"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Andy Borregales",
+      "line": "3 FG · long 60",
+      "note": "Scored all nine points; his 60-yarder broke his own Gillette regular-season record by a yard."
+    },
+    {
+      "name": "Christian Gonzalez",
+      "line": "1 INT",
+      "note": "Picked off a Cousins pass meant for Justin Jefferson and set up the first field goal."
+    },
+    {
+      "name": "Tommy DeVito",
+      "line": "16-33 · 163 YDS · 2 INT · 3 sacked",
+      "note": "Couldn't get the offense into the end zone, and his second interception ended the comeback try."
+    }
+  ],
+  "oppLine": "Kirk Cousins threw for 266 yards with two interceptions, Justin Jefferson caught 7 passes for 83 yards, and Jordan Mason ran for 38 yards and the game's only touchdown.",
+  "id": "2026-12-10-patriots-min",
+  "date": "2026-12-10"
+}

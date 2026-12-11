@@ -1,0 +1,95 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Bruins roll past depleted Lightning without Pastrnak",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 5
+  },
+  "opp": {
+    "abbr": "TB",
+    "name": "Lightning",
+    "score": 1,
+    "record": "17–10–3"
+  },
+  "result": "W",
+  "record": "18–11–1",
+  "takeaway": "Fraser Minten and Matthew Poitras scored in the first, JJ Peterka added a 5-on-3 goal and Michael DiPietro allowed one as Boston won 5–1 in Tampa to pull even with the Lightning at 37 points; Nikita Zadorov left with an upper-body injury.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      2,
+      1,
+      2
+    ],
+    "opp": [
+      1,
+      0,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 2, TB 1",
+        "text": "Mark Kastelic fought Lucas Mercuri 1:54 in. Minten scored at 4:44 off Connor Clifton's cross-ice feed, and Poitras redirected Frederic Brunet's point shot at 13:31 for a 2–0 lead. Yanni Gourde got Tampa Bay within 2–1 at 16:28. Zadorov left after a hit from Gourde and didn't return, and Kastelic fought again, with Scott Sabourin, after Sabourin's hit on Brunet."
+      },
+      {
+        "label": "2nd period",
+        "score": "BOS 3, TB 1",
+        "text": "Peterka scored on a 5-on-3 power play at 9:43, with Morgan Geekie assisting. Poitras went to the locker room after a high hit from Sabourin but came back."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: BOS 5, TB 1",
+        "text": "With Tampa Bay's net empty, Marat Khusnutdinov was awarded a goal at 13:12 after Gage Goncalves hooked him, and Geekie scored from the right circle at 14:35 with James Hagens screening. Boston killed all three Tampa Bay power plays."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/bruins/news/boston-bruins-tampa-bay-lightning-game-recap-december-10-2026-x4858"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-10-boston-bruins-tampa-bay-lightning-game-30-recap/"
+      },
+      {
+        "name": "AP (Boston.com)",
+        "url": "https://www.boston.com/uncategorized/boston-bruins/2026/12/10/bruins-roll-past-the-lightning-5-1-as-dipietro-shines-with-33-saves/"
+      },
+      {
+        "name": "98.5 The Sports Hub",
+        "url": "https://985thesportshub.com/2026/12/10/bruins-lightning-recap-5-1-win/"
+      },
+      {
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nhl/articles/bruins-postgame-injuries-pile-no-071004638.html"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Fraser Minten",
+      "line": "1 G · 1 A",
+      "note": "Opened the scoring 4:44 in; his 11th goal tied him for the team lead."
+    },
+    {
+      "name": "Morgan Geekie",
+      "line": "1 G · 1 A",
+      "note": "Set up Peterka's 5-on-3 goal and scored the fifth from the right circle."
+    },
+    {
+      "name": "Michael DiPietro",
+      "line": "W · 1 GA",
+      "note": "Stopped all eight shots he faced on the penalty kill and improved to 6–2–0."
+    }
+  ],
+  "oppLine": "Yanni Gourde scored Tampa Bay's only goal and Andrei Vasilevskiy made 26 saves; the Lightning were without Nikita Kucherov, Brandon Hagel and Anthony Cirelli.",
+  "id": "2026-12-10-bruins-tb",
+  "date": "2026-12-10"
+}
