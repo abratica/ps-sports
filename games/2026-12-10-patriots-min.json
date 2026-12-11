@@ -102,6 +102,456 @@
     }
   ],
   "oppLine": "Kirk Cousins threw for 266 yards with two interceptions, Justin Jefferson caught 7 passes for 83 yards, and Jordan Mason ran for 38 yards and the game's only touchdown.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109"
+    },
+    "boston": {
+      "name": "Patriots",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                "16/33",
+                163,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                13,
+                34,
+                0,
+                5
+              ]
+            },
+            {
+              "name": "Corey Kiner",
+              "values": [
+                5,
+                11,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "Lan Larison",
+              "values": [
+                2,
+                6,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                3,
+                3,
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "Romeo Doubs",
+              "values": [
+                4,
+                54,
+                0,
+                7
+              ]
+            },
+            {
+              "name": "DeMario Douglas",
+              "values": [
+                3,
+                51,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "Hunter Henry",
+              "values": [
+                3,
+                43,
+                0,
+                6
+              ]
+            },
+            {
+              "name": "Mack Hollins",
+              "values": [
+                2,
+                14,
+                0,
+                9
+              ]
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                4,
+                1,
+                0,
+                5
+              ]
+            },
+            {
+              "name": "Efton Chism III",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Robert Spillane",
+              "values": [
+                10,
+                0,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Christian Elliss",
+              "values": [
+                9,
+                0,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Kevin Byard",
+              "values": [
+                8,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Christian Gonzalez",
+              "values": [
+                6,
+                0,
+                0,
+                1,
+                ""
+              ]
+            },
+            {
+              "name": "Elijah Ponder",
+              "values": [
+                5,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Milton Williams",
+              "values": [
+                4,
+                0,
+                1,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Vikings",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "Kirk Cousins",
+              "values": [
+                "24/38",
+                266,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Jordan Mason",
+              "values": [
+                12,
+                38,
+                1,
+                12
+              ]
+            },
+            {
+              "name": "Aaron Jones Sr.",
+              "values": [
+                10,
+                34,
+                0,
+                9
+              ]
+            },
+            {
+              "name": "Jordan Addison",
+              "values": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "name": "Kirk Cousins",
+              "values": [
+                2,
+                -1,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "Justin Jefferson",
+              "values": [
+                7,
+                83,
+                0,
+                14
+              ]
+            },
+            {
+              "name": "Jordan Addison",
+              "values": [
+                4,
+                60,
+                0,
+                5
+              ]
+            },
+            {
+              "name": "T.J. Hockenson",
+              "values": [
+                5,
+                48,
+                0,
+                8
+              ]
+            },
+            {
+              "name": "Aaron Jones Sr.",
+              "values": [
+                3,
+                33,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "Ben Yurosek",
+              "values": [
+                3,
+                28,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "DeeJay Dallas",
+              "values": [
+                1,
+                12,
+                0,
+                1
+              ]
+            },
+            {
+              "name": "Jordan Mason",
+              "values": [
+                1,
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "name": "Cody White",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Blake Cashman",
+              "values": [
+                8,
+                1,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Ivan Pace Jr.",
+              "values": [
+                8,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Jalen Redmond",
+              "values": [
+                6,
+                "0.5",
+                3,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Jake Golday",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Tyrion Ingram-Dawkins",
+              "values": [
+                6,
+                "0.5",
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "James Pierre",
+              "values": [
+                3,
+                0,
+                0,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "videos": [
+    {
+      "id": "79_H9Smw_rM",
+      "title": "Vikings at Patriots: game highlights",
+      "channel": "NFL",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-10-patriots-min",
   "date": "2026-12-10"
 }
