@@ -2,18 +2,12 @@
   "issue": "2026-12-11",
   "games": {
     "patriots": {
-      "box": "added",
-      "video_notes": [
-        "feeds: found 79_H9Smw_rM"
-      ],
-      "video": "added 79_H9Smw_rM (NFL)"
+      "box": "ok",
+      "video": "ok"
     },
     "bruins": {
-      "box": "added",
-      "video_notes": [
-        "feeds: found KiurK0Sz7iE"
-      ],
-      "video": "added KiurK0Sz7iE (Sportsnet)"
+      "box": "ok",
+      "video": "ok"
     }
   }
 }
