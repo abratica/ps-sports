@@ -1,0 +1,103 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Paul George's fourth quarter wins Boston the NBA Cup",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 94
+  },
+  "opp": {
+    "abbr": "SA",
+    "name": "Spurs",
+    "score": 84,
+    "record": "20–5"
+  },
+  "result": "W",
+  "record": "16–8",
+  "takeaway": "Paul George scored 15 of his 22 points in the fourth after San Antonio cut a 12-point lead to five, and Boston beat the Spurs 94–84 for its first NBA Cup; Jayson Tatum was named tournament MVP.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      28,
+      25,
+      18,
+      23
+    ],
+    "opp": [
+      21,
+      19,
+      19,
+      25
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 28, SA 21",
+        "text": "It was tied 12–12 midway through the quarter before Boston took the lead for good. Baylor Scheierman had 8 points in the quarter and Victor Wembanyama 10 for San Antonio."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 53, SA 40",
+        "text": "An 11–0 run put Boston up 42–29 with 6:13 left in the half, and the Spurs answered to get within 42–39. The Celtics closed the half on an 11–1 run. Boston shot 21-of-48 in the half; Wembanyama had 18."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 71, SA 59",
+        "text": "De'Aaron Fox left with a right hamstring injury and didn't return. Scheierman's fourth three of the night made it 69–53 with 2:59 left, Boston's biggest lead."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 94, SA 84",
+        "text": "San Antonio opened on a 9–2 run, five points from Wembanyama, to cut it to 73–68 with 8:33 left. Derrick White drew a foul on a three and made all three free throws, and George hit a three and later dunked to make it 84–73 with 3:58 left; he scored 15 in the quarter."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NBA.com",
+        "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+      },
+      {
+        "name": "NBC Sports Boston",
+        "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-spurs-nba-cup-championship/819053/"
+      },
+      {
+        "name": "AP (CBS Boston)",
+        "url": "https://www.cbsnews.com/boston/news/boston-celtics-win-nba-cup-beat-san-antonio-spurs-94-84/"
+      },
+      {
+        "name": "Celtics.com",
+        "url": "https://www.nba.com/celtics/news/sidebar-post-20261211-tatum-stevens-share-full-circle-moment-as-celtics-capture-nba-cup"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401909456"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Paul George",
+      "line": "22 PTS · 6 REB · 5 AST · 1 STL",
+      "note": "Scored 15 in the fourth after the Spurs got within five, including a three and a dunk in the run that put it away."
+    },
+    {
+      "name": "Derrick White",
+      "line": "19 PTS · 4 REB · 2 AST · 4-8 3PT",
+      "note": "Hit four threes, and his three free throws after a foul on a three came in the late push to 84–73."
+    },
+    {
+      "name": "Jayson Tatum",
+      "line": "14 PTS · 18 REB · 7 AST · 5-21 FG · 0-7 3PT",
+      "note": "Named Cup MVP despite a cold shooting night, leading Boston on the boards as the Celtics won offensive rebounds 17–5."
+    }
+  ],
+  "oppLine": "Victor Wembanyama had 30 points and 14 rebounds but no blocks; Stephon Castle scored 15 and Devin Vassell 13, and De'Aaron Fox (3 points) left with a hamstring injury.",
+  "id": "2026-12-11-celtics-sa",
+  "date": "2026-12-11"
+}

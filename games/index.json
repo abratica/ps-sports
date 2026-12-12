@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-11-celtics-sa",
+      "team": "celtics",
+      "date": "2026-12-11",
+      "home": true,
+      "opp": "Spurs",
+      "oppAbbr": "SA",
+      "bos": 94,
+      "oppScore": 84,
+      "result": "W",
+      "record": "16–8",
+      "headline": "Paul George's fourth quarter wins Boston the NBA Cup",
+      "ot": false
+    },
+    {
       "id": "2026-12-10-patriots-min",
       "team": "patriots",
       "date": "2026-12-10",
