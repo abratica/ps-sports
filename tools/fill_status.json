@@ -1,13 +1,12 @@
 {
-  "issue": "2026-12-11",
+  "issue": "2026-12-12",
   "games": {
-    "patriots": {
-      "box": "ok",
-      "video": "ok"
-    },
-    "bruins": {
-      "box": "ok",
-      "video": "ok"
+    "celtics": {
+      "box": "added",
+      "video_notes": [
+        "feeds: found mB21vfZ5-1A"
+      ],
+      "video": "added mB21vfZ5-1A (NBA)"
     }
   }
 }

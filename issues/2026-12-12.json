@@ -160,7 +160,399 @@
           "note": "Named Cup MVP despite a cold shooting night, leading Boston on the boards as the Celtics won offensive rebounds 17–5."
         }
       ],
-      "oppLine": "Victor Wembanyama had 30 points and 14 rebounds but no blocks; Stephon Castle scored 15 and Devin Vassell 13, and De'Aaron Fox (3 points) left with a hamstring injury."
+      "oppLine": "Victor Wembanyama had 30 points and 14 rebounds but no blocks; Stephon Castle scored 15 and Devin Vassell 13, and De'Aaron Fox (3 points) left with a hamstring injury.",
+      "box": {
+        "source": {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401909456"
+        },
+        "boston": {
+          "name": "Celtics",
+          "groups": [
+            {
+              "label": "",
+              "columns": [
+                "MIN",
+                "PTS",
+                "REB",
+                "AST",
+                "FG",
+                "3PT",
+                "FT",
+                "STL",
+                "BLK",
+                "TO",
+                "+/-"
+              ],
+              "rows": [
+                {
+                  "name": "Paul George",
+                  "values": [
+                    37,
+                    22,
+                    6,
+                    5,
+                    "8-17",
+                    "4-9",
+                    "2-2",
+                    1,
+                    0,
+                    1,
+                    "+6"
+                  ]
+                },
+                {
+                  "name": "Jayson Tatum",
+                  "values": [
+                    41,
+                    14,
+                    18,
+                    7,
+                    "5-21",
+                    "0-7",
+                    "4-5",
+                    0,
+                    0,
+                    1,
+                    "+14"
+                  ]
+                },
+                {
+                  "name": "Neemias Queta",
+                  "values": [
+                    22,
+                    7,
+                    5,
+                    3,
+                    "3-9",
+                    "1-1",
+                    "0-2",
+                    0,
+                    0,
+                    1,
+                    "+7"
+                  ]
+                },
+                {
+                  "name": "Derrick White",
+                  "values": [
+                    36,
+                    19,
+                    4,
+                    2,
+                    "5-13",
+                    "4-8",
+                    "5-5",
+                    1,
+                    0,
+                    0,
+                    "-2"
+                  ]
+                },
+                {
+                  "name": "Jordan Walsh",
+                  "values": [
+                    9,
+                    3,
+                    0,
+                    1,
+                    "1-4",
+                    "1-4",
+                    "0-0",
+                    0,
+                    1,
+                    0,
+                    "-2"
+                  ]
+                },
+                {
+                  "name": "Baylor Scheierman",
+                  "values": [
+                    28,
+                    14,
+                    10,
+                    2,
+                    "5-11",
+                    "4-7",
+                    "0-0",
+                    1,
+                    1,
+                    0,
+                    "0"
+                  ]
+                },
+                {
+                  "name": "Payton Pritchard",
+                  "values": [
+                    27,
+                    7,
+                    1,
+                    2,
+                    "3-13",
+                    "1-7",
+                    "0-0",
+                    1,
+                    1,
+                    1,
+                    "+16"
+                  ]
+                },
+                {
+                  "name": "Mitchell Robinson",
+                  "values": [
+                    26,
+                    6,
+                    6,
+                    0,
+                    "3-4",
+                    "0-0",
+                    "0-0",
+                    0,
+                    0,
+                    0,
+                    "+3"
+                  ]
+                },
+                {
+                  "name": "Sam Hauser",
+                  "values": [
+                    13,
+                    2,
+                    3,
+                    0,
+                    "1-6",
+                    "0-4",
+                    "0-0",
+                    1,
+                    0,
+                    1,
+                    "+8"
+                  ]
+                }
+              ],
+              "totals": [
+                "",
+                94,
+                53,
+                22,
+                "34-98",
+                "15-47",
+                "11-14",
+                5,
+                3,
+                5,
+                ""
+              ],
+              "starters": 5
+            }
+          ]
+        },
+        "opp": {
+          "name": "Spurs",
+          "groups": [
+            {
+              "label": "",
+              "columns": [
+                "MIN",
+                "PTS",
+                "REB",
+                "AST",
+                "FG",
+                "3PT",
+                "FT",
+                "STL",
+                "BLK",
+                "TO",
+                "+/-"
+              ],
+              "rows": [
+                {
+                  "name": "Victor Wembanyama",
+                  "values": [
+                    39,
+                    30,
+                    14,
+                    1,
+                    "12-22",
+                    "2-9",
+                    "4-6",
+                    1,
+                    0,
+                    1,
+                    "+4"
+                  ]
+                },
+                {
+                  "name": "De'Aaron Fox",
+                  "values": [
+                    20,
+                    3,
+                    5,
+                    5,
+                    "1-8",
+                    "1-2",
+                    "0-0",
+                    0,
+                    0,
+                    2,
+                    "-5"
+                  ]
+                },
+                {
+                  "name": "Devin Vassell",
+                  "values": [
+                    32,
+                    13,
+                    6,
+                    3,
+                    "4-9",
+                    "3-6",
+                    "2-3",
+                    0,
+                    0,
+                    1,
+                    "-12"
+                  ]
+                },
+                {
+                  "name": "Stephon Castle",
+                  "values": [
+                    36,
+                    15,
+                    5,
+                    5,
+                    "5-15",
+                    "3-10",
+                    "2-4",
+                    0,
+                    0,
+                    1,
+                    "-9"
+                  ]
+                },
+                {
+                  "name": "Dylan Harper",
+                  "values": [
+                    32,
+                    11,
+                    4,
+                    7,
+                    "5-14",
+                    "0-3",
+                    "1-1",
+                    0,
+                    0,
+                    3,
+                    "-13"
+                  ]
+                },
+                {
+                  "name": "Julian Champagnie",
+                  "values": [
+                    30,
+                    5,
+                    5,
+                    3,
+                    "2-5",
+                    "1-4",
+                    "0-0",
+                    0,
+                    1,
+                    1,
+                    "+4"
+                  ]
+                },
+                {
+                  "name": "Carter Bryant",
+                  "values": [
+                    22,
+                    7,
+                    3,
+                    0,
+                    "3-4",
+                    "1-2",
+                    "0-0",
+                    0,
+                    2,
+                    0,
+                    "-7"
+                  ]
+                },
+                {
+                  "name": "Harrison Barnes",
+                  "values": [
+                    14,
+                    0,
+                    2,
+                    0,
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    0,
+                    0,
+                    0,
+                    "-4"
+                  ]
+                },
+                {
+                  "name": "Tarris Reed Jr.",
+                  "values": [
+                    9,
+                    0,
+                    2,
+                    0,
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    0,
+                    0,
+                    2,
+                    "-14"
+                  ]
+                },
+                {
+                  "name": "Jordan McLaughlin",
+                  "values": [
+                    6,
+                    0,
+                    1,
+                    0,
+                    "0-1",
+                    "0-0",
+                    "0-0",
+                    0,
+                    1,
+                    0,
+                    "+6"
+                  ]
+                }
+              ],
+              "totals": [
+                "",
+                84,
+                47,
+                24,
+                "32-79",
+                "11-36",
+                "9-14",
+                1,
+                4,
+                11,
+                ""
+              ],
+              "starters": 5
+            }
+          ]
+        }
+      },
+      "videos": [
+        {
+          "id": "mB21vfZ5-1A",
+          "title": "Spurs at Celtics: full game highlights",
+          "channel": "NBA",
+          "kind": "full"
+        }
+      ]
     }
   ],
   "teamNews": {
