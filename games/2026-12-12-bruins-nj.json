@@ -1,0 +1,677 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Hughes brothers score 36 seconds apart as Devils top Bruins",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 3
+  },
+  "opp": {
+    "abbr": "NJ",
+    "name": "Devils",
+    "score": 5,
+    "record": "25–8–0"
+  },
+  "result": "L",
+  "record": "18–12–1",
+  "takeaway": "Jack and Luke Hughes scored 36 seconds apart early in the second to put New Jersey up 4–1, and Boston's rally fell short in a 5–3 loss as the Devils won their 10th straight; Nikita Zadorov is out at least two months.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      1,
+      1,
+      1
+    ],
+    "opp": [
+      2,
+      3,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "NJ 2, BOS 1",
+        "text": "Former Bruin Marc McLaughlin scored on the game's first shot at 2:56. Charlie McAvoy tied it 1–1 on a 5-on-3 at 7:19 after Jonas Siegenthaler and Brenden Dillon were penalized eight seconds apart. Timo Meier, coming out of the penalty box as another Boston 5-on-3 ended, scored shorthanded on a breakaway at 18:46. Hampus Lindholm left after a collision with Meier but returned for the second."
+      },
+      {
+        "label": "2nd period",
+        "score": "NJ 5, BOS 2",
+        "text": "Jack Hughes scored at 4:59 and Luke Hughes at 5:35 to make it 4–1. Casey Mittelstadt got Boston within 4–2 at 12:46, his team-leading 12th goal, set up by Frederic Brunet. Meier answered on the power play at 16:41 after Mark Kastelic was called for tripping."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: NJ 5, BOS 3",
+        "text": "Morgan Geekie broke in alone on Pavel Zacha's long pass and scored at 3:34 to make it 5–3, completing a Gordie Howe hat trick; he also fought Declan Chisholm. Boston got no closer, finishing with 20 shots to New Jersey's 24."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/12/sports/bruins-devils-game-score/"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-12-boston-bruins-new-jersey-devils-game-31-recap/"
+      },
+      {
+        "name": "NESN (Yahoo Sports)",
+        "url": "https://sports.yahoo.com/nhl/articles/marco-sturm-sounds-off-bruins-235953594.html"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nhl/game/_/gameId/401892909"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Morgan Geekie",
+      "line": "1 G · 1 A · 4 SOG · 3 HIT",
+      "note": "Scored on a third-period breakaway for his 11th goal and finished a Gordie Howe hat trick, but called the mistakes \"unacceptable at this point in the year.\""
+    },
+    {
+      "name": "Charlie McAvoy",
+      "line": "1 G · 1 A · 2 SOG · 24:23 TOI",
+      "note": "Tied it on a first-period 5-on-3, extending Boston's power-play goal streak to 10 games; Meier's shorthanded goal came off a turnover as that later 5-on-3 ended."
+    },
+    {
+      "name": "Casey Mittelstadt",
+      "line": "1 G · 1 SOG · 3 HIT",
+      "note": "His 12th goal pulled Boston within 4–2 and put him alone atop the team's goal list."
+    }
+  ],
+  "oppLine": "Timo Meier scored twice, once shorthanded and once on the power play; Jack and Luke Hughes each scored, and Connor Hellebuyck made 17 saves.",
+  "videos": [
+    {
+      "id": "INwVEzXy9F4",
+      "title": "Devils vs. Bruins: NHL highlights",
+      "channel": "NHL",
+      "kind": "full"
+    }
+  ],
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401892909"
+    },
+    "opp": {
+      "name": "Devils",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Luke Hughes",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                4,
+                1,
+                2,
+                "25:29"
+              ]
+            },
+            {
+              "name": "Nico Hischier",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                1,
+                1,
+                0,
+                "23:04"
+              ]
+            },
+            {
+              "name": "Dougie Hamilton",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                1,
+                3,
+                "22:16"
+              ]
+            },
+            {
+              "name": "Connor Brown",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                1,
+                "22:11"
+              ]
+            },
+            {
+              "name": "Jonas Siegenthaler",
+              "values": [
+                0,
+                0,
+                0,
+                "2",
+                0,
+                0,
+                1,
+                "21:44"
+              ]
+            },
+            {
+              "name": "Jack Hughes",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                3,
+                0,
+                0,
+                "21:15"
+              ]
+            },
+            {
+              "name": "Timo Meier",
+              "values": [
+                2,
+                0,
+                2,
+                "1",
+                2,
+                0,
+                0,
+                "18:39"
+              ]
+            },
+            {
+              "name": "Anton Silaev",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                2,
+                3,
+                2,
+                "18:14"
+              ]
+            },
+            {
+              "name": "Luke Evangelista",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                0,
+                0,
+                "16:28"
+              ]
+            },
+            {
+              "name": "Arseny Gritsyuk",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                0,
+                1,
+                1,
+                "16:25"
+              ]
+            },
+            {
+              "name": "Brenden Dillon",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                0,
+                0,
+                "14:19"
+              ]
+            },
+            {
+              "name": "Anthony Mantha",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                0,
+                0,
+                "13:37"
+              ]
+            },
+            {
+              "name": "Declan Chisholm",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                0,
+                1,
+                "11:37"
+              ]
+            },
+            {
+              "name": "Jesper Boqvist",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                2,
+                3,
+                0,
+                "10:06"
+              ]
+            },
+            {
+              "name": "Lenni Hameenaho",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                0,
+                1,
+                1,
+                "9:46"
+              ]
+            },
+            {
+              "name": "Amadeus Lombardi",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                0,
+                0,
+                "9:21"
+              ]
+            },
+            {
+              "name": "Marc McLaughlin",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                2,
+                2,
+                0,
+                "7:34"
+              ]
+            },
+            {
+              "name": "Ben Steeves",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                1,
+                1,
+                0,
+                "6:28"
+              ]
+            }
+          ],
+          "totals": [
+            5,
+            6,
+            11,
+            "",
+            24,
+            14,
+            12,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Connor Hellebuyck",
+              "values": [
+                20,
+                17,
+                ".850",
+                "60:00"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "boston": {
+      "name": "Bruins",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Charlie McAvoy",
+              "values": [
+                1,
+                1,
+                2,
+                "-2",
+                2,
+                3,
+                0,
+                "24:23"
+              ]
+            },
+            {
+              "name": "Mason Lohrei",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                3,
+                "20:57"
+              ]
+            },
+            {
+              "name": "Hampus Lindholm",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                1,
+                2,
+                "19:44"
+              ]
+            },
+            {
+              "name": "Fraser Minten",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                2,
+                0,
+                "19:14"
+              ]
+            },
+            {
+              "name": "JJ Peterka",
+              "values": [
+                0,
+                1,
+                1,
+                "-2",
+                2,
+                0,
+                0,
+                "18:23"
+              ]
+            },
+            {
+              "name": "Frederic Brunet",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                2,
+                0,
+                0,
+                "18:18"
+              ]
+            },
+            {
+              "name": "Pavel Zacha",
+              "values": [
+                0,
+                1,
+                1,
+                "-1",
+                0,
+                0,
+                0,
+                "18:16"
+              ]
+            },
+            {
+              "name": "Casey Mittelstadt",
+              "values": [
+                1,
+                0,
+                1,
+                "-1",
+                1,
+                3,
+                1,
+                "18:05"
+              ]
+            },
+            {
+              "name": "Morgan Geekie",
+              "values": [
+                1,
+                1,
+                2,
+                "-2",
+                4,
+                0,
+                0,
+                "17:39"
+              ]
+            },
+            {
+              "name": "Connor Clifton",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                5,
+                2,
+                "16:06"
+              ]
+            },
+            {
+              "name": "Will Borgen",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                2,
+                2,
+                "15:47"
+              ]
+            },
+            {
+              "name": "Marat Khusnutdinov",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                2,
+                0,
+                "15:12"
+              ]
+            },
+            {
+              "name": "Matthew Poitras",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                1,
+                1,
+                "15:04"
+              ]
+            },
+            {
+              "name": "James Hagens",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                2,
+                0,
+                0,
+                "14:38"
+              ]
+            },
+            {
+              "name": "Ivan Ivan",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                1,
+                "11:56"
+              ]
+            },
+            {
+              "name": "Sean Kuraly",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                1,
+                0,
+                "10:41"
+              ]
+            },
+            {
+              "name": "Tanner Jeannot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                2,
+                0,
+                "9:00"
+              ]
+            },
+            {
+              "name": "Mark Kastelic",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                3,
+                0,
+                "8:56"
+              ]
+            }
+          ],
+          "totals": [
+            3,
+            6,
+            9,
+            "",
+            20,
+            25,
+            12,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Jeremy Swayman",
+              "values": [
+                24,
+                19,
+                ".792",
+                "57:57"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-12-bruins-nj",
+  "date": "2026-12-12"
+}

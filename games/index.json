@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-12-bruins-nj",
+      "team": "bruins",
+      "date": "2026-12-12",
+      "home": true,
+      "opp": "Devils",
+      "oppAbbr": "NJ",
+      "bos": 3,
+      "oppScore": 5,
+      "result": "L",
+      "record": "18–12–1",
+      "headline": "Hughes brothers score 36 seconds apart as Devils top Bruins",
+      "ot": false
+    },
+    {
       "id": "2026-12-11-celtics-sa",
       "team": "celtics",
       "date": "2026-12-11",
