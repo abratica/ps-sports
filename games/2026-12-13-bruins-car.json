@@ -1,0 +1,669 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Hurricanes pull away from depleted Bruins",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 1
+  },
+  "opp": {
+    "abbr": "CAR",
+    "name": "Hurricanes",
+    "score": 4,
+    "record": "25–4–3"
+  },
+  "result": "L",
+  "record": "18–13–1",
+  "takeaway": "Carolina scored 1:45 in and pulled away on second-period goals by William Carrier and Jackson Blake, beating Boston 4–1 as the Bruins were outshot 36–17 and lost for the third time in four games, with Hampus Lindholm out.",
+  "videos": [
+    {
+      "id": "XMvKDrv1xqE",
+      "title": "Bruins vs. Hurricanes: NHL highlights",
+      "channel": "NHL",
+      "kind": "full"
+    }
+  ],
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      1,
+      0,
+      0
+    ],
+    "opp": [
+      1,
+      2,
+      1
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 1, CAR 1",
+        "text": "Jordan Staal blocked a Mason Lohrei shot, went the other way and scored at 1:45, his 200th goal with Carolina. Marat Khusnutdinov tied it 1–1 at 15:49 on one of Boston's three first-period shots, set up by Casey Mittelstadt and Jonathan Aspirot."
+      },
+      {
+        "label": "2nd period",
+        "score": "CAR 3, BOS 1",
+        "text": "William Carrier tapped in a loose puck at 6:03 after Andrei Svechnikov's pass deflected off Connor Clifton's skate, making it 2–1. Jackson Blake scored from above the right circle at 18:17 for a 3–1 lead and extended his point streak to 10 games."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: CAR 4, BOS 1",
+        "text": "Pyotr Kochetkov stopped JJ Peterka and Morgan Geekie early in the period. Logan Stankoven scored at 11:13 after Matthew Poitras lost the puck, ending a 12-game goal drought. Boston went 0-for-2 on the power play, ending its 10-game power-play goal streak."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/news/boston-bruins-carolina-hurricanes-game-recap-december-13-2026"
+      },
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nhl/recap?gameId=401892922"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-13-bruins-postgame-hurricanes-another-tough-lesson-against-nhl-best/"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Marat Khusnutdinov",
+      "line": "1 G · 4 SOG · 15:41 TOI",
+      "note": "Tied it in the first period, his second goal in three games and fifth of the season."
+    },
+    {
+      "name": "Michael DiPietro",
+      "line": "32 SV · 36 SA · .889 SV%",
+      "note": "Kept it 1–1 through the first in his ninth start; Marco Sturm said he \"gave us at least a chance to stay in the game.\""
+    },
+    {
+      "name": "Casey Mittelstadt",
+      "line": "1 A · 1 SOG · 16:57 TOI",
+      "note": "Set up Boston's only goal, while Lohrei and Clifton were each minus-4, on the ice for all four Carolina goals."
+    }
+  ],
+  "oppLine": "Jordan Staal, William Carrier, Jackson Blake and Logan Stankoven scored, Stankoven adding an assist; Pyotr Kochetkov made 16 saves and Nikolaj Ehlers had six shots in his return.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401892922"
+    },
+    "boston": {
+      "name": "Bruins",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Charlie McAvoy",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                2,
+                1,
+                "22:11"
+              ]
+            },
+            {
+              "name": "Will Borgen",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                2,
+                0,
+                "20:18"
+              ]
+            },
+            {
+              "name": "Jonathan Aspirot",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                0,
+                3,
+                2,
+                "19:43"
+              ]
+            },
+            {
+              "name": "Connor Clifton",
+              "values": [
+                0,
+                0,
+                0,
+                "-4",
+                0,
+                3,
+                3,
+                "19:10"
+              ]
+            },
+            {
+              "name": "Frederic Brunet",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                4,
+                "18:42"
+              ]
+            },
+            {
+              "name": "Mason Lohrei",
+              "values": [
+                0,
+                0,
+                0,
+                "-4",
+                0,
+                0,
+                1,
+                "18:31"
+              ]
+            },
+            {
+              "name": "Pavel Zacha",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                0,
+                0,
+                "18:24"
+              ]
+            },
+            {
+              "name": "Morgan Geekie",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                3,
+                0,
+                0,
+                "17:43"
+              ]
+            },
+            {
+              "name": "Casey Mittelstadt",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                1,
+                0,
+                0,
+                "16:57"
+              ]
+            },
+            {
+              "name": "Marat Khusnutdinov",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                4,
+                0,
+                0,
+                "15:41"
+              ]
+            },
+            {
+              "name": "Fraser Minten",
+              "values": [
+                0,
+                0,
+                0,
+                "-2",
+                0,
+                2,
+                3,
+                "14:56"
+              ]
+            },
+            {
+              "name": "Tanner Jeannot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                3,
+                1,
+                "14:51"
+              ]
+            },
+            {
+              "name": "Mark Kastelic",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                1,
+                2,
+                "14:40"
+              ]
+            },
+            {
+              "name": "James Hagens",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                1,
+                0,
+                "13:55"
+              ]
+            },
+            {
+              "name": "Sean Kuraly",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                0,
+                "13:30"
+              ]
+            },
+            {
+              "name": "JJ Peterka",
+              "values": [
+                0,
+                0,
+                0,
+                "-2",
+                2,
+                1,
+                0,
+                "12:26"
+              ]
+            },
+            {
+              "name": "Matthew Poitras",
+              "values": [
+                0,
+                0,
+                0,
+                "-3",
+                0,
+                1,
+                0,
+                "11:54"
+              ]
+            },
+            {
+              "name": "Ivan Ivan",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                0,
+                0,
+                "10:45"
+              ]
+            }
+          ],
+          "totals": [
+            1,
+            2,
+            3,
+            "",
+            17,
+            19,
+            17,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Michael DiPietro",
+              "values": [
+                36,
+                32,
+                ".889",
+                "59:43"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Hurricanes",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "K'Andre Miller",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                4,
+                2,
+                0,
+                "21:42"
+              ]
+            },
+            {
+              "name": "Sean Walker",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                3,
+                0,
+                0,
+                "20:19"
+              ]
+            },
+            {
+              "name": "Jaccob Slavin",
+              "values": [
+                0,
+                0,
+                0,
+                "2",
+                2,
+                0,
+                0,
+                "19:40"
+              ]
+            },
+            {
+              "name": "Jalen Chatfield",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                0,
+                0,
+                "18:56"
+              ]
+            },
+            {
+              "name": "Jordan Staal",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                4,
+                3,
+                1,
+                "18:17"
+              ]
+            },
+            {
+              "name": "Shayne Gostisbehere",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                1,
+                0,
+                "18:13"
+              ]
+            },
+            {
+              "name": "Seth Jarvis",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                3,
+                2,
+                0,
+                "18:08"
+              ]
+            },
+            {
+              "name": "Nikolaj Ehlers",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                6,
+                0,
+                2,
+                "17:46"
+              ]
+            },
+            {
+              "name": "Sebastian Aho",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                3,
+                0,
+                0,
+                "17:04"
+              ]
+            },
+            {
+              "name": "Andrei Svechnikov",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                1,
+                2,
+                0,
+                "16:29"
+              ]
+            },
+            {
+              "name": "Alexander Nikishin",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                1,
+                1,
+                "16:05"
+              ]
+            },
+            {
+              "name": "Jordan Martinook",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                0,
+                "15:18"
+              ]
+            },
+            {
+              "name": "Jackson Blake",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                3,
+                0,
+                0,
+                "14:36"
+              ]
+            },
+            {
+              "name": "Taylor Hall",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                0,
+                1,
+                0,
+                "14:01"
+              ]
+            },
+            {
+              "name": "Logan Stankoven",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                1,
+                0,
+                0,
+                "13:41"
+              ]
+            },
+            {
+              "name": "Mark Jankowski",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                0,
+                "13:31"
+              ]
+            },
+            {
+              "name": "Nicolas Deslauriers",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                9,
+                0,
+                "11:31"
+              ]
+            },
+            {
+              "name": "William Carrier",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                2,
+                2,
+                0,
+                "10:43"
+              ]
+            }
+          ],
+          "totals": [
+            4,
+            4,
+            8,
+            "",
+            36,
+            23,
+            4,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Pyotr Kochetkov",
+              "values": [
+                17,
+                16,
+                ".941",
+                "60:00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-13-bruins-car",
+  "date": "2026-12-13"
+}
