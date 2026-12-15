@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "teams": {
   "celtics": {
    "season": "2026–27",
@@ -228,7 +228,7 @@
      "home": true,
      "opp": "Wizards",
      "oppAbbr": "WSH",
-     "tv": "ESPN"
+     "tv": "ESPN · NBC Sports Boston"
     },
     {
      "date": "2026-12-18",
@@ -283,7 +283,8 @@
      "time": "9:30 PM",
      "home": false,
      "opp": "Jazz",
-     "oppAbbr": "UTAH"
+     "oppAbbr": "UTAH",
+     "tv": "NBC Sports Boston"
     },
     {
      "date": "2027-01-02",
@@ -291,14 +292,15 @@
      "home": false,
      "opp": "Trail Blazers",
      "oppAbbr": "POR",
-     "tv": "NBA TV"
+     "tv": "NBC Sports Boston · NBA TV"
     },
     {
      "date": "2027-01-04",
      "time": "9:00 PM",
      "home": false,
      "opp": "Suns",
-     "oppAbbr": "PHX"
+     "oppAbbr": "PHX",
+     "tv": "NBC Sports Boston"
     },
     {
      "date": "2027-01-07",

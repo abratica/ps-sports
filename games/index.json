@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-14-celtics-wsh",
+      "team": "celtics",
+      "date": "2026-12-14",
+      "home": true,
+      "opp": "Wizards",
+      "oppAbbr": "WSH",
+      "bos": 134,
+      "oppScore": 103,
+      "result": "W",
+      "record": "18–8",
+      "headline": "Scheierman's 25 and 14 off the bench power Celtics rout",
+      "ot": false
+    },
+    {
       "id": "2026-12-13-celtics-bkn",
       "team": "celtics",
       "date": "2026-12-13",

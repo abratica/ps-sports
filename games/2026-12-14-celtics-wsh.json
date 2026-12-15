@@ -1,0 +1,99 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Scheierman's 25 and 14 off the bench power Celtics rout",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 134
+  },
+  "opp": {
+    "abbr": "WSH",
+    "name": "Wizards",
+    "score": 103,
+    "record": "9–17"
+  },
+  "result": "W",
+  "record": "18–8",
+  "takeaway": "Baylor Scheierman had 25 points, a career-high 14 rebounds and five threes off the bench as Boston, resting Jayson Tatum, led 40–22 after one quarter and routed Washington 134–103 for its sixth straight win and first place in the East.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      40,
+      31,
+      33,
+      30
+    ],
+    "opp": [
+      22,
+      25,
+      29,
+      27
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 40, WSH 22",
+        "text": "Paul George's two threes sparked an 8–0 run that made it 21–11 with 6:52 left, and Boston was up 30–14 with 3:55 to go. Derrick White scored 15 in the quarter and Jordan Walsh had 8 quick points, while Boston turned nine offensive rebounds into 11 second-chance points."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 71, WSH 47",
+        "text": "A 16–0 run pushed the lead to 58–31; Luka Garza hit a three, blocked an Anthony Davis dunk attempt and finished a fast-break layup during it. AJ Dybantsa went scoreless in the half."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 104, WSH 76",
+        "text": "Walsh opened the half with a three, and Boston led 84–51 with nine minutes left. Dybantsa scored 10 in the quarter, but Scheierman added 10 of his own, including a pull-up that made it 92–67 with about four minutes left."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 134, WSH 103",
+        "text": "Scheierman left to a standing ovation with about four minutes to go, and rookie Dillon Mitchell's alley-oop dunk from Devin Carter at the buzzer was his first NBA basket."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/14/sports/celtics-wizards-game-score/"
+      },
+      {
+        "name": "CelticsBlog (Yahoo Sports)",
+        "url": "https://sports.yahoo.com/nba/articles/celtics-steamroll-wizards-134-103-030347006.html"
+      },
+      {
+        "name": "Boston.com",
+        "url": "https://www.boston.com/sports/boston-celtics/2026/12/14/baylor-scheierman-does-everything-as-celtics-blowout-wizards-start-to-finish-7-takeaways/"
+      },
+      {
+        "name": "Celtics On SI",
+        "url": "https://www.si.com/nba/celtics/onsi/what-the-box-score-won-t-tell-you-about-celtics-43-assist-rout-of-wizards-without-jayson-tatum-01m9vzvanz2q"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Baylor Scheierman",
+      "line": "25 PTS · 14 REB · 5 AST · 9-12 FG · 5-7 3PT",
+      "note": "A career-high 14 rebounds off the bench; he joined Payton Pritchard as the only Celtics with 25 points, 10 rebounds, 5 assists and 5 threes as a reserve."
+    },
+    {
+      "name": "Derrick White",
+      "line": "23 PTS · 9 AST · 8-18 FG · 3-8 3PT",
+      "note": "Scored 15 in the first quarter to set the tone; \"When he plays at this level, we're just a different team,\" Joe Mazzulla said."
+    },
+    {
+      "name": "Luka Garza",
+      "line": "20 PTS · 7-11 FG · 3 BLK",
+      "note": "Keyed the second-quarter 16–0 run with a three, a block on Anthony Davis and a fast-break layup."
+    }
+  ],
+  "oppLine": "Anthony Davis had 25 points and 13 rebounds; AJ Dybantsa scored 15 on 5-of-17 shooting, all after halftime.",
+  "id": "2026-12-14-celtics-wsh",
+  "date": "2026-12-14"
+}
