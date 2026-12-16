@@ -2,13 +2,8 @@
   "issue": "2026-12-15",
   "games": {
     "celtics": {
-      "box": "added",
-      "video_notes": [
-        "feeds: nothing",
-        "search '\"Wizards at Celtics\" full game highlights December 14, 2026': 20 results",
-        "search hit vpUzueuy4Go [NBA]: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 14, 2026"
-      ],
-      "video": "added vpUzueuy4Go (NBA)"
+      "box": "ok",
+      "video": "ok"
     }
   }
 }
