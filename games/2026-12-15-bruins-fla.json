@@ -1,0 +1,685 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Peterka beats the clock as Bruins rally past Panthers",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 4
+  },
+  "opp": {
+    "abbr": "FLA",
+    "name": "Panthers",
+    "score": 3,
+    "record": "20–10–5"
+  },
+  "result": "W",
+  "record": "19–13–1",
+  "takeaway": "Down 3–1 early in the third, Boston tied it on goals by Charlie McAvoy and Jonathan Aspirot, then won 4–3 on JJ Peterka's goal with three seconds left in overtime, snapping a two-game skid and Jacob Markstrom's eight-game win streak.",
+  "videos": [
+    {
+      "id": "woWYbzVd0PU",
+      "title": "Panthers vs. Bruins: NHL highlights",
+      "channel": "NHL",
+      "kind": "full"
+    }
+  ],
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "OT"
+    ],
+    "boston": [
+      1,
+      0,
+      2,
+      1
+    ],
+    "opp": [
+      2,
+      0,
+      1,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "FLA 2, BOS 1",
+        "text": "Sam Reinhart tipped in Brady Tkachuk's shot on a power play at 2:02, Florida's first shot of the game, after Jonathan Aspirot's early tripping penalty. Matt Poitras tied it 1–1 at 10:20 off Mason Lohrei's pass across the slot, but Sandis Vilmanis put Florida back ahead 2–1 with 62 seconds left. Brad Marchand left after contact with Aaron Ekblad and returned for the second."
+      },
+      {
+        "label": "2nd period",
+        "score": "FLA 2, BOS 1",
+        "text": "No scoring. Florida outshot Boston 14–6 and had nine of the period's first 10 shots, but Jeremy Swayman kept it a one-goal game."
+      },
+      {
+        "label": "3rd period",
+        "score": "BOS 3, FLA 3",
+        "text": "Tkachuk's shot went in off Lohrei at 1:16 for a 3–1 Florida lead. Sean Kuraly drew a high-sticking double minor on Aleksander Barkov, and Charlie McAvoy scored 10 seconds into it at 6:44 to make it 3–2. Aspirot tied it 3–3 at 13:48 on the rebound of Marat Khusnutdinov's shot, his first goal of the season, and it stood after Florida's goaltender-interference challenge. Boston outshot Florida 16–6 in the period."
+      },
+      {
+        "label": "Overtime",
+        "score": "Final: BOS 4, FLA 3",
+        "text": "JJ Peterka took McAvoy's pass near his own blue line, went in alone and lifted the puck over Markstrom with three seconds left for his 10th goal."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/news/florida-panthers-boston-bruins-game-recap-december-15-2026"
+      },
+      {
+        "name": "AP (Boston.com)",
+        "url": "https://www.boston.com/sports/boston-bruins/2026/12/15/jj-peterkas-goal-in-closing-seconds-of-ot-lifts-bruins-past-panthers-4-3/"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-15-boston-bruins-florida-panthers-game-33-recap/"
+      },
+      {
+        "name": "Florida Hockey Now",
+        "url": "https://floridahockeynow.com/boston-bruins-4-florida-panthers-3-ot-game-summary-recap-dec-15-2026-peterka-wins-it/"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nhl/recap/_/gameId/401892931"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "JJ Peterka",
+      "line": "1 G · 4 SOG · 21:07 TOI",
+      "note": "Scored the winner with three seconds left in overtime, his 10th goal of the season; \"Plenty of time,\" he said of the final seconds."
+    },
+    {
+      "name": "Charlie McAvoy",
+      "line": "1 G · 1 A · 4 HIT · 27:20 TOI",
+      "note": "Scored on the power play and set up Peterka's winner in his 600th NHL game, the 13th Boston defenseman to reach 600."
+    },
+    {
+      "name": "Jonathan Aspirot",
+      "line": "1 G · 3 HIT · 21:03 TOI",
+      "note": "Tied it with 6:12 left for his first goal of the season, though his early tripping penalty led to Florida's opening goal."
+    }
+  ],
+  "oppLine": "Brady Tkachuk scored his 17th goal and set up Sam Reinhart's franchise-leading 90th power-play goal; Jacob Markstrom made 32 saves on 36 shots.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401892931"
+    },
+    "boston": {
+      "name": "Bruins",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Charlie McAvoy",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                2,
+                4,
+                0,
+                "27:20"
+              ]
+            },
+            {
+              "name": "JJ Peterka",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                4,
+                0,
+                0,
+                "21:07"
+              ]
+            },
+            {
+              "name": "Jonathan Aspirot",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                2,
+                3,
+                1,
+                "21:03"
+              ]
+            },
+            {
+              "name": "Mason Lohrei",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                2,
+                1,
+                1,
+                "20:04"
+              ]
+            },
+            {
+              "name": "Fraser Minten",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                3,
+                0,
+                "19:59"
+              ]
+            },
+            {
+              "name": "Pavel Zacha",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                1,
+                0,
+                0,
+                "19:58"
+              ]
+            },
+            {
+              "name": "Casey Mittelstadt",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                2,
+                0,
+                0,
+                "19:06"
+              ]
+            },
+            {
+              "name": "Frederic Brunet",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                2,
+                1,
+                0,
+                "18:29"
+              ]
+            },
+            {
+              "name": "Will Borgen",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                3,
+                2,
+                1,
+                "18:21"
+              ]
+            },
+            {
+              "name": "Marat Khusnutdinov",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                3,
+                1,
+                0,
+                "16:57"
+              ]
+            },
+            {
+              "name": "Tanner Jeannot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                7,
+                1,
+                "16:06"
+              ]
+            },
+            {
+              "name": "Connor Clifton",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                1,
+                3,
+                3,
+                "15:55"
+              ]
+            },
+            {
+              "name": "Morgan Geekie",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                4,
+                1,
+                0,
+                "15:16"
+              ]
+            },
+            {
+              "name": "James Hagens",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                1,
+                "14:28"
+              ]
+            },
+            {
+              "name": "Matthew Poitras",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                2,
+                0,
+                0,
+                "13:27"
+              ]
+            },
+            {
+              "name": "Sean Kuraly",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                4,
+                0,
+                1,
+                "11:16"
+              ]
+            },
+            {
+              "name": "Mark Kastelic",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                3,
+                0,
+                "11:14"
+              ]
+            },
+            {
+              "name": "Alex Steeves",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                0,
+                "9:16"
+              ]
+            }
+          ],
+          "totals": [
+            4,
+            6,
+            10,
+            "",
+            36,
+            29,
+            9,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Jeremy Swayman",
+              "values": [
+                31,
+                28,
+                ".903",
+                "64:57"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Panthers",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Seth Jones",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                2,
+                3,
+                2,
+                "27:58"
+              ]
+            },
+            {
+              "name": "Sam Reinhart",
+              "values": [
+                1,
+                0,
+                1,
+                "-2",
+                4,
+                1,
+                1,
+                "23:01"
+              ]
+            },
+            {
+              "name": "Gustav Forsling",
+              "values": [
+                0,
+                0,
+                0,
+                "2",
+                0,
+                0,
+                1,
+                "23:01"
+              ]
+            },
+            {
+              "name": "Niko Mikkola",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                1,
+                1,
+                "22:09"
+              ]
+            },
+            {
+              "name": "Carter Verhaeghe",
+              "values": [
+                0,
+                0,
+                0,
+                "-3",
+                3,
+                0,
+                0,
+                "21:32"
+              ]
+            },
+            {
+              "name": "Aleksander Barkov",
+              "values": [
+                0,
+                1,
+                1,
+                "-3",
+                1,
+                0,
+                0,
+                "21:11"
+              ]
+            },
+            {
+              "name": "Aaron Ekblad",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                4,
+                0,
+                1,
+                "20:59"
+              ]
+            },
+            {
+              "name": "Sam Bennett",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                3,
+                1,
+                "19:01"
+              ]
+            },
+            {
+              "name": "Anton Lundell",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                5,
+                1,
+                2,
+                "17:54"
+              ]
+            },
+            {
+              "name": "Brady Tkachuk",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                3,
+                3,
+                1,
+                "15:54"
+              ]
+            },
+            {
+              "name": "Eetu Luostarinen",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                1,
+                6,
+                0,
+                "15:49"
+              ]
+            },
+            {
+              "name": "Sandis Vilmanis",
+              "values": [
+                1,
+                0,
+                1,
+                "2",
+                2,
+                2,
+                1,
+                "15:35"
+              ]
+            },
+            {
+              "name": "Dmitry Kulikov",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                2,
+                2,
+                "14:31"
+              ]
+            },
+            {
+              "name": "Uvis Balinskis",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                1,
+                2,
+                "12:42"
+              ]
+            },
+            {
+              "name": "Brad Marchand",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                1,
+                0,
+                "11:57"
+              ]
+            },
+            {
+              "name": "Lars Eller",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                1,
+                1,
+                1,
+                "11:40"
+              ]
+            },
+            {
+              "name": "Bokondji Imama",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                3,
+                0,
+                "8:31"
+              ]
+            },
+            {
+              "name": "Garnet Hathaway",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                3,
+                1,
+                "7:16"
+              ]
+            }
+          ],
+          "totals": [
+            3,
+            4,
+            7,
+            "",
+            31,
+            31,
+            17,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Jacob Markstrom",
+              "values": [
+                36,
+                32,
+                ".889",
+                "64:57"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-15-bruins-fla",
+  "date": "2026-12-15"
+}
