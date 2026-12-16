@@ -52,6 +52,61 @@
     if (!m) return "";
     return ((+m[1] % 12) + (m[3].toUpperCase() === "P" ? 12 : 0)) * 60 + (+(m[2] || 0));
   };
+  /* Local time. Every game time in the issues and schedule is Eastern ("7:00 PM"). The app shows it in the
+     viewer's own time zone, read from the phone, with a short zone label ("6:00 PM CT"). Anyone on Eastern
+     time sees the times exactly as written, with no label. Game-day logic (what counts as today, when the
+     scoreboard and Listen live appear) stays on Eastern time. */
+  const ET_TZ = "America/New_York";
+  const HERE_TZ = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ET_TZ; } catch { return ET_TZ; } })();
+  const zoneParts = (ms, tz) => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, year: "numeric", month: "2-digit",
+    day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZoneName: "short" }).formatToParts(new Date(ms)).map((x) => [x.type, x.value]));
+  const wallMs = (p) => Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute);
+  function localTime(date, time) {   // ("2026-12-16", "7:00 PM") -> { time: "6:00 PM", zone: "CT", shift: 0 }
+    const out = { time: time || "", zone: "", shift: 0 };
+    const mins = clockMin(time);
+    if (HERE_TZ === ET_TZ || mins === "" || !/^\d{4}-\d{2}-\d{2}$/.test(String(date || ""))) return out;
+    try {
+      const [y, m, d] = date.split("-").map(Number);
+      const wall = Date.UTC(y, m - 1, d, Math.floor(mins / 60), mins % 60);
+      let ms = wall - (wallMs(zoneParts(wall, ET_TZ)) - wall);
+      ms += wall - wallMs(zoneParts(ms, ET_TZ));   // second pass, for daylight-saving edges
+      const p = zoneParts(ms, HERE_TZ);
+      if (wallMs(p) === wall) return out;   // same clock as Eastern (e.g. Toronto, Detroit)
+      const h = +p.hour % 24;
+      out.time = `${h % 12 || 12}:${p.minute} ${h < 12 ? "AM" : "PM"}`;
+      out.shift = Math.round((Date.UTC(+p.year, +p.month - 1, +p.day) - Date.UTC(y, m - 1, d)) / 864e5);
+      out.zone = String(p.timeZoneName || "").replace(/^([A-Z])[SD]T$/, "$1T");   // CST/CDT -> CT
+    } catch { /* fall back to Eastern as written */ }
+    return out;
+  }
+  const dayNote = (l) => l.shift > 0 ? " (next day)" : l.shift < 0 ? " (day before)" : "";
+  // "6:00 PM CT" (or the fallback when there's no time yet)
+  const timeText = (date, time, fallback = "TBD") => {
+    if (!time) return fallback;
+    const l = localTime(date, time);
+    return `${l.time}${l.zone ? ` ${l.zone}` : ""}${dayNote(l)}`;
+  };
+  // Big clock style: "6:00" with "PM CT" in the small span
+  const timeHtml = (date, time, cls) => {
+    const l = localTime(date, time);
+    const tm = String(l.time).match(/^(\d{1,2}:\d{2})\s*([AP]M)$/i);
+    if (!tm) return esc(time || "TBD");
+    return `${esc(tm[1])}<span${cls ? ` class="${cls}"` : ""}>${esc(tm[2].toUpperCase())}${l.zone ? ` ${esc(l.zone)}` : ""}${esc(dayNote(l))}</span>`;
+  };
+  // An "off" line ("Next: Thu, Dec 17 vs Blues, 7:00 PM") -> its parts, with the time in local time.
+  function offParts(text, issueDate) {
+    const t = String(text || "").replace(/^Next:\s*/i, "");
+    const m = t.match(/^(.*?)(?:,\s*)(\d{1,2}:\d{2}\s*[AP]M|TBD)$/i);
+    const what = m ? m[1] : t;
+    let time = m ? m[2] : "";
+    const md = what.match(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})\b/i);
+    if (time && !/TBD/i.test(time) && md && /^\d{4}-\d{2}/.test(String(issueDate || ""))) {
+      const mo = "janfebmaraprmayjunjulaugsepoctnovdec".indexOf(md[1].slice(0, 3).toLowerCase()) / 3 + 1;
+      const y = +issueDate.slice(0, 4) + (mo < +issueDate.slice(5, 7) ? 1 : 0);
+      time = timeText(`${y}-${String(mo).padStart(2, "0")}-${String(+md[2]).padStart(2, "0")}`, time);
+    }
+    return { what, time };
+  }
   const safeUrl = (u) => /^https:\/\//.test(String(u || "")) ? u : "";
   function pageHref(url) {
     // On Android, try the full Chrome app (its own tab) rather than the in-app browser sheet.
@@ -270,17 +325,18 @@
     const [L, R] = away ? [bos, them] : [them, bos];
     const block = (t, side) => `<div class="sb-team sb-${t.cls}" style="--c:${t.color}">
         <div class="sb-side">${side}</div>${t.img || ""}<div class="sb-ab">${esc(t.ab)}</div><div class="sb-rec">${esc(t.rec || "")}</div></div>`;
-    const mins = clockMin(g.time);
-    const when = mins !== "" && mins < 17 * 60 ? "TODAY" : "TONIGHT";
-    const tm = String(g.time || "").match(/^(\d{1,2}:\d{2})\s*([AP]M)$/i);
-    const timeHtml = tm ? `${esc(tm[1])}<span class="sb-ampm">${esc(tm[2].toUpperCase())}</span>` : esc(g.time || "TBD");
+    const gdate = ymd ? `${ymd.slice(0, 4)}-${ymd.slice(4, 6)}-${ymd.slice(6, 8)}` : "";
+    const lt = localTime(gdate, g.time);
+    const mins = clockMin(lt.time);
+    const when = lt.shift ? "" : mins !== "" && mins < 17 * 60 ? "TODAY" : "TONIGHT";
+    const clock = timeHtml(gdate, g.time, "sb-ampm");
     const attrs = league ? ` href="https://www.espn.com/${league}/scoreboard/_/date/${ymd}" target="_blank" rel="noopener" data-league="${league}" data-abbr="${ESPN_ABBR[g.teamKey] || ""}"` : "";
     const tag = league ? "a" : "div";
     return `<${tag} class="board-row sb"${attrs} data-away="${away ? 1 : 0}" data-team="${esc(g.teamKey)}">
         <div class="sb-grid">
           ${block(L, "AWAY")}
           <div class="sb-mid">
-            <div class="sb-pre"><div class="sb-when">${when}</div><div class="sb-time">${timeHtml}</div>${g.venue ? `<div class="sb-venue">${esc(g.venue)}</div>` : ""}</div>
+            <div class="sb-pre"><div class="sb-when">${when}</div><div class="sb-time">${clock}</div>${g.venue ? `<div class="sb-venue">${esc(g.venue)}</div>` : ""}</div>
             <div class="sb-live" hidden><div class="sb-digits"><div class="sb-dg" data-side="L"></div><div class="sb-dg" data-side="R"></div></div><div class="sb-clock"></div></div>
             ${g.tv ? `<div class="board-tv sb-tv"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 21h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>${esc(String(g.tv).split(" · ")[0])}</div>` : ""}
           </div>
@@ -301,14 +357,12 @@
   }
   const cuChev = () => chevronRight.replace("ta-chev", "cu-chev");   // tap a game for its preview
   // Coming up: the next game for each in-season team not playing today, below Last night.
-  function comingUp(off, today) {
+  function comingUp(off, today, date) {
     const todays = (today || []).map((g) => `<li class="cu-today" data-pv="${esc(g.teamKey)}" role="button" tabindex="0" style="${teamVar(g.teamKey)}"><span class="cu-mark">${teamLogo(g.teamKey, "cu-logo", darkTheme())}<span class="chip" aria-hidden="true"></span></span><b>${esc(g.team)}</b>
-        <span class="cu-what"><span class="cu-tag">TODAY</span> ${esc(g.matchup || "")}</span>${g.time ? `<span class="cu-time">${esc(g.time)}</span>` : ""}${cuChev()}</li>`).join("");
+        <span class="cu-what"><span class="cu-tag">TODAY</span> ${esc(g.matchup || "")}</span>${g.time ? `<span class="cu-time">${esc(timeText(date, g.time))}</span>` : ""}${cuChev()}</li>`).join("");
     if (!todays && (!off || !off.length)) return "";
     const rows = todays + (off || []).map((o) => {
-      const t = String(o.text || "").replace(/^Next:\s*/i, "");
-      const m = t.match(/^(.*?)(?:,\s*)(\d{1,2}:\d{2}\s*[AP]M|TBD)$/i);
-      const what = m ? m[1] : t, time = m ? m[2] : "";
+      const { what, time } = offParts(o.text, date);
       const w = what.match(/^(.*?)\s+((?:vs|at)\s.+)$/i);
       return `<li class="cu-off" data-team="${esc(o.teamKey)}" data-pv="${esc(o.teamKey)}" role="button" tabindex="0" style="${teamVar(o.teamKey)}"><span class="cu-mark">${teamLogo(o.teamKey, "cu-logo", darkTheme())}<span class="chip" aria-hidden="true"></span></span><b>${esc(o.team)}</b>
         <span class="cu-what">${w ? `<span class="cu-date">${esc(w[1])}</span> · ${esc(w[2])}` : esc(what)}</span>${time ? `<span class="cu-time">${esc(time)}</span>` : ""}${cuChev()}</li>`;
@@ -359,7 +413,7 @@
     // Teams tab: swap "Today · …" for the next game too.
     const day0 = new Date(n.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
     const tn = root.querySelector(`.team-next[data-team="${team}"]`);
-    if (tn) tn.textContent = `Next · ${day0} ${n.home === false ? "at" : "vs"} ${n.opp}, ${n.time || "TBD"}`;
+    if (tn) tn.textContent = `Next · ${day0} ${n.home === false ? "at" : "vs"} ${n.opp}, ${timeText(n.date, n.time)}`;
     let list = root.querySelector(".cu-list");
     if (!list) {   // no Coming up section yet (e.g. every in-season team played today): add one
       const sec = document.createElement("section");
@@ -378,7 +432,7 @@
     li.dataset.pv = team; li.dataset.pvdate = n.date; li.setAttribute("role", "button"); li.tabIndex = 0;
     li.setAttribute("style", teamVar(team));
     li.innerHTML = `<span class="cu-mark">${teamLogo(team, "cu-logo", darkTheme())}<span class="chip" aria-hidden="true"></span></span><b>${esc(TEAM_NAME[team] || team)}</b>
-      <span class="cu-what"><span class="cu-date">${esc(day)}</span> · ${esc(`${n.home === false ? "at" : "vs"} ${n.opp}`)}</span><span class="cu-time">${esc(n.time || "TBD")}</span>${cuChev()}`;
+      <span class="cu-what"><span class="cu-date">${esc(day)}</span> · ${esc(`${n.home === false ? "at" : "vs"} ${n.opp}`)}</span><span class="cu-time">${esc(timeText(n.date, n.time))}</span>${cuChev()}`;
     list.appendChild(li);
     // Keep the list in date order: date the other teams' rows from the schedule, then sort.
     list.querySelectorAll("li.cu-off[data-team]").forEach((o) => {
@@ -733,7 +787,8 @@
       const has = ALL && ALL[lg];
       const today = (data.today || []).find((g) => g.teamKey === k);
       const off = (data.off || []).find((o) => o.teamKey === k);
-      const next = today ? `Today · ${today.time} ${today.matchup}` : off ? String(off.text || "").replace(/^Next:\s*/, "Next · ") : "";
+      const offP = off ? offParts(off.text, data.date) : null;
+      const next = today ? `Today · ${timeText(data.date, today.time)} ${today.matchup}` : offP ? `Next · ${offP.what}${offP.time ? `, ${offP.time}` : ""}` : "";
       // First 3 stories show; the rest sit behind "See more".
       const items = (news[k] || []).map((n, i) => `<details class="tn-item${i >= 3 ? " tn-extra" : ""}"${i >= 3 ? " hidden" : ""}>
           <summary><span class="tn-h">${esc(n.headline)}</span>${chevron(14)}</summary>
@@ -805,7 +860,7 @@
     const past = g.date < today;
     const tag = g.date === today ? "TODAY" : "";
     return `<li><div class="sc-row${isNext || g.date === today ? " is-next" : ""}"><span>${date}</span><span>${opp}${sub ? `<span class="sc-sub">${esc(sub)}</span>` : ""}</span>
-      <span class="sc-right">${tag ? `<span class="sc-tag">${tag}</span>` : ""}<span class="sc-time">${past ? "Final" : esc(g.time || "TBD")}</span></span></div></li>`;
+      <span class="sc-right">${tag ? `<span class="sc-tag">${tag}</span>` : ""}<span class="sc-time">${past ? "Final" : esc(timeText(g.date, g.time))}</span></span></div></li>`;
   }
   function scList(k, games, today) {
     let out = "", curMonth = null, nextShown = false;
@@ -839,7 +894,7 @@
       if (g) {
         const ab = `${g.home === false ? "@" : ""}${esc(g.oppAbbr || g.opp.slice(0, 3).toUpperCase())}`;
         chip = g.res ? `<span class="cal-g ${esc(g.res.result)}">${ab}<small>${esc(g.res.result)} ${esc(`${g.res.bos}–${g.res.oppScore}`)}</small></span>`
-          : `<span class="cal-g up">${ab}<small>${esc((g.time || (g.date < today ? "Final" : "TBD")).replace(":00", "").replace(" PM", "p").replace(" AM", "a"))}</small></span>`;
+          : `<span class="cal-g up">${ab}<small>${esc((g.time ? localTime(g.date, g.time).time : (g.date < today ? "Final" : "TBD")).replace(":00", "").replace(" PM", "p").replace(" AM", "a"))}</small></span>`;
       }
       cells += `<button type="button" class="cal-day${iso === today ? " today" : ""}${iso === sel ? " sel" : ""}"${g ? ` data-day="${iso}"` : " disabled"}><span class="n">${n}</span>${chip}</button>`;
     }
@@ -1180,8 +1235,7 @@
     const block = (t, side, r) => `<div class="pv-t${r ? " r" : ""}" style="--c:${t.c}"><span class="pv-mark">${logo(p.lg, t.la, "pv-logo", true)}</span>
         <div><div class="pv-side">${side}</div><div class="pv-ab">${esc(t.ab)}</div></div></div>`;
     const [when, isToday] = pvWhen(p.date);
-    const tm = String(p.time || "").match(/^(\d{1,2}:\d{2})\s*([AP]M)$/i);
-    const time = tm ? `${esc(tm[1])}<span>${esc(tm[2].toUpperCase())}</span>` : esc(p.time || "TBD");
+    const time = timeHtml(p.date, p.time);
     const radio = (p.radio && p.radio.name) || (RADIO[p.k] || {}).name || "";
     const strip = [p.tv ? `<span class="it">${PV_TV}<span>TV: <b>${esc(p.tv)}</b></span></span>` : "",
       radio ? `<span class="it">${RADIO_ICON}<span>Radio: <b>${esc(radio)}</b></span></span>` : ""].filter(Boolean).join(`<span class="sep"></span>`);
@@ -1727,7 +1781,7 @@
         <div class="tab-panel" data-tab="games"${tab === "games" ? "" : " hidden"}>
           ${(data.today || []).length ? `<div class="sb-slot" data-cutoff="${gameDayCutoff(data.today)}" hidden>${board(data.today, data.date)}</div>` : ""}
           ${results.length ? `<h2 class="section-title">Last night</h2>${results.map((g) => game({ ...g, date: g.date || prevDay(data.date) })).join("")}` : ""}
-          ${comingUp(data.off, data.today)}
+          ${comingUp(data.off, data.today, data.date)}
           <a class="archive-link" href="${ctx.archiveHref}">Past games <span aria-hidden="true">›</span></a>
         </div>
         <div class="tab-panel" data-tab="teams"${tab === "teams" ? "" : " hidden"}>
@@ -1910,7 +1964,7 @@
       const n = games.find((x) => x.date > el.dataset.after);
       if (!n || n.date < today) return;
       const day = n.date === today ? "Today" : dt(n.date).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
-      el.innerHTML = `<b>Next</b><span>${esc(day)} ${n.home === false ? "at" : "vs"} ${esc(n.opp)}</span><em>${esc(n.time || "TBD")}</em>`;
+      el.innerHTML = `<b>Next</b><span>${esc(day)} ${n.home === false ? "at" : "vs"} ${esc(n.opp)}</span><em>${esc(timeText(n.date, n.time))}</em>`;
       el.hidden = false;
     });
   }
