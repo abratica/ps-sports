@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-16-celtics-wsh",
+      "team": "celtics",
+      "date": "2026-12-16",
+      "home": true,
+      "opp": "Wizards",
+      "oppAbbr": "WSH",
+      "bos": 119,
+      "oppScore": 114,
+      "result": "W",
+      "record": "19–8",
+      "headline": "Tatum's late three extends Celtics' streak to seven",
+      "ot": false
+    },
+    {
       "id": "2026-12-15-bruins-fla",
       "team": "bruins",
       "date": "2026-12-15",

@@ -1,0 +1,523 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Tatum's late three extends Celtics' streak to seven",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 119
+  },
+  "opp": {
+    "abbr": "WSH",
+    "name": "Wizards",
+    "score": 114,
+    "record": "9–18"
+  },
+  "result": "W",
+  "record": "19–8",
+  "takeaway": "Jayson Tatum scored 36, including a go-ahead three with 22.7 seconds left, as Boston came back from six down in the fourth to beat Washington 119–114 for its seventh straight win and stay first in the East.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      35,
+      33,
+      23,
+      28
+    ],
+    "opp": [
+      32,
+      30,
+      28,
+      24
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 35, WSH 32",
+        "text": "Washington opened on a 9–0 run to lead 11–6 and shot 14-of-25 in the quarter. Boston answered with an 8–0 run, and a Baylor Scheierman steal led to a Jayson Tatum three for a 19–15 lead."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 68, WSH 62",
+        "text": "The Wizards intentionally fouled Mitchell Robinson five times in the half, and he made 7 of 10 free throws; Boston went 26-of-33 from the line before the break. Jordan Walsh's three made it 68–57 with 1:02 left, Boston's first double-digit lead, before Washington closed the half on a 5–0 run."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 91, WSH 90",
+        "text": "Boston pushed the lead to 78–66 early, then committed seven turnovers in the quarter. AJ Dybantsa scored nine in the period, and Bilal Coulibaly's basket off a Scheierman turnover put Washington ahead 86–85 with 2:22 left."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 119, WSH 114",
+        "text": "Turnovers early in the quarter drew boos at TD Garden, and Washington led 101–95 with 8:31 to play. Anthony Davis' jumper made it 114–112 Wizards with 52 seconds left; after Tatum missed a three, Mike Conley tracked down the loose ball and found him for another that put Boston up 115–114 with 22.7 seconds left. Davis missed at the other end, Sam Hauser's layup made it 117–114 with five seconds left, Kyshawn George missed a three and Scheierman's two free throws closed it."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (theScore)",
+        "url": "https://www.thescore.com/nba/news/3686151/tatums-heroics-helps-celtics-extend-win-streak-to-7"
+      },
+      {
+        "name": "Reuters (GMA News)",
+        "url": "https://www.gmanetwork.com/news/sports/basketball/1012916/nba-jayson-tatum-pours-in-36-lifts-celtics-to-14th-straight-win-over-wizards/story/"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/16/sports/celtics-wizards-nba-basketball/"
+      },
+      {
+        "name": "NBC Sports Boston",
+        "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-wizards-jayson-tatum/820268/"
+      },
+      {
+        "name": "Boston Sports Journal",
+        "url": "https://www.bostonsportsjournal.com/2026/12/16/bsj-game-report-celtics-119-wizards-114-jayson-tatums-three-wins-it"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Jayson Tatum",
+      "line": "36 PTS · 7 REB · 6 AST · 12-27 FG · 4-13 3PT",
+      "note": "Hit the go-ahead three with 22.7 seconds left, though he also had six turnovers."
+    },
+    {
+      "name": "Neemias Queta",
+      "line": "18 PTS · 11 REB · 6 AST · 4 BLK",
+      "note": "Double-double with four blocks in 28 minutes as Boston played without Paul George, Derrick White and Payton Pritchard."
+    },
+    {
+      "name": "Mike Conley",
+      "line": "12 PTS · 8 AST · 6-6 FT · +16",
+      "note": "Played a season-high 28 minutes, led Boston at +16 and fed Tatum for the winning three."
+    }
+  ],
+  "oppLine": "Anthony Davis had 31 points and 19 rebounds; AJ Dybantsa added 19 and Trae Young had 17 points and 12 assists.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910117"
+    },
+    "boston": {
+      "name": "Celtics",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Jayson Tatum",
+              "values": [
+                40,
+                36,
+                7,
+                6,
+                "12-27",
+                "4-13",
+                "8-10",
+                2,
+                0,
+                6,
+                "+9"
+              ]
+            },
+            {
+              "name": "Sam Hauser",
+              "values": [
+                34,
+                13,
+                4,
+                1,
+                "5-12",
+                "3-8",
+                "0-0",
+                0,
+                0,
+                2,
+                "+14"
+              ]
+            },
+            {
+              "name": "Neemias Queta",
+              "values": [
+                28,
+                18,
+                11,
+                6,
+                "6-12",
+                "0-1",
+                "6-8",
+                2,
+                4,
+                1,
+                "+6"
+              ]
+            },
+            {
+              "name": "Jordan Walsh",
+              "values": [
+                25,
+                12,
+                4,
+                0,
+                "4-5",
+                "2-3",
+                "2-2",
+                0,
+                0,
+                3,
+                "-1"
+              ]
+            },
+            {
+              "name": "Devin Carter",
+              "values": [
+                6,
+                0,
+                2,
+                0,
+                "0-2",
+                "0-1",
+                "0-0",
+                0,
+                0,
+                0,
+                "-6"
+              ]
+            },
+            {
+              "name": "Baylor Scheierman",
+              "values": [
+                30,
+                14,
+                7,
+                2,
+                "4-8",
+                "2-5",
+                "4-4",
+                1,
+                0,
+                3,
+                "+6"
+              ]
+            },
+            {
+              "name": "Mike Conley",
+              "values": [
+                28,
+                12,
+                4,
+                8,
+                "3-7",
+                "0-2",
+                "6-6",
+                2,
+                0,
+                3,
+                "+16"
+              ]
+            },
+            {
+              "name": "Mitchell Robinson",
+              "values": [
+                20,
+                9,
+                5,
+                2,
+                "1-1",
+                "0-0",
+                "7-10",
+                1,
+                4,
+                1,
+                "-1"
+              ]
+            },
+            {
+              "name": "Ron Harper Jr.",
+              "values": [
+                17,
+                5,
+                1,
+                2,
+                "2-4",
+                "1-3",
+                "0-0",
+                2,
+                0,
+                0,
+                "-5"
+              ]
+            },
+            {
+              "name": "Hugo Gonzalez",
+              "values": [
+                11,
+                0,
+                2,
+                0,
+                "0-1",
+                "0-1",
+                "0-0",
+                1,
+                0,
+                2,
+                "-13"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            119,
+            47,
+            27,
+            "37-79",
+            "12-37",
+            "33-40",
+            11,
+            8,
+            21,
+            ""
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Wizards",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Anthony Davis",
+              "values": [
+                38,
+                31,
+                19,
+                3,
+                "12-26",
+                "1-3",
+                "6-7",
+                1,
+                1,
+                2,
+                "-7"
+              ]
+            },
+            {
+              "name": "Trae Young",
+              "values": [
+                36,
+                17,
+                2,
+                12,
+                "5-12",
+                "0-4",
+                "7-9",
+                1,
+                0,
+                6,
+                "-6"
+              ]
+            },
+            {
+              "name": "AJ Dybantsa",
+              "values": [
+                32,
+                19,
+                5,
+                4,
+                "7-16",
+                "1-2",
+                "4-5",
+                0,
+                0,
+                2,
+                "-3"
+              ]
+            },
+            {
+              "name": "Kyshawn George",
+              "values": [
+                29,
+                9,
+                2,
+                1,
+                "4-11",
+                "0-4",
+                "1-2",
+                4,
+                0,
+                2,
+                "-21"
+              ]
+            },
+            {
+              "name": "Alex Sarr",
+              "values": [
+                18,
+                5,
+                8,
+                1,
+                "2-9",
+                "0-2",
+                "1-1",
+                0,
+                1,
+                1,
+                "-3"
+              ]
+            },
+            {
+              "name": "Will Riley",
+              "values": [
+                28,
+                15,
+                1,
+                0,
+                "7-12",
+                "1-2",
+                "0-0",
+                2,
+                0,
+                0,
+                "+6"
+              ]
+            },
+            {
+              "name": "Bilal Coulibaly",
+              "values": [
+                24,
+                6,
+                3,
+                1,
+                "3-7",
+                "0-4",
+                "0-0",
+                3,
+                0,
+                1,
+                "0"
+              ]
+            },
+            {
+              "name": "Bub Carrington",
+              "values": [
+                14,
+                9,
+                4,
+                1,
+                "3-3",
+                "3-3",
+                "0-0",
+                0,
+                0,
+                2,
+                "+7"
+              ]
+            },
+            {
+              "name": "Khris Middleton",
+              "values": [
+                13,
+                3,
+                0,
+                1,
+                "1-2",
+                "1-1",
+                "0-0",
+                1,
+                0,
+                0,
+                "0"
+              ]
+            },
+            {
+              "name": "Tre Johnson",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                "0-0",
+                "0-0",
+                "0-0",
+                0,
+                0,
+                1,
+                "+4"
+              ]
+            },
+            {
+              "name": "John Ukomadu",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                "0-0",
+                "0-0",
+                "0-0",
+                0,
+                1,
+                0,
+                "-2"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            114,
+            44,
+            24,
+            "44-98",
+            "7-25",
+            "19-24",
+            12,
+            3,
+            17,
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-16-celtics-wsh",
+  "date": "2026-12-16"
+}
