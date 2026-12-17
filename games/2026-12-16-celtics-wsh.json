@@ -518,6 +518,14 @@
       ]
     }
   },
+  "videos": [
+    {
+      "id": "yhtpbE_39yk",
+      "title": "Wizards at Celtics: full game highlights",
+      "channel": "NBA",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-16-celtics-wsh",
   "date": "2026-12-16"
 }

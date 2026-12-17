@@ -1,9 +1,12 @@
 {
-  "issue": "2026-12-16",
+  "issue": "2026-12-17",
   "games": {
-    "bruins": {
+    "celtics": {
       "box": "ok",
-      "video": "ok"
+      "video_notes": [
+        "feeds: found yhtpbE_39yk"
+      ],
+      "video": "added yhtpbE_39yk (NBA)"
     }
   }
 }
