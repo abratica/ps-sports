@@ -1,0 +1,99 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "Blues' fast start spoils Pastrnak's return",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 3
+  },
+  "opp": {
+    "abbr": "STL",
+    "name": "Blues",
+    "score": 5,
+    "record": "18–14–4"
+  },
+  "result": "L",
+  "record": "19–14–1",
+  "takeaway": "St. Louis scored three times in the first 8:20 and chased Jeremy Swayman with a 5–1 lead in the second, beating Boston 5–3 in David Pastrnak's return. The Bruins are 2–4 in their last six.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      0,
+      2,
+      1
+    ],
+    "opp": [
+      3,
+      2,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 0, STL 3",
+        "text": "Jake Neighbours scored on the first shot St. Louis took, at 2:56, the fourth straight game Boston allowed a goal on the first shot it faced. Mason McTavish redirected a Justin Barron point shot at 4:11, and Alexey Toropchenko finished a shorthanded 2-on-1 at 8:20 after Pius Suter picked off a pass on Boston's power play."
+      },
+      {
+        "label": "2nd period",
+        "score": "BOS 2, STL 5",
+        "text": "Marat Khusnutdinov tipped in a Will Borgen shot at 4:22 to make it 3–1. Ross Johnston scored his first of the season at 10:30 off a Suter feed, and McTavish tipped a Colton Parayko slap shot at 12:28 for a 5–1 lead, ending Swayman's night after nine saves on 14 shots. Morgan Geekie's one-timer at 16:47 made it 5–2, and a late Neighbours goal was overturned for offside on a challenge. Casey Mittelstadt didn't take a shift after 5:48 of the period."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: BOS 3, STL 5",
+        "text": "Michael DiPietro finished with 11 saves on 11 shots in relief. Sean Kuraly's wrist shot at 14:44 made it 5–3, but Joel Hofer closed it out with 28 saves."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/news/st-louis-blues-boston-bruins-game-recap-december-17-2026"
+      },
+      {
+        "name": "AP (WCVB)",
+        "url": "https://www.wcvb.com/article/boston-bruins-score-december-17-2026/74738471"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/17/sports/nhl-bruins-blues-game-score/"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-17-boston-bruins-st-louis-blues-game-34-recap/"
+      },
+      {
+        "name": "98.5 The Sports Hub",
+        "url": "https://985thesportshub.com/2026/12/17/bruins-blues-recap-reaction-swayman/"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Morgan Geekie",
+      "line": "1 G · 6 SOG · 19:02 TOI",
+      "note": "Scored his 12th of the season and led Boston in shots after moving up to the top line."
+    },
+    {
+      "name": "David Pastrnak",
+      "line": "1 A · 3 SOG · 21:44 TOI",
+      "note": "Back after missing four games with a lower-body injury, though he took a goaltender-interference penalty late in the second."
+    },
+    {
+      "name": "Michael DiPietro",
+      "line": "11 SV · 11 SA · 25:50 TOI",
+      "note": "Stopped everything in relief; Marco Sturm said afterward, \"He will definitely get some games.\""
+    }
+  ],
+  "oppLine": "Mason McTavish scored twice, Pius Suter had two assists and Joel Hofer made 28 saves; Robert Thomas returned from injury with an assist.",
+  "id": "2026-12-17-bruins-stl",
+  "date": "2026-12-17"
+}

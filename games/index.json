@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-17-bruins-stl",
+      "team": "bruins",
+      "date": "2026-12-17",
+      "home": true,
+      "opp": "Blues",
+      "oppAbbr": "STL",
+      "bos": 3,
+      "oppScore": 5,
+      "result": "L",
+      "record": "19–14–1",
+      "headline": "Blues' fast start spoils Pastrnak's return",
+      "ot": false
+    },
+    {
       "id": "2026-12-16-celtics-wsh",
       "team": "celtics",
       "date": "2026-12-16",
