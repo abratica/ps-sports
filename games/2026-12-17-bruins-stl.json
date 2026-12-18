@@ -94,6 +94,597 @@
     }
   ],
   "oppLine": "Mason McTavish scored twice, Pius Suter had two assists and Joel Hofer made 28 saves; Robert Thomas returned from injury with an assist.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401892946"
+    },
+    "boston": {
+      "name": "Bruins",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Charlie McAvoy",
+              "values": [
+                0,
+                0,
+                0,
+                "-2",
+                0,
+                5,
+                5,
+                "25:28"
+              ]
+            },
+            {
+              "name": "David Pastrnak",
+              "values": [
+                0,
+                1,
+                1,
+                "-1",
+                3,
+                0,
+                0,
+                "21:44"
+              ]
+            },
+            {
+              "name": "Pavel Zacha",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                0,
+                0,
+                0,
+                "20:08"
+              ]
+            },
+            {
+              "name": "Mason Lohrei",
+              "values": [
+                0,
+                0,
+                0,
+                "2",
+                2,
+                0,
+                2,
+                "19:03"
+              ]
+            },
+            {
+              "name": "Morgan Geekie",
+              "values": [
+                1,
+                0,
+                1,
+                "-2",
+                6,
+                0,
+                0,
+                "19:02"
+              ]
+            },
+            {
+              "name": "Will Borgen",
+              "values": [
+                0,
+                1,
+                1,
+                "2",
+                3,
+                1,
+                2,
+                "18:41"
+              ]
+            },
+            {
+              "name": "JJ Peterka",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                2,
+                1,
+                1,
+                "18:40"
+              ]
+            },
+            {
+              "name": "Jonathan Aspirot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                3,
+                "18:39"
+              ]
+            },
+            {
+              "name": "Frederic Brunet",
+              "values": [
+                0,
+                0,
+                0,
+                "-4",
+                2,
+                0,
+                1,
+                "17:42"
+              ]
+            },
+            {
+              "name": "Fraser Minten",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                3,
+                1,
+                "17:00"
+              ]
+            },
+            {
+              "name": "Connor Clifton",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                3,
+                1,
+                3,
+                "15:00"
+              ]
+            },
+            {
+              "name": "James Hagens",
+              "values": [
+                0,
+                1,
+                1,
+                "-2",
+                2,
+                0,
+                0,
+                "14:50"
+              ]
+            },
+            {
+              "name": "Tanner Jeannot",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                3,
+                5,
+                0,
+                "13:49"
+              ]
+            },
+            {
+              "name": "Marat Khusnutdinov",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                1,
+                1,
+                0,
+                "12:49"
+              ]
+            },
+            {
+              "name": "Sean Kuraly",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                1,
+                0,
+                0,
+                "12:15"
+              ]
+            },
+            {
+              "name": "Mark Kastelic",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                5,
+                0,
+                "11:56"
+              ]
+            },
+            {
+              "name": "Matthew Poitras",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                2,
+                1,
+                "10:24"
+              ]
+            },
+            {
+              "name": "Casey Mittelstadt",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                0,
+                1,
+                "8:32"
+              ]
+            }
+          ],
+          "totals": [
+            3,
+            5,
+            8,
+            "",
+            31,
+            24,
+            20,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Jeremy Swayman",
+              "values": [
+                14,
+                9,
+                ".643",
+                "32:28"
+              ]
+            },
+            {
+              "name": "Michael DiPietro",
+              "values": [
+                11,
+                11,
+                "1.000",
+                "25:50"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Blues",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Philip Broberg",
+              "values": [
+                0,
+                0,
+                0,
+                "2",
+                2,
+                1,
+                1,
+                "27:42"
+              ]
+            },
+            {
+              "name": "Cam Fowler",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                0,
+                0,
+                0,
+                "21:10"
+              ]
+            },
+            {
+              "name": "Colton Parayko",
+              "values": [
+                0,
+                1,
+                1,
+                "2",
+                1,
+                0,
+                4,
+                "20:23"
+              ]
+            },
+            {
+              "name": "Brandon Carlo",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                1,
+                0,
+                "19:20"
+              ]
+            },
+            {
+              "name": "Robert Thomas",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                0,
+                0,
+                1,
+                "18:11"
+              ]
+            },
+            {
+              "name": "Jake Neighbours",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                3,
+                4,
+                0,
+                "17:27"
+              ]
+            },
+            {
+              "name": "Jimmy Snuggerud",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                2,
+                0,
+                "17:16"
+              ]
+            },
+            {
+              "name": "Dylan Holloway",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                2,
+                1,
+                "16:27"
+              ]
+            },
+            {
+              "name": "Justin Barron",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                1,
+                0,
+                1,
+                "15:44"
+              ]
+            },
+            {
+              "name": "Pius Suter",
+              "values": [
+                0,
+                2,
+                2,
+                "1",
+                0,
+                1,
+                0,
+                "15:11"
+              ]
+            },
+            {
+              "name": "Mason McTavish",
+              "values": [
+                2,
+                0,
+                2,
+                "2",
+                3,
+                1,
+                0,
+                "14:56"
+              ]
+            },
+            {
+              "name": "Connor McMichael",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                1,
+                1,
+                0,
+                "14:43"
+              ]
+            },
+            {
+              "name": "Alexey Toropchenko",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                2,
+                3,
+                1,
+                "14:30"
+              ]
+            },
+            {
+              "name": "Aleksanteri Kaskimaki",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                4,
+                1,
+                0,
+                "14:29"
+              ]
+            },
+            {
+              "name": "Jonatan Berggren",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                2,
+                1,
+                0,
+                "13:58"
+              ]
+            },
+            {
+              "name": "Pavel Buchnevich",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                0,
+                "13:14"
+              ]
+            },
+            {
+              "name": "Logan Mailloux",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                1,
+                1,
+                "12:53"
+              ]
+            },
+            {
+              "name": "Ross Johnston",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                1,
+                0,
+                0,
+                "6:26"
+              ]
+            }
+          ],
+          "totals": [
+            5,
+            8,
+            13,
+            "",
+            25,
+            19,
+            10,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Joel Hofer",
+              "values": [
+                31,
+                28,
+                ".903",
+                "60:00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "videos": [
+    {
+      "id": "bJ23KkkAsZk",
+      "title": "Blues at Bruins: game highlights",
+      "channel": "Sportsnet",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-17-bruins-stl",
   "date": "2026-12-17"
 }
