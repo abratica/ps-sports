@@ -2,13 +2,8 @@
   "issue": "2026-12-19",
   "games": {
     "celtics": {
-      "box": "added",
-      "video_notes": [
-        "feeds: nothing",
-        "search '\"Jazz at Celtics\" full game highlights December 18, 2026': 20 results",
-        "search hit WOGOX8_ptj4 [NBA]: JAZZ at CELTICS | FULL GAME HIGHLIGHTS | December 18, 2026"
-      ],
-      "video": "added WOGOX8_ptj4 (NBA)"
+      "box": "ok",
+      "video": "ok"
     }
   }
 }
