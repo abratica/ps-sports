@@ -1,0 +1,99 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Celtics hit 28 threes, run streak to eight",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 144
+  },
+  "opp": {
+    "abbr": "UTA",
+    "name": "Jazz",
+    "score": 129,
+    "record": "7–22"
+  },
+  "result": "W",
+  "record": "20–8",
+  "takeaway": "Jayson Tatum scored 35 with 11 assists and Boston made a season-high 28 threes, one short of the NBA record, to beat Utah 144–129 for its eighth straight win. Neemias Queta left with a bruised right knee.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      29,
+      42,
+      44,
+      29
+    ],
+    "opp": [
+      23,
+      28,
+      34,
+      44
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 29, UTA 23",
+        "text": "Brice Sensabaugh's three capped a 14–2 Utah run for a 23–16 Jazz lead. Boston answered with a 13–0 run in the last 1:53: Tatum had a four-point play and a three to tie it at 23, Payton Pritchard hit a three with 32.5 seconds left, and Hugo Gonzalez hit one with a second left off a behind-the-back pass from Tatum, who had 14 in the quarter."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 71, UTA 51",
+        "text": "Boston scored 42 in the quarter. Derrick White hit two threes, Tatum added his second four-point play of the half and Sam Hauser hit two threes 33 seconds apart. Tatum had 22 at halftime, and Utah had 12 first-half turnovers."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 115, UTA 85",
+        "text": "The Celtics made six threes in the first three minutes and led 96–64 with 6:10 left; the lead reached 39 at 106–67. Tatum reached his 35 by the end of the quarter, 7 of 11 from three, and Paul George had 23."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 144, UTA 129",
+        "text": "Boston had 27 threes through 40 minutes, but the reserves missed 11 of 12 from deep and finished at 28, one short of the NBA record of 29. Utah won the quarter 44–29."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (Deseret News)",
+        "url": "https://www.deseret.com/sports/2026/12/18/tatum-scores-35-celtics-hit-season-high-28-3-pointers-in-144-129-rout-of-jazz/"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/18/sports/celtics-jazz-td-garden-nba-basketball/"
+      },
+      {
+        "name": "NBC Sports Boston",
+        "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-jazz-highlights-score-2/820626/"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com.au/nba/recap?gameId=401910136"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Jayson Tatum",
+      "line": "35 PTS · 11 AST · 6 REB · 7-of-11 3PT",
+      "note": "Scored 14 in the first quarter, including a four-point play, to lead the comeback from 23–16 down."
+    },
+    {
+      "name": "Paul George",
+      "line": "23 PTS · 9-of-14 FG · 5-of-7 3PT",
+      "note": "Back after missing Wednesday with knee stiffness, he scored 23 in 22 minutes."
+    },
+    {
+      "name": "Payton Pritchard",
+      "line": "16 PTS · 6 AST · 7-of-16 FG",
+      "note": "Returned after missing three games for the birth of his daughter and hit a key three in the first-quarter run."
+    }
+  ],
+  "oppLine": "Brice Sensabaugh had 20 points, Cam Thomas 19 off the bench and Ace Bailey 18; Utah's 20 turnovers led to 34 Boston points.",
+  "id": "2026-12-18-celtics-uta",
+  "date": "2026-12-18"
+}
