@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-19-bruins-nj",
+      "team": "bruins",
+      "date": "2026-12-19",
+      "home": false,
+      "opp": "Devils",
+      "oppAbbr": "NJ",
+      "bos": 2,
+      "oppScore": 5,
+      "result": "L",
+      "record": "19–15–1",
+      "headline": "Devils' four straight goals sink Bruins",
+      "ot": false
+    },
+    {
       "id": "2026-12-18-celtics-uta",
       "team": "celtics",
       "date": "2026-12-18",
