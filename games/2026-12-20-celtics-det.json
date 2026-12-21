@@ -494,6 +494,14 @@
       ]
     }
   },
+  "videos": [
+    {
+      "id": "QIu0yeVk9Kg",
+      "title": "Pistons at Celtics: full game highlights",
+      "channel": "NBA",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-20-celtics-det",
   "date": "2026-12-20"
 }

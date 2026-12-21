@@ -660,6 +660,14 @@
       ]
     }
   },
+  "videos": [
+    {
+      "id": "wtq_rjauCfc",
+      "title": "Flyers at Bruins: game highlights",
+      "channel": "Sportsnet",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-20-bruins-phi",
   "date": "2026-12-20"
 }

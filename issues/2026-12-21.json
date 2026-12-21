@@ -557,7 +557,15 @@
             }
           ]
         }
-      }
+      },
+      "videos": [
+        {
+          "id": "QIu0yeVk9Kg",
+          "title": "Pistons at Celtics: full game highlights",
+          "channel": "NBA",
+          "kind": "full"
+        }
+      ]
     },
     {
       "teamKey": "bruins",
@@ -1220,7 +1228,15 @@
             }
           ]
         }
-      }
+      },
+      "videos": [
+        {
+          "id": "wtq_rjauCfc",
+          "title": "Flyers at Bruins: game highlights",
+          "channel": "Sportsnet",
+          "kind": "full"
+        }
+      ]
     }
   ],
   "teamNews": {
