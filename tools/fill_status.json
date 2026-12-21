@@ -3,17 +3,11 @@
   "games": {
     "celtics": {
       "box": "ok",
-      "video_notes": [
-        "feeds: found QIu0yeVk9Kg"
-      ],
-      "video": "added QIu0yeVk9Kg (NBA)"
+      "video": "ok"
     },
     "bruins": {
       "box": "ok",
-      "video_notes": [
-        "feeds: found wtq_rjauCfc"
-      ],
-      "video": "added wtq_rjauCfc (Sportsnet)"
+      "video": "ok"
     }
   }
 }
