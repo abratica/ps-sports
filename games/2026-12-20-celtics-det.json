@@ -1,0 +1,499 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Tatum's late threes make it nine straight",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 118
+  },
+  "opp": {
+    "abbr": "DET",
+    "name": "Pistons",
+    "score": 115,
+    "record": "16–12"
+  },
+  "result": "W",
+  "record": "21–8",
+  "takeaway": "Jayson Tatum broke a 110–110 tie with a three and hit another for a 116–112 lead in the final seconds, finishing with 35 as Boston held off Detroit 118–115 for its ninth straight win, the NBA's longest active streak.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      33,
+      32,
+      26,
+      27
+    ],
+    "opp": [
+      37,
+      26,
+      29,
+      23
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "DET 37, BOS 33",
+        "text": "Detroit's 16–0 run, capped by a Duncan Robinson three, made it 33–19 with 2:34 left. Boston outscored the Pistons 14–4 the rest of the way, and Tatum had 15 points in the quarter."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 65, DET 63",
+        "text": "The Celtics won the quarter 32–26 and led 63–54 late in the half before Detroit closed on a 9–2 run."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "DET 92, BOS 91",
+        "text": "An 8–0 Detroit run midway through the quarter swung the lead back to the Pistons, who took a one-point edge into the fourth. The game had 16 lead changes and 13 ties."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 118, DET 115",
+        "text": "After Detroit went up five early, a 14–2 Boston run made it 108–101 with 3:53 left. Kevin Huerter's two threes tied it at 110, but Tatum answered with a three for 113–110 and, after Huerter's layup, another for 116–112. Daniss Jenkins' layup with 5.2 seconds left cut it to two; Payton Pritchard and Mitchell Robinson each made one of two free throws around a John Collins free throw, and Isaiah Joe's desperation three missed. Tatum scored 14 in the quarter."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (95.3 The Score)",
+        "url": "https://www.953thescore.com/2026/12/20/jayson-tatum-shines-late-leading-surging-celtics-past-pistons/"
+      },
+      {
+        "name": "Celtics.com",
+        "url": "https://nba.com/celtics/news/game-recap-keys-20261220-detbos"
+      },
+      {
+        "name": "TalkBasket",
+        "url": "https://www.talkbasket.net/235446-joe-mazzulla-explains-why-celtics-need-close-games-to-grow"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nba/boxscore/_/gameId/401910156"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Jayson Tatum",
+      "line": "35 PTS · 9 REB · 4 AST · 11-of-26 FG · 9-of-11 FT",
+      "note": "His two late threes decided it; it was his fourth straight game with at least 35 points."
+    },
+    {
+      "name": "Paul George",
+      "line": "30 PTS · 12-of-18 FG · 6-of-11 3PT · 4 REB",
+      "note": "Kept Boston afloat with efficient shooting, though he had four turnovers."
+    },
+    {
+      "name": "Mitchell Robinson",
+      "line": "12 PTS · 11 REB · 5 BLK · 4 AST",
+      "note": "Off the bench with Neemias Queta out, he posted his first double-double of the season and made the free throw that set the final margin."
+    }
+  ],
+  "oppLine": "Daniss Jenkins scored 23 on 8-of-12 shooting; John Collins had 16 points and 10 rebounds, Kevin Huerter 15 off the bench and Duncan Robinson 15 on five threes.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910156"
+    },
+    "boston": {
+      "name": "Celtics",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Paul George",
+              "values": [
+                32,
+                30,
+                4,
+                2,
+                "12-18",
+                "6-11",
+                "0-0",
+                1,
+                0,
+                4,
+                "+2"
+              ]
+            },
+            {
+              "name": "Jayson Tatum",
+              "values": [
+                36,
+                35,
+                9,
+                4,
+                "11-26",
+                "4-10",
+                "9-11",
+                1,
+                1,
+                4,
+                "-7"
+              ]
+            },
+            {
+              "name": "Luka Garza",
+              "values": [
+                20,
+                6,
+                3,
+                0,
+                "2-2",
+                "2-2",
+                "0-0",
+                1,
+                1,
+                0,
+                "-7"
+              ]
+            },
+            {
+              "name": "Derrick White",
+              "values": [
+                36,
+                16,
+                5,
+                7,
+                "6-16",
+                "3-9",
+                "1-1",
+                0,
+                1,
+                2,
+                "+6"
+              ]
+            },
+            {
+              "name": "Jordan Walsh",
+              "values": [
+                19,
+                2,
+                4,
+                1,
+                "0-0",
+                "0-0",
+                "2-2",
+                0,
+                0,
+                1,
+                "-2"
+              ]
+            },
+            {
+              "name": "Payton Pritchard",
+              "values": [
+                31,
+                12,
+                2,
+                4,
+                "4-12",
+                "2-6",
+                "2-4",
+                1,
+                0,
+                0,
+                "+21"
+              ]
+            },
+            {
+              "name": "Mitchell Robinson",
+              "values": [
+                26,
+                12,
+                11,
+                4,
+                "4-4",
+                "0-0",
+                "4-6",
+                0,
+                5,
+                1,
+                "+11"
+              ]
+            },
+            {
+              "name": "Baylor Scheierman",
+              "values": [
+                18,
+                2,
+                9,
+                1,
+                "1-2",
+                "0-1",
+                "0-0",
+                0,
+                0,
+                1,
+                "+6"
+              ]
+            },
+            {
+              "name": "Sam Hauser",
+              "values": [
+                13,
+                3,
+                0,
+                4,
+                "1-4",
+                "1-3",
+                "0-0",
+                0,
+                0,
+                1,
+                "-3"
+              ]
+            },
+            {
+              "name": "Hugo Gonzalez",
+              "values": [
+                9,
+                0,
+                5,
+                0,
+                "0-4",
+                "0-1",
+                "0-0",
+                0,
+                0,
+                1,
+                "-12"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            118,
+            52,
+            27,
+            "41-88",
+            "18-43",
+            "18-24",
+            4,
+            8,
+            15,
+            ""
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Pistons",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Duncan Robinson",
+              "values": [
+                34,
+                15,
+                3,
+                6,
+                "5-10",
+                "5-8",
+                "0-0",
+                1,
+                0,
+                0,
+                "-6"
+              ]
+            },
+            {
+              "name": "John Collins",
+              "values": [
+                30,
+                16,
+                10,
+                4,
+                "5-14",
+                "3-7",
+                "3-4",
+                0,
+                0,
+                1,
+                "+4"
+              ]
+            },
+            {
+              "name": "Isaiah Joe",
+              "values": [
+                27,
+                6,
+                4,
+                1,
+                "1-6",
+                "0-3",
+                "4-4",
+                0,
+                0,
+                1,
+                "+5"
+              ]
+            },
+            {
+              "name": "Ausar Thompson",
+              "values": [
+                30,
+                12,
+                8,
+                7,
+                "5-12",
+                "0-0",
+                "2-4",
+                2,
+                0,
+                2,
+                "-4"
+              ]
+            },
+            {
+              "name": "Daniss Jenkins",
+              "values": [
+                31,
+                23,
+                1,
+                4,
+                "8-12",
+                "4-8",
+                "3-3",
+                1,
+                0,
+                4,
+                "-8"
+              ]
+            },
+            {
+              "name": "Kevin Huerter",
+              "values": [
+                29,
+                15,
+                2,
+                6,
+                "6-9",
+                "3-5",
+                "0-0",
+                2,
+                1,
+                1,
+                "+5"
+              ]
+            },
+            {
+              "name": "Paul Reed",
+              "values": [
+                18,
+                4,
+                5,
+                1,
+                "2-7",
+                "0-3",
+                "0-0",
+                1,
+                1,
+                0,
+                "-8"
+              ]
+            },
+            {
+              "name": "Ronald Holland II",
+              "values": [
+                18,
+                7,
+                4,
+                2,
+                "3-8",
+                "1-3",
+                "0-0",
+                0,
+                0,
+                1,
+                "-2"
+              ]
+            },
+            {
+              "name": "Ebuka Okorie",
+              "values": [
+                16,
+                14,
+                0,
+                1,
+                "5-9",
+                "2-3",
+                "2-4",
+                1,
+                0,
+                1,
+                "+5"
+              ]
+            },
+            {
+              "name": "Javonte Green",
+              "values": [
+                7,
+                3,
+                0,
+                0,
+                "1-5",
+                "0-2",
+                "1-1",
+                0,
+                0,
+                0,
+                "-6"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            115,
+            37,
+            32,
+            "41-92",
+            "18-42",
+            "15-20",
+            8,
+            2,
+            11,
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-20-celtics-det",
+  "date": "2026-12-20"
+}
