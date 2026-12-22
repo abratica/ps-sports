@@ -1,0 +1,597 @@
+{
+  "teamKey": "patriots",
+  "sport": "NFL",
+  "headline": "DeVito finds Henry with 8 seconds left to stun KC",
+  "home": false,
+  "boston": {
+    "abbr": "NE",
+    "score": 23
+  },
+  "opp": {
+    "abbr": "KC",
+    "name": "Chiefs",
+    "score": 20,
+    "record": "9–5"
+  },
+  "result": "W",
+  "record": "8–6",
+  "takeaway": "Tommy DeVito hit Hunter Henry for a 9-yard touchdown with 8 seconds left, finishing a 10-point rally in the final 2:09 as New England won 23–20 at Arrowhead and moved into the AFC's No. 7 seed at 8–6.",
+  "videos": [
+    {
+      "id": "twapPFezhe0",
+      "title": "Patriots at Chiefs: game highlights",
+      "channel": "NFL",
+      "kind": "full"
+    }
+  ],
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      7,
+      6,
+      0,
+      10
+    ],
+    "opp": [
+      7,
+      7,
+      6,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "NE 7, KC 7",
+        "text": "On fourth down, Tommy DeVito hit rookie tight end Eli Raridon for a 49-yard touchdown at 9:49. DeVito and DeMario Douglas then botched a jet-sweep handoff, Drue Tranquill recovered and returned it to the New England 11, and Kenneth Walker III scored from 2 yards on fourth-and-1 to tie it at 4:08."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "KC 14, NE 13",
+        "text": "Andy Borregales' 45-yard field goal capped a 12-play drive for a 10–7 lead at 13:28. Walker carried six times on a 66-yard drive and scored from 10 yards with 8:55 left to put Kansas City up 14–10. Borregales' 35-yarder with 2 seconds left made it 14–13 at the half."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "KC 20, NE 13",
+        "text": "Chris Jones sacked DeVito on a fourth-down try, giving Kansas City the ball at the New England 35. Justin Tucker kicked a 27-yard field goal with 6:09 left and added a 48-yarder to make it 20–13 going into the fourth."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: NE 23, KC 20",
+        "text": "Borregales' 56-yard field goal cut it to 20–16 with just over two minutes left. Kansas City couldn't run out the clock: after a stop on third-and-1, Darius Muasau knocked away a fourth-and-1 pass for Travis Kelce, and New England took over at its own 41 with 1:30 left. DeVito converted fourth-and-10 with a 14-yard throw to Douglas, a sack-fumble was overturned on replay, and he found Henry from 9 yards with 8 seconds to go. Tucker's 68-yard try at the end fell short."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (KSAT)",
+        "url": "https://www.ksat.com/sports/2026/12/22/patriots-beat-the-chiefs-23-20-on-devito-to-henry-td-pass-with-8-seconds-left-in-wild-comeback/"
+      },
+      {
+        "name": "ESPN",
+        "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs"
+      },
+      {
+        "name": "NBC Sports (PFT)",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-tommy-devito-patriots-pull-out-dramatic-23-20-win-over-chiefs"
+      },
+      {
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html"
+      },
+      {
+        "name": "KMBC",
+        "url": "https://www.kmbc.com/article/chiefs-vs-patriots-live-updates-monday-night-football-december-21/74763811"
+      },
+      {
+        "name": "FOX Sports",
+        "url": "https://www.foxsports.com/live-blog/nfl/patriots-vs-chiefs-live-updates-score"
+      },
+      {
+        "name": "Patriots.com",
+        "url": "https://patriots.com/news/game-observations-8-takeaways-from-the-patriots-upset-win-over-the-chiefs-on-monday-night-football"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Tommy DeVito",
+      "line": "23-36 · 255 YDS · 2 TD · 0 INT · 4 sacked",
+      "note": "Played through a rib injury and drove 59 yards in nine plays for the winner, converting a fourth-and-10 along the way."
+    },
+    {
+      "name": "Hunter Henry",
+      "line": "5 REC · 40 YDS · 1 TD",
+      "note": "Caught the 9-yard game-winner with 8 seconds left."
+    },
+    {
+      "name": "Andy Borregales",
+      "line": "3-3 FG · long 56 · 11 PTS",
+      "note": "His 56-yarder late in the fourth made it a one-score game and set up the finish."
+    }
+  ],
+  "oppLine": "Kenneth Walker III ran 25 times for 113 yards and both Kansas City touchdowns; Patrick Mahomes went 13-of-27 for 109 yards, and Travis Kelce caught 5 passes for 62 yards.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873139"
+    },
+    "boston": {
+      "name": "Patriots",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                "23/36",
+                255,
+                2,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                23,
+                81,
+                0,
+                15
+              ]
+            },
+            {
+              "name": "Corey Kiner",
+              "values": [
+                5,
+                22,
+                0,
+                9
+              ]
+            },
+            {
+              "name": "Kyle Williams",
+              "values": [
+                1,
+                11,
+                0,
+                11
+              ]
+            },
+            {
+              "name": "Lan Larison",
+              "values": [
+                1,
+                2,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Tommy DeVito",
+              "values": [
+                2,
+                2,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Mack Hollins",
+              "values": [
+                1,
+                -1,
+                0,
+                -1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "Eli Raridon",
+              "values": [
+                3,
+                75,
+                1,
+                7
+              ]
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "values": [
+                4,
+                43,
+                0,
+                7
+              ]
+            },
+            {
+              "name": "Hunter Henry",
+              "values": [
+                5,
+                40,
+                1,
+                6
+              ]
+            },
+            {
+              "name": "Mack Hollins",
+              "values": [
+                5,
+                33,
+                0,
+                7
+              ]
+            },
+            {
+              "name": "Romeo Doubs",
+              "values": [
+                3,
+                27,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "DeMario Douglas",
+              "values": [
+                2,
+                25,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Kyle Williams",
+              "values": [
+                1,
+                12,
+                0,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Christian Elliss",
+              "values": [
+                9,
+                0,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Robert Spillane",
+              "values": [
+                7,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Craig Woodson",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Elijah Ponder",
+              "values": [
+                5,
+                1,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Milton Williams",
+              "values": [
+                5,
+                0,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Marcus Jones",
+              "values": [
+                5,
+                0,
+                0,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Chiefs",
+      "groups": [
+        {
+          "label": "Passing",
+          "columns": [
+            "C/ATT",
+            "YDS",
+            "TD",
+            "INT"
+          ],
+          "rows": [
+            {
+              "name": "Patrick Mahomes",
+              "values": [
+                "13/27",
+                109,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Rushing",
+          "columns": [
+            "CAR",
+            "YDS",
+            "TD",
+            "LONG"
+          ],
+          "rows": [
+            {
+              "name": "Kenneth Walker III",
+              "values": [
+                25,
+                113,
+                2,
+                12
+              ]
+            },
+            {
+              "name": "Patrick Mahomes",
+              "values": [
+                3,
+                21,
+                0,
+                14
+              ]
+            },
+            {
+              "name": "Emmett Johnson",
+              "values": [
+                4,
+                19,
+                0,
+                10
+              ]
+            },
+            {
+              "name": "Cyrus Allen",
+              "values": [
+                1,
+                6,
+                0,
+                6
+              ]
+            },
+            {
+              "name": "Xavier Worthy",
+              "values": [
+                1,
+                2,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Receiving",
+          "columns": [
+            "REC",
+            "YDS",
+            "TD",
+            "TGT"
+          ],
+          "rows": [
+            {
+              "name": "Travis Kelce",
+              "values": [
+                5,
+                62,
+                0,
+                8
+              ]
+            },
+            {
+              "name": "Xavier Worthy",
+              "values": [
+                1,
+                10,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Noah Gray",
+              "values": [
+                2,
+                10,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Cyrus Allen",
+              "values": [
+                1,
+                9,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Rashee Rice",
+              "values": [
+                2,
+                7,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "Josh Downs",
+              "values": [
+                1,
+                6,
+                0,
+                2
+              ]
+            },
+            {
+              "name": "Kenneth Walker III",
+              "values": [
+                1,
+                5,
+                0,
+                3
+              ]
+            },
+            {
+              "name": "Emmett Johnson",
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Defense",
+          "columns": [
+            "TCKL",
+            "SACK",
+            "TFL",
+            "INT",
+            "FF"
+          ],
+          "rows": [
+            {
+              "name": "Nick Bolton",
+              "values": [
+                11,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Chamarri Conner",
+              "values": [
+                9,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Nohl Williams",
+              "values": [
+                8,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Drue Tranquill",
+              "values": [
+                7,
+                1,
+                1,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Alohi Gilman",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            },
+            {
+              "name": "Mansoor Delane",
+              "values": [
+                6,
+                0,
+                0,
+                0,
+                ""
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-21-patriots-kc",
+  "date": "2026-12-21"
+}

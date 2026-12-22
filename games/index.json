@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-21-patriots-kc",
+      "team": "patriots",
+      "date": "2026-12-21",
+      "home": false,
+      "opp": "Chiefs",
+      "oppAbbr": "KC",
+      "bos": 23,
+      "oppScore": 20,
+      "result": "W",
+      "record": "8–6",
+      "headline": "DeVito finds Henry with 8 seconds left to stun KC",
+      "ot": false
+    },
+    {
       "id": "2026-12-20-celtics-det",
       "team": "celtics",
       "date": "2026-12-20",
