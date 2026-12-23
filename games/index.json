@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-22-bruins-nyi",
+      "team": "bruins",
+      "date": "2026-12-22",
+      "home": false,
+      "opp": "Islanders",
+      "oppAbbr": "NYI",
+      "bos": 2,
+      "oppScore": 5,
+      "result": "L",
+      "record": "19–17–1",
+      "headline": "Schaefer strikes twice in 2:32 as Bruins lose fourth straight",
+      "ot": false
+    },
+    {
       "id": "2026-12-21-patriots-kc",
       "team": "patriots",
       "date": "2026-12-21",
