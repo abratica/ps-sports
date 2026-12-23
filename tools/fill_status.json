@@ -1,9 +1,12 @@
 {
-  "issue": "2026-12-22",
+  "issue": "2026-12-23",
   "games": {
-    "patriots": {
+    "bruins": {
       "box": "ok",
-      "video": "ok"
+      "video_notes": [
+        "feeds: found 6ybgBWOmq7c"
+      ],
+      "video": "added 6ybgBWOmq7c (Sportsnet)"
     }
   }
 }

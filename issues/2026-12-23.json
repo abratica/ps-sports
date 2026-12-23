@@ -721,7 +721,15 @@
             }
           ]
         }
-      }
+      },
+      "videos": [
+        {
+          "id": "6ybgBWOmq7c",
+          "title": "Bruins at Islanders: game highlights",
+          "channel": "Sportsnet",
+          "kind": "full"
+        }
+      ]
     }
   ],
   "teamNews": {

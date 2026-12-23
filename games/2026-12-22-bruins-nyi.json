@@ -660,6 +660,14 @@
       ]
     }
   },
+  "videos": [
+    {
+      "id": "6ybgBWOmq7c",
+      "title": "Bruins at Islanders: game highlights",
+      "channel": "Sportsnet",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-22-bruins-nyi",
   "date": "2026-12-22"
 }
