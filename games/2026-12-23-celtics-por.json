@@ -486,6 +486,14 @@
       ]
     }
   },
+  "videos": [
+    {
+      "id": "IFmEDMx3QWI",
+      "title": "Trail Blazers at Celtics: full game highlights",
+      "channel": "NBA",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-23-celtics-por",
   "date": "2026-12-23"
 }
