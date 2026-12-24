@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "teams": {
   "celtics": {
    "season": "2026–27",
@@ -1451,11 +1451,12 @@
     },
     {
      "date": "2027-01-03",
-     "time": null,
+     "time": "8:20 PM",
      "home": true,
      "opp": "Broncos",
      "oppAbbr": "DEN",
-     "note": "Flex scheduling: Week 17 date and time TBD (tentatively Sun Jan 3)"
+     "note": "Sunday Night Football (flexed)",
+     "tv": "NBC"
     },
     {
      "date": "2027-01-10",
