@@ -1,0 +1,2209 @@
+{
+  "date": "2026-12-26",
+  "headline": "Celtics bury Heat by 46 on Christmas for 11th straight",
+  "ticker": [
+    "Celtics 131, Heat 85",
+    "Bruins vs Islanders 7:00"
+  ],
+  "today": [
+    {
+      "teamKey": "bruins",
+      "team": "Bruins",
+      "league": "nhl",
+      "record": "19–17–1",
+      "matchup": "vs Islanders",
+      "oppRecord": "18–12–7",
+      "time": "7:00 PM",
+      "tv": "NESN",
+      "venue": "TD Garden"
+    }
+  ],
+  "off": [
+    {
+      "teamKey": "patriots",
+      "team": "Patriots",
+      "text": "Next: Sun, Dec 27 at Jets, 1:00 PM"
+    },
+    {
+      "teamKey": "celtics",
+      "team": "Celtics",
+      "text": "Next: Mon, Dec 28 vs Cavaliers, 8:00 PM"
+    }
+  ],
+  "previews": {
+    "bruins": {
+      "date": "2026-12-26",
+      "storylines": [
+        "Boston has lost four straight and six of its last seven, and was outscored 19–8 in the four losses.",
+        "The Islanders have won three straight, including Tuesday's 5–2 win over Boston, but captain Bo Horvat and goalie Ilya Sorokin are out.",
+        "Matthew Schaefer has nine points in a five-game point streak and scored twice in the first 2:32 on Tuesday."
+      ],
+      "edge": "New York on paper: the Islanders have 43 points to Boston's 39 in the same 37 games, though they are without Horvat and Sorokin."
+    },
+    "patriots": {
+      "date": "2026-12-27",
+      "storylines": [
+        "Tommy DeVito (chest/ribs) and Rhamondre Stevenson (knee) are questionable; Drake Maye (fibula), TreVeyon Henderson (illness) and Reggie Gilliam (wrist) are out.",
+        "Jets edge rusher David Bailey leads the NFL with 13.0 sacks and is questionable with a hamstring injury.",
+        "New England won the first meeting 26–19 in Week 6 and is 4–0 in the division."
+      ],
+      "edge": "New England on paper: the Patriots are 8–6 and hold the AFC's No. 7 seed, while the 5–9 Jets are 1–5 at home."
+    },
+    "celtics": {
+      "date": "2026-12-28",
+      "storylines": [
+        "Boston has won 11 straight, is 13–2 at home and leads the East by three games.",
+        "Cleveland is 14–17 and 5–9 on the road, but has won three straight.",
+        "Jayson Tatum had 30 points and 9 assists on Christmas and sat the entire fourth quarter."
+      ],
+      "edge": "Boston on paper: the Celtics outscore opponents by 10.3 points a game, while Cleveland is outscored by 1.5."
+    }
+  },
+  "results": [
+    {
+      "teamKey": "celtics",
+      "sport": "NBA",
+      "headline": "Celtics bury Heat by 46 on Christmas for 11th straight",
+      "home": true,
+      "boston": {
+        "abbr": "BOS",
+        "score": 131
+      },
+      "opp": {
+        "abbr": "MIA",
+        "name": "Heat",
+        "score": 85,
+        "record": "20–11"
+      },
+      "result": "W",
+      "record": "23–8",
+      "takeaway": "Boston made 21 3-pointers and opened the second half on a 22–1 run to rout Miami 131–85, the biggest Christmas margin since 1960. It is the Celtics' 11th straight win and puts them three games clear in the East.",
+      "videos": [
+        {
+          "id": "NNoLVwN4LG4",
+          "title": "Heat at Celtics: full game highlights",
+          "channel": "NBA",
+          "kind": "full"
+        }
+      ],
+      "report": {
+        "periods": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "boston": [
+          33,
+          27,
+          33,
+          38
+        ],
+        "opp": [
+          24,
+          17,
+          18,
+          26
+        ],
+        "sections": [
+          {
+            "label": "1st quarter",
+            "score": "BOS 33, MIA 24",
+            "text": "Jayson Tatum had three assists before his first shot, then scored 13 points with three 3-pointers in the quarter. Jordan Walsh hit two open 3s in the first four minutes, and Boston shot 12-of-22."
+          },
+          {
+            "label": "2nd quarter",
+            "score": "BOS 60, MIA 41",
+            "text": "Miami missed its first six shots of the quarter but cut a 15-point lead to 44–34 with 6:20 left. Boston answered to lead 51–38, Payton Pritchard scored 9 in the quarter, and Tatum's layup with 0.7 seconds left gave him 20 points at the half."
+          },
+          {
+            "label": "3rd quarter",
+            "score": "BOS 93, MIA 59",
+            "text": "Boston opened the half on a 22–1 run to lead 82–42, capped by straight 3s from Paul George, Hugo González and Pritchard; Miami's first field goal of the half was a Giannis Antetokounmpo basket with 4:33 left. Neemias Queta scored 10 of his 15 in the quarter, and Tatum had 10 points and four steals as the Heat turned it over eight times."
+          },
+          {
+            "label": "4th quarter",
+            "score": "Final: BOS 131, MIA 85",
+            "text": "Tatum sat the whole quarter as the lead reached 50. Boston finished 21-of-47 from three, a team record for a Christmas game."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Boston Globe",
+            "url": "https://www.bostonglobe.com/2026/12/25/sports/celtics-heat-christmas-matchup-nba-basketball/"
+          },
+          {
+            "name": "NBA.com",
+            "url": "https://www.nba.com/celtics/news/sidebar-post-20261225-celtics-put-heat-on-ice-in-christmas-day-blowout"
+          },
+          {
+            "name": "Boston.com",
+            "url": "https://www.boston.com/sports/boston-celtics/2026/12/25/tatum-celtics-crush-the-heat-on-christmas-day-to-claim-11th-straight-win-8-takeaways/"
+          },
+          {
+            "name": "NBC Sports Boston",
+            "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-heat-christmas-day-jayson-tatum-giannis-antetokounmpo/821768/"
+          },
+          {
+            "name": "NBC Boston",
+            "url": "https://nbcboston.com/news/sports/celtics-heat-christmas-day-victory-margin/4068681"
+          }
+        ]
+      },
+      "performers": [
+        {
+          "name": "Jayson Tatum",
+          "line": "30 PTS · 9 AST · 4 STL · 5-of-11 3PT",
+          "note": "Scored 20 in the first half and all four of his steals in the third, sat the fourth, and passed Bob Cousy as Boston's top Christmas scorer."
+        },
+        {
+          "name": "Derrick White",
+          "line": "20 PTS · 6 REB · 8-of-12 FG",
+          "note": "His four-point play with 8:44 left in the third made it 66–41."
+        },
+        {
+          "name": "Neemias Queta",
+          "line": "15 PTS · 9 REB · 3 BLK · 6-of-7 FG",
+          "note": "Scored 10 in the third quarter and matched Miami's team total of three blocks."
+        }
+      ],
+      "oppLine": "Giannis Antetokounmpo had 21 points (7-of-15) and 7 rebounds; Bam Adebayo added 10 on 3-of-10 shooting, and Klay Thompson went 1-of-7.",
+      "box": {
+        "source": {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401909098"
+        },
+        "boston": {
+          "name": "Celtics",
+          "groups": [
+            {
+              "label": "",
+              "columns": [
+                "MIN",
+                "PTS",
+                "REB",
+                "AST",
+                "FG",
+                "3PT",
+                "FT",
+                "STL",
+                "BLK",
+                "TO",
+                "+/-"
+              ],
+              "starters": 5,
+              "rows": [
+                {
+                  "name": "Paul George",
+                  "values": [
+                    25,
+                    6,
+                    3,
+                    2,
+                    "2-10",
+                    "2-7",
+                    "0-0",
+                    1,
+                    0,
+                    2,
+                    43
+                  ]
+                },
+                {
+                  "name": "Jayson Tatum",
+                  "values": [
+                    30,
+                    30,
+                    4,
+                    9,
+                    "12-22",
+                    "5-11",
+                    "1-2",
+                    4,
+                    2,
+                    3,
+                    33
+                  ]
+                },
+                {
+                  "name": "Neemias Queta",
+                  "values": [
+                    28,
+                    15,
+                    9,
+                    3,
+                    "6-7",
+                    "1-1",
+                    "2-2",
+                    0,
+                    3,
+                    3,
+                    31
+                  ]
+                },
+                {
+                  "name": "Derrick White",
+                  "values": [
+                    23,
+                    20,
+                    6,
+                    2,
+                    "8-12",
+                    "2-4",
+                    "2-3",
+                    0,
+                    1,
+                    0,
+                    35
+                  ]
+                },
+                {
+                  "name": "Jordan Walsh",
+                  "values": [
+                    19,
+                    10,
+                    7,
+                    1,
+                    "3-7",
+                    "2-5",
+                    "2-4",
+                    1,
+                    1,
+                    0,
+                    27
+                  ]
+                },
+                {
+                  "name": "Payton Pritchard",
+                  "values": [
+                    27,
+                    19,
+                    2,
+                    6,
+                    "8-11",
+                    "3-6",
+                    "0-0",
+                    0,
+                    0,
+                    3,
+                    11
+                  ]
+                },
+                {
+                  "name": "Baylor Scheierman",
+                  "values": [
+                    16,
+                    13,
+                    4,
+                    1,
+                    "4-8",
+                    "3-5",
+                    "2-2",
+                    0,
+                    0,
+                    0,
+                    14
+                  ]
+                },
+                {
+                  "name": "Sam Hauser",
+                  "values": [
+                    15,
+                    3,
+                    1,
+                    0,
+                    "1-2",
+                    "1-2",
+                    "0-0",
+                    0,
+                    0,
+                    1,
+                    -5
+                  ]
+                },
+                {
+                  "name": "Mitchell Robinson",
+                  "values": [
+                    14,
+                    0,
+                    6,
+                    1,
+                    "0-2",
+                    "0-0",
+                    "0-0",
+                    1,
+                    0,
+                    0,
+                    8
+                  ]
+                },
+                {
+                  "name": "Hugo Gonzalez",
+                  "values": [
+                    12,
+                    3,
+                    0,
+                    0,
+                    "1-3",
+                    "1-2",
+                    "0-0",
+                    0,
+                    1,
+                    0,
+                    3
+                  ]
+                },
+                {
+                  "name": "Dillon Mitchell",
+                  "values": [
+                    7,
+                    0,
+                    3,
+                    0,
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    2,
+                    0,
+                    0,
+                    7
+                  ]
+                },
+                {
+                  "name": "Luka Garza",
+                  "values": [
+                    7,
+                    10,
+                    5,
+                    1,
+                    "4-5",
+                    "1-1",
+                    "1-2",
+                    0,
+                    0,
+                    0,
+                    7
+                  ]
+                },
+                {
+                  "name": "Mike Conley",
+                  "values": [
+                    7,
+                    0,
+                    1,
+                    2,
+                    "0-1",
+                    "0-1",
+                    "0-0",
+                    0,
+                    0,
+                    0,
+                    7
+                  ]
+                },
+                {
+                  "name": "Ron Harper Jr.",
+                  "values": [
+                    7,
+                    0,
+                    1,
+                    1,
+                    "0-2",
+                    "0-1",
+                    "0-0",
+                    0,
+                    0,
+                    0,
+                    7
+                  ]
+                },
+                {
+                  "name": "Chris Cenac Jr.",
+                  "values": [
+                    5,
+                    2,
+                    2,
+                    0,
+                    "0-2",
+                    "0-1",
+                    "2-2",
+                    0,
+                    0,
+                    0,
+                    2
+                  ]
+                }
+              ],
+              "totals": [
+                "",
+                131,
+                54,
+                29,
+                "49-94",
+                "21-47",
+                "12-17",
+                9,
+                8,
+                12,
+                ""
+              ]
+            }
+          ]
+        },
+        "opp": {
+          "name": "Heat",
+          "groups": [
+            {
+              "label": "",
+              "columns": [
+                "MIN",
+                "PTS",
+                "REB",
+                "AST",
+                "FG",
+                "3PT",
+                "FT",
+                "STL",
+                "BLK",
+                "TO",
+                "+/-"
+              ],
+              "starters": 5,
+              "rows": [
+                {
+                  "name": "Giannis Antetokounmpo",
+                  "values": [
+                    28,
+                    21,
+                    7,
+                    1,
+                    "7-15",
+                    "2-3",
+                    "5-6",
+                    0,
+                    1,
+                    1,
+                    -35
+                  ]
+                },
+                {
+                  "name": "Bam Adebayo",
+                  "values": [
+                    22,
+                    10,
+                    7,
+                    2,
+                    "3-10",
+                    "0-2",
+                    "4-6",
+                    1,
+                    0,
+                    4,
+                    -31
+                  ]
+                },
+                {
+                  "name": "Klay Thompson",
+                  "values": [
+                    19,
+                    2,
+                    2,
+                    2,
+                    "1-7",
+                    "0-4",
+                    "0-0",
+                    1,
+                    0,
+                    3,
+                    -27
+                  ]
+                },
+                {
+                  "name": "Davion Mitchell",
+                  "values": [
+                    20,
+                    4,
+                    3,
+                    2,
+                    "1-5",
+                    "1-3",
+                    "1-2",
+                    0,
+                    0,
+                    1,
+                    -25
+                  ]
+                },
+                {
+                  "name": "Pelle Larsson",
+                  "values": [
+                    18,
+                    4,
+                    1,
+                    0,
+                    "2-5",
+                    "0-2",
+                    "0-0",
+                    1,
+                    1,
+                    0,
+                    -28
+                  ]
+                },
+                {
+                  "name": "Andrew Wiggins",
+                  "values": [
+                    27,
+                    9,
+                    3,
+                    0,
+                    "4-6",
+                    "1-2",
+                    "0-2",
+                    1,
+                    0,
+                    1,
+                    -15
+                  ]
+                },
+                {
+                  "name": "Dru Smith",
+                  "values": [
+                    24,
+                    7,
+                    4,
+                    4,
+                    "1-5",
+                    "1-3",
+                    "4-4",
+                    2,
+                    1,
+                    3,
+                    -20
+                  ]
+                },
+                {
+                  "name": "Bobby Portis",
+                  "values": [
+                    20,
+                    8,
+                    2,
+                    2,
+                    "3-10",
+                    "2-7",
+                    "0-0",
+                    1,
+                    0,
+                    0,
+                    -5
+                  ]
+                },
+                {
+                  "name": "Nikola Jovic",
+                  "values": [
+                    18,
+                    5,
+                    0,
+                    2,
+                    "1-3",
+                    "1-2",
+                    "2-2",
+                    0,
+                    0,
+                    1,
+                    -13
+                  ]
+                },
+                {
+                  "name": "Ryan Conwell",
+                  "values": [
+                    18,
+                    3,
+                    2,
+                    4,
+                    "1-7",
+                    "1-7",
+                    "0-0",
+                    1,
+                    0,
+                    2,
+                    -5
+                  ]
+                },
+                {
+                  "name": "Tim Hardaway Jr.",
+                  "values": [
+                    10,
+                    6,
+                    0,
+                    0,
+                    "2-5",
+                    "2-5",
+                    "0-0",
+                    0,
+                    0,
+                    0,
+                    -5
+                  ]
+                },
+                {
+                  "name": "Myron Gardner",
+                  "values": [
+                    8,
+                    6,
+                    1,
+                    0,
+                    "2-3",
+                    "2-3",
+                    "0-0",
+                    0,
+                    0,
+                    2,
+                    -13
+                  ]
+                },
+                {
+                  "name": "Simone Fontecchio",
+                  "values": [
+                    4,
+                    0,
+                    1,
+                    0,
+                    "0-1",
+                    "0-1",
+                    "0-0",
+                    0,
+                    0,
+                    0,
+                    -4
+                  ]
+                },
+                {
+                  "name": "Nick Richards",
+                  "values": [
+                    4,
+                    0,
+                    1,
+                    0,
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    0,
+                    0,
+                    1,
+                    -4
+                  ]
+                }
+              ],
+              "totals": [
+                "",
+                85,
+                34,
+                19,
+                "28-82",
+                "13-44",
+                "16-22",
+                8,
+                3,
+                19,
+                ""
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "teamNews": {
+    "celtics": [
+      {
+        "headline": "Tatum passes Cousy on Christmas",
+        "summary": "Jayson Tatum's 30 points gave him 227 in nine Christmas games, passing Bob Cousy as the Celtics' all-time leading Christmas scorer. \"Oh, I am? That's pretty cool,\" Tatum said.",
+        "source": "NBC Boston",
+        "url": "https://nbcboston.com/news/sports/celtics-heat-christmas-day-victory-margin/4068681",
+        "dateLabel": "Dec 25"
+      },
+      {
+        "headline": "Biggest Christmas rout since 1960",
+        "summary": "The 46-point win was the second-largest margin in an NBA Christmas game, behind Syracuse's 162–100 win over the Knicks in 1960. It was Miami's fourth-largest loss in franchise history.",
+        "source": "NBC Boston",
+        "url": "https://nbcboston.com/news/sports/celtics-heat-christmas-day-victory-margin/4068681",
+        "dateLabel": "Dec 25"
+      },
+      {
+        "headline": "Mazzulla: 'I never want that feeling again'",
+        "summary": "Joe Mazzulla said he told the team after it was left off last season's Christmas slate that he never wanted that feeling again. \"In the moment you think it's a big deal, but then you wake up tomorrow, and it's just one win,\" Derrick White said.",
+        "source": "98.5 The Sports Hub",
+        "url": "https://985thesportshub.com/2026/12/25/i-never-want-that-feeling-again-celtics-make-christmas-statement-in-win-over-heat/",
+        "dateLabel": "Dec 25"
+      },
+      {
+        "headline": "Eleven straight, Miami held under 100",
+        "summary": "Boston held Miami under 100 points for the first time this season, the 12th time the Celtics have kept an opponent under 100, most in the NBA. They are 23–8 and first in the East.",
+        "source": "NBA.com",
+        "url": "https://www.nba.com/celtics/news/sidebar-post-20261225-celtics-put-heat-on-ice-in-christmas-day-blowout",
+        "dateLabel": "Dec 25"
+      },
+      {
+        "headline": "Queta returns with three 3s",
+        "summary": "Neemias Queta came back from a knee bone bruise with 17 points and 16 rebounds against Portland and made all three of his 3-point tries, all in the first quarter. He is 11-for-16 from three this season.",
+        "source": "NBA.com",
+        "url": "https://www.nba.com/celtics/news/game-recap-keys-20261223-porbos",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Tatum's 35-point streak ends at four",
+        "summary": "Jayson Tatum scored 26 on 9-of-27 shooting with seven turnovers against Portland, ending a run of four straight 35-point games. He still tied the game late in regulation and hit a fading 3 in overtime that put Boston up six.",
+        "source": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nba/articles/boston-celtics-four-takeaways-overtime-034855522.html",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Mazzulla on White: 'A lot of joy'",
+        "summary": "Derrick White had 15 points, 9 rebounds, 6 assists and 4 steals and started the overtime run with a 3. \"It gives me a lot of joy watching him play,\" Joe Mazzulla said.",
+        "source": "NBA.com",
+        "url": "https://www.nba.com/celtics/news/game-recap-keys-20261223-porbos",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Tatum is East Player of the Week",
+        "summary": "Jayson Tatum averaged 35.3 points, 7.3 rebounds and 7.0 assists in three games as Boston went 4–0 for the week, his second award this season and 15th of his career, tying Larry Bird for second in Celtics history behind Paul Pierce (17).",
+        "source": "Celtics.com",
+        "url": "https://nba.com/celtics/news/sidebar-20261221-tatum-ties-bird-with-15th-career-player-of-the-week-award",
+        "dateLabel": "Dec 21"
+      },
+      {
+        "headline": "Mazzulla: 'These games sharpen you'",
+        "summary": "\"These games sharpen you. They toughen you physically and mentally,\" Joe Mazzulla said after the three-point win. On Mitchell Robinson: \"We've got to keep pushing him because he's got more to give.\"",
+        "source": "TalkBasket",
+        "url": "https://www.talkbasket.net/235446-joe-mazzulla-explains-why-celtics-need-close-games-to-grow",
+        "dateLabel": "Dec 21"
+      },
+      {
+        "headline": "Robinson's first double-double",
+        "summary": "Off the bench with Queta out, Mitchell Robinson had 12 points, 11 rebounds, 5 blocks and 4 assists, his first double-double of the season.",
+        "source": "Celtics.com",
+        "url": "https://nba.com/celtics/news/game-recap-keys-20261220-detbos",
+        "dateLabel": "Dec 20"
+      }
+    ],
+    "bruins": [
+      {
+        "headline": "Islanders without Horvat and Sorokin",
+        "summary": "New York visits TD Garden on Saturday without captain Bo Horvat and goalie Ilya Sorokin. The Islanders have won three straight, and Matthew Schaefer has nine points in a five-game point streak.",
+        "source": "AP (The Sports Leader)",
+        "url": "https://www.thesportsleader.com/2026/12/25/bruins-ready-for-reset-as-they-meet-islanders-out-of-holiday-break/",
+        "dateLabel": "Dec 25"
+      },
+      {
+        "headline": "Outscored 19–8 in four-game skid",
+        "summary": "Boston trailed by multiple goals before the first intermission in three of its four straight losses and was outscored 19–8 over the stretch. The Bruins are 19–17–1.",
+        "source": "NESN (Yahoo Sports)",
+        "url": "https://sports.yahoo.com/nhl/articles/bruins-one-alarming-trend-break-225616574.html",
+        "dateLabel": "Dec 24"
+      },
+      {
+        "headline": "Hagens benched for most of the third",
+        "summary": "Marco Sturm sat rookie James Hagens for the final 16:56 in Tuesday's loss; he took one 62-second shift in the third and finished with 9:51. \"Everyone has more, especially me,\" Hagens said.",
+        "source": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-23-bruins-postgame-islanders-getting-in-own-way-hagens-benched/",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Four points out at the break",
+        "summary": "The Bruins go into the holiday break 19–17–1, four points out of a playoff spot, then return Dec. 26 for a back-to-back against the Islanders and Devils. \"We've been chasing games lately, so we have to be better,\" Pavel Zacha said.",
+        "source": "NHL.com",
+        "url": "https://www.nhl.com/bruins/news/bruins-fall-5-2-to-islanders-we-have-to-be-better",
+        "dateLabel": "Dec 22"
+      },
+      {
+        "headline": "Borgen out until after Christmas",
+        "summary": "Sturm said defenseman Will Borgen will be out until after the Christmas break. Boston plays only Tuesday's game at the Islanders before a few days off.",
+        "source": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-21-bruins-practice-responding-players-only-mcavoy-absent/",
+        "dateLabel": "Dec 21"
+      },
+      {
+        "headline": "Väisänen waived for contract termination",
+        "summary": "The Bruins placed forward Kalle Väisänen on waivers Thursday to terminate his contract; if he clears, he becomes an unrestricted free agent. The 23-year-old, acquired from the Rangers in the Joonas Korpisalo trade, had no points in five AHL games with Providence.",
+        "source": "Daily Faceoff (Yardbarker)",
+        "url": "https://www.yardbarker.com/nhl/articles/bruins_place_kalle_vaisanen_on_waivers_to_terminate_contract/s1_16958_44757721",
+        "dateLabel": "Dec 24"
+      },
+      {
+        "headline": "Sturm: 'Now we need to show it'",
+        "summary": "After Sunday's players-only meeting, Marco Sturm said Monday, \"Good on them that they talked, but now we need to show it.\" All 13 losses in the 19-game stretch have come by multiple goals, and Jeremy Swayman has an .846 save percentage over his last 14 games.",
+        "source": "Boston.com",
+        "url": "https://www.boston.com/sports/boston-bruins/2026/12/23/boston-bruins-nhl-hockey-islanders-marco-sturm-james-hagens-jeremy-swayman/",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Players-only meeting after third straight loss",
+        "summary": "The Bruins held a five-to-seven-minute players-only meeting after Sunday's 4–1 loss to Philadelphia. \"It was important for us to talk,\" David Pastrnak said. Boston trailed for 52:03 and never led.",
+        "source": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/20/sports/bruins-flyers-players-only-meeting/",
+        "dateLabel": "Dec 20"
+      },
+      {
+        "headline": "Harris back to Providence",
+        "summary": "The Bruins returned defenseman Jordan Harris to Providence. Sturm used Fraser Minten, Pavel Zacha, Ivan Ivan and Matt Poitras as his four centers with Elias Lindholm out.",
+        "source": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/20/sports/bruins-flyers-players-only-meeting/",
+        "dateLabel": "Dec 20"
+      },
+      {
+        "headline": "Zadorov out at least two months",
+        "summary": "Nikita Zadorov had surgery Friday for a fractured right forearm, suffered Thursday in Tampa, and will be reevaluated after two months. \"When a player, especially a guy like Z goes down, it's always hard,\" Marco Sturm said.",
+        "source": "AP (NBC Sports)",
+        "url": "https://www.nbcsports.com/nhl/news/bruins-lose-defenseman-zadorov-for-at-least-2-months-after-surgery-for-forearm-fracture",
+        "dateLabel": "Dec 12"
+      }
+    ],
+    "patriots": [
+      {
+        "headline": "DeVito questionable, Maye ruled out",
+        "summary": "Tommy DeVito (chest/ribs) and Rhamondre Stevenson (knee) are questionable for Sunday at the Jets after limited practices all week. Drake Maye (fibula), TreVeyon Henderson (illness) and Reggie Gilliam (wrist) are out.",
+        "source": "Patriots.com",
+        "url": "https://www.patriots.com/news/injury-report-analysis-qb-tommy-devito-rb-rhamondre-stevenson-questionable-for-sunday-s-game-vs-the-jets",
+        "dateLabel": "Dec 25"
+      },
+      {
+        "headline": "DeVito limited, says he'll be ready",
+        "summary": "Tommy DeVito (chest) was limited Wednesday. \"I'm gonna be ready for Sunday,\" he said. Drake Maye (fibula), TreVeyon Henderson (illness) and Reggie Gilliam (wrist) did not practice.",
+        "source": "Boston.com",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/23/new-england-patriots-nfl-football-tommy-devito-treveyon-henderson/",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Broncos game flexed to Sunday night",
+        "summary": "The Week 17 home game against Denver moves to Sunday, Jan. 3, at 8:20 p.m. ET on NBC's Sunday Night Football.",
+        "source": "CBS Sports",
+        "url": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
+        "dateLabel": "Dec 22"
+      },
+      {
+        "headline": "DeVito is AFC Offensive Player of the Week",
+        "summary": "DeVito was honored after going 22-of-36 for 255 yards and two touchdowns with no interceptions in Monday night's comeback win at Kansas City.",
+        "source": "Boston.com",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/23/new-england-patriots-nfl-football-tommy-devito-treveyon-henderson/",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Gilliam out, Westover back",
+        "summary": "Mike Vrabel said fullback Reggie Gilliam won't play Sunday after hurting his wrist at Kansas City. The Patriots signed fullback Jack Westover off Washington's practice squad; he played all 17 games for New England last season.",
+        "source": "Boston.com",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/23/new-england-patriots-nfl-football-tommy-devito-treveyon-henderson/",
+        "dateLabel": "Dec 23"
+      },
+      {
+        "headline": "Patriots back in the No. 7 seed",
+        "summary": "At 8–6, New England holds the AFC's last wild-card spot on a tiebreaker over Cleveland. Only eight AFC teams remain alive, and Monday's result eliminated the Jets, Raiders and Texans. The Patriots finish at the Jets, then home against Denver and Miami.",
+        "source": "ESPN",
+        "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs",
+        "dateLabel": "Dec 22"
+      },
+      {
+        "headline": "DeVito: 'That was a street fight'",
+        "summary": "Tommy DeVito, playing through a rib injury in his fourth start for Drake Maye, went 23-of-36 for 255 yards and two touchdowns in the 23–20 win at Kansas City. Mike Vrabel said, \"I don't think you could ever question his toughness.\" New England is 3–1 since its bye.",
+        "source": "ESPN",
+        "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs",
+        "dateLabel": "Dec 22"
+      },
+      {
+        "headline": "A.J. Brown's regular season is over",
+        "summary": "TreVeyon Henderson practiced Tuesday, using New England's eighth and final return-from-IR spot, so A.J. Brown (hamstring) can't come back in the regular season. Brown had 11 catches for 128 yards in four games.",
+        "source": "Boston.com",
+        "url": "https://www.boston.com/sports/new-england-patriots/2026/12/15/new-england-patriots-injury-update-a-j-brown-ir-injured-reserve-treveyon-henderson/",
+        "dateLabel": "Dec 15"
+      }
+    ],
+    "redsox": [
+      {
+        "headline": "Red Sox sign former All-Star closer Alexis Diaz",
+        "summary": "Boston signed Alexis Diaz to a minor league deal with an invitation to big league camp, per MLB.com's Mark Feinsand. He was an All-Star with the Reds in 2023 (37 saves) and had a 2.58 ERA at Triple-A Round Rock in 2026.",
+        "source": "Boston.com",
+        "url": "https://www.boston.com/sports/boston-red-sox/2026/12/14/boston-red-sox-alexis-diaz-closer-minor-league-contract-craig-breslow/",
+        "dateLabel": "Dec 14"
+      },
+      {
+        "headline": "MLB lockout begins",
+        "summary": "MLB locked out its players at 12:01 a.m. ET Wednesday after talks ended Tuesday without a new labor deal, and no further meetings are scheduled. Trades and free-agent signings are on hold, and teams can't talk to players until a deal is done.",
+        "source": "MLB.com",
+        "url": "https://www.mlb.com/redsox/news/mlb-lockout-begins-december-2-2026",
+        "dateLabel": "Dec 2"
+      },
+      {
+        "headline": "Coaches front-loaded offseason plans before lockout",
+        "summary": "Pitching coach Andrew Bailey had talked with every big-league pitcher by mid-October to set programs before the lockout cut off contact; he said pitchers should be ready for higher-intensity throwing by early January. \"I don't need to be a babysitter,\" he said.",
+        "source": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/16/sports/red-sox-offseason-work-mlb-lockout/",
+        "dateLabel": "Dec 16"
+      },
+      {
+        "headline": "Breslow: Bauers likely the big move",
+        "summary": "Craig Breslow reportedly said the Jake Bauers signing is likely Boston's biggest move of the winter. Talks aren't expected to pick up before February, and 21 former Red Sox, including Lucas Giolito and Kiké Hernández, remain free agents.",
+        "source": "BoSox Injection",
+        "url": "https://bosoxinjection.com/21-former-red-sox-stuck-in-free-agency-as-lockout-goes-on",
+        "dateLabel": "Dec 12"
+      },
+      {
+        "headline": "Serretti completes Oviedo trade",
+        "summary": "Infielder Danny Serretti, 26, went to Boston as the player to be named later in the November trade that sent Johan Oviedo to Arizona, completing a deal that also brought pitcher Luke Dotson, per MassLive's Chris Cotillo.",
+        "source": "Heavy",
+        "url": "https://heavy.com/sports/mlb/boston-red-sox/boston-red-sox-trade-danny-serretti-johan-oviedo/",
+        "dateLabel": "Dec 11"
+      },
+      {
+        "headline": "Casas struggles in Dominican winter ball",
+        "summary": "Triston Casas is 1-for-11 with five strikeouts over three games in the Dominican league, and new signee Jose Atencio has a 5.50 ERA in 34 1/3 innings in Venezuela.",
+        "source": "SoxProspects",
+        "url": "https://news.soxprospects.com/2026/12/fallwinter-roundup-red-sox-sign-atencio.html",
+        "dateLabel": "Dec 9"
+      },
+      {
+        "headline": "Billy Rohr dies",
+        "summary": "Billy Rohr, the Red Sox pitcher who nearly no-hit the Yankees in his major league debut, has died.",
+        "source": "MLB.com",
+        "url": "https://www.mlb.com/redsox/news/billy-rohr-red-sox-dies",
+        "dateLabel": "Dec 9"
+      },
+      {
+        "headline": "Former bench coach Vázquez joins Braves",
+        "summary": "Ramón Vázquez, Boston's bench coach until he was fired with Alex Cora in April, was reportedly hired by Atlanta for a minor league role, per The Athletic. He joined the Red Sox staff in 2018.",
+        "source": "Braves On SI",
+        "url": "https://www.si.com/mlb/braves/onsi/braves-hire-former-red-sox-coach-to-join-organization",
+        "dateLabel": "Dec 8"
+      },
+      {
+        "headline": "Red Sox add two arms on minor league deals",
+        "summary": "Unable to make major league signings during the lockout, Boston signed right-handers Nash Walters and Atencio to minor league deals. Walters had a 3.47 ERA with 86 strikeouts in 96 innings for Yakult in 2026; Atencio, 25, posted a 3.57 ERA in the Angels' system.",
+        "source": "MassLive (Yahoo Sports)",
+        "url": "https://sports.yahoo.com/mlb/articles/red-sox-sign-two-non-221443784.html",
+        "dateLabel": "Dec 4"
+      }
+    ]
+  },
+  "standingsAll": {
+    "nba": {
+      "league": "nba",
+      "cols": [
+        "W–L",
+        "GB"
+      ],
+      "confLabel": {
+        "East": "Eastern Conference",
+        "West": "Western Conference"
+      },
+      "conferences": [
+        {
+          "name": "East",
+          "divisions": [
+            {
+              "name": "Atlantic",
+              "rows": [
+                {
+                  "team": "Celtics",
+                  "rec": "23–8",
+                  "gb": "—",
+                  "boston": true
+                },
+                {
+                  "team": "76ers",
+                  "rec": "20–11",
+                  "gb": "3"
+                },
+                {
+                  "team": "Knicks",
+                  "rec": "15–16",
+                  "gb": "8"
+                },
+                {
+                  "team": "Raptors",
+                  "rec": "12–18",
+                  "gb": "10.5"
+                },
+                {
+                  "team": "Nets",
+                  "rec": "11–19",
+                  "gb": "11.5"
+                }
+              ]
+            },
+            {
+              "name": "Southeast",
+              "rows": [
+                {
+                  "team": "Heat",
+                  "rec": "20–11",
+                  "gb": "—"
+                },
+                {
+                  "team": "Hawks",
+                  "rec": "18–11",
+                  "gb": "1"
+                },
+                {
+                  "team": "Magic",
+                  "rec": "15–14",
+                  "gb": "4"
+                },
+                {
+                  "team": "Hornets",
+                  "rec": "11–18",
+                  "gb": "8"
+                },
+                {
+                  "team": "Wizards",
+                  "rec": "11–20",
+                  "gb": "9"
+                }
+              ]
+            },
+            {
+              "name": "Central",
+              "rows": [
+                {
+                  "team": "Pistons",
+                  "rec": "17–13",
+                  "gb": "—"
+                },
+                {
+                  "team": "Cavaliers",
+                  "rec": "14–17",
+                  "gb": "3.5"
+                },
+                {
+                  "team": "Bulls",
+                  "rec": "13–17",
+                  "gb": "4"
+                },
+                {
+                  "team": "Pacers",
+                  "rec": "13–17",
+                  "gb": "4"
+                },
+                {
+                  "team": "Bucks",
+                  "rec": "5–27",
+                  "gb": "13"
+                }
+              ]
+            }
+          ],
+          "ranked": [
+            {
+              "team": "Celtics",
+              "rec": "23–8",
+              "gb": "—",
+              "rank": 1,
+              "boston": true
+            },
+            {
+              "team": "76ers",
+              "rec": "20–11",
+              "gb": "3",
+              "rank": 2
+            },
+            {
+              "team": "Heat",
+              "rec": "20–11",
+              "gb": "3",
+              "rank": 3
+            },
+            {
+              "team": "Hawks",
+              "rec": "18–11",
+              "gb": "4",
+              "rank": 4
+            },
+            {
+              "team": "Pistons",
+              "rec": "17–13",
+              "gb": "5.5",
+              "rank": 5
+            },
+            {
+              "team": "Magic",
+              "rec": "15–14",
+              "gb": "7",
+              "rank": 6
+            },
+            {
+              "team": "Knicks",
+              "rec": "15–16",
+              "gb": "8",
+              "rank": 7
+            },
+            {
+              "team": "Cavaliers",
+              "rec": "14–17",
+              "gb": "9",
+              "rank": 8
+            },
+            {
+              "team": "Bulls",
+              "rec": "13–17",
+              "gb": "9.5",
+              "rank": 9
+            },
+            {
+              "team": "Pacers",
+              "rec": "13–17",
+              "gb": "9.5",
+              "rank": 10
+            },
+            {
+              "team": "Raptors",
+              "rec": "12–18",
+              "gb": "10.5",
+              "rank": 11
+            },
+            {
+              "team": "Hornets",
+              "rec": "11–18",
+              "gb": "11",
+              "rank": 12
+            },
+            {
+              "team": "Nets",
+              "rec": "11–19",
+              "gb": "11.5",
+              "rank": 13
+            },
+            {
+              "team": "Wizards",
+              "rec": "11–20",
+              "gb": "12",
+              "rank": 14
+            },
+            {
+              "team": "Bucks",
+              "rec": "5–27",
+              "gb": "18.5",
+              "rank": 15
+            }
+          ]
+        },
+        {
+          "name": "West",
+          "divisions": [
+            {
+              "name": "Southwest",
+              "rows": [
+                {
+                  "team": "Spurs",
+                  "rec": "27–6",
+                  "gb": "—"
+                },
+                {
+                  "team": "Rockets",
+                  "rec": "22–8",
+                  "gb": "3.5"
+                },
+                {
+                  "team": "Grizzlies",
+                  "rec": "21–11",
+                  "gb": "5.5"
+                },
+                {
+                  "team": "Mavericks",
+                  "rec": "18–11",
+                  "gb": "7"
+                },
+                {
+                  "team": "Pelicans",
+                  "rec": "8–24",
+                  "gb": "18.5"
+                }
+              ]
+            },
+            {
+              "name": "Pacific",
+              "rows": [
+                {
+                  "team": "Lakers",
+                  "rec": "23–8",
+                  "gb": "—"
+                },
+                {
+                  "team": "Suns",
+                  "rec": "15–15",
+                  "gb": "7.5"
+                },
+                {
+                  "team": "Warriors",
+                  "rec": "15–16",
+                  "gb": "8"
+                },
+                {
+                  "team": "Clippers",
+                  "rec": "6–23",
+                  "gb": "16"
+                },
+                {
+                  "team": "Kings",
+                  "rec": "4–25",
+                  "gb": "18"
+                }
+              ]
+            },
+            {
+              "name": "Northwest",
+              "rows": [
+                {
+                  "team": "Timberwolves",
+                  "rec": "21–11",
+                  "gb": "—"
+                },
+                {
+                  "team": "Nuggets",
+                  "rec": "17–12",
+                  "gb": "2.5"
+                },
+                {
+                  "team": "Trail Blazers",
+                  "rec": "17–13",
+                  "gb": "3"
+                },
+                {
+                  "team": "Thunder",
+                  "rec": "17–14",
+                  "gb": "3.5"
+                },
+                {
+                  "team": "Jazz",
+                  "rec": "8–23",
+                  "gb": "12.5"
+                }
+              ]
+            }
+          ],
+          "ranked": [
+            {
+              "team": "Spurs",
+              "rec": "27–6",
+              "gb": "—",
+              "rank": 1
+            },
+            {
+              "team": "Lakers",
+              "rec": "23–8",
+              "gb": "3",
+              "rank": 2
+            },
+            {
+              "team": "Rockets",
+              "rec": "22–8",
+              "gb": "3.5",
+              "rank": 3
+            },
+            {
+              "team": "Timberwolves",
+              "rec": "21–11",
+              "gb": "5.5",
+              "rank": 4
+            },
+            {
+              "team": "Grizzlies",
+              "rec": "21–11",
+              "gb": "5.5",
+              "rank": 5
+            },
+            {
+              "team": "Mavericks",
+              "rec": "18–11",
+              "gb": "7",
+              "rank": 6
+            },
+            {
+              "team": "Nuggets",
+              "rec": "17–12",
+              "gb": "8",
+              "rank": 7
+            },
+            {
+              "team": "Trail Blazers",
+              "rec": "17–13",
+              "gb": "8.5",
+              "rank": 8
+            },
+            {
+              "team": "Thunder",
+              "rec": "17–14",
+              "gb": "9",
+              "rank": 9
+            },
+            {
+              "team": "Suns",
+              "rec": "15–15",
+              "gb": "10.5",
+              "rank": 10
+            },
+            {
+              "team": "Warriors",
+              "rec": "15–16",
+              "gb": "11",
+              "rank": 11
+            },
+            {
+              "team": "Jazz",
+              "rec": "8–23",
+              "gb": "18",
+              "rank": 12
+            },
+            {
+              "team": "Pelicans",
+              "rec": "8–24",
+              "gb": "18.5",
+              "rank": 13
+            },
+            {
+              "team": "Clippers",
+              "rec": "6–23",
+              "gb": "19",
+              "rank": 14
+            },
+            {
+              "team": "Kings",
+              "rec": "4–25",
+              "gb": "21",
+              "rank": 15
+            }
+          ]
+        }
+      ],
+      "cut": [
+        6,
+        10
+      ],
+      "cutNote": "Top 6 make the playoffs, 7–10 the play-in"
+    },
+    "nhl": {
+      "league": "nhl",
+      "cols": [
+        "W–L–OT",
+        "PTS"
+      ],
+      "confLabel": {
+        "East": "Eastern Conference",
+        "West": "Western Conference"
+      },
+      "conferences": [
+        {
+          "name": "East",
+          "divisions": [
+            {
+              "name": "Atlantic",
+              "rows": [
+                {
+                  "team": "Senators",
+                  "rec": "23–10–5",
+                  "pts": 51
+                },
+                {
+                  "team": "Panthers",
+                  "rec": "21–11–5",
+                  "pts": 47
+                },
+                {
+                  "team": "Lightning",
+                  "rec": "20–12–5",
+                  "pts": 45
+                },
+                {
+                  "team": "Canadiens",
+                  "rec": "18–12–8",
+                  "pts": 44
+                },
+                {
+                  "team": "Sabres",
+                  "rec": "19–13–5",
+                  "pts": 43
+                },
+                {
+                  "team": "Bruins",
+                  "rec": "19–17–1",
+                  "pts": 39,
+                  "boston": true
+                },
+                {
+                  "team": "Red Wings",
+                  "rec": "14–18–5",
+                  "pts": 33
+                },
+                {
+                  "team": "Maple Leafs",
+                  "rec": "12–21–6",
+                  "pts": 30
+                }
+              ]
+            },
+            {
+              "name": "Metropolitan",
+              "rows": [
+                {
+                  "team": "Hurricanes",
+                  "rec": "27–6–3",
+                  "pts": 57
+                },
+                {
+                  "team": "Devils",
+                  "rec": "27–11–0",
+                  "pts": 54
+                },
+                {
+                  "team": "Islanders",
+                  "rec": "18–12–7",
+                  "pts": 43
+                },
+                {
+                  "team": "Rangers",
+                  "rec": "19–16–3",
+                  "pts": 41
+                },
+                {
+                  "team": "Capitals",
+                  "rec": "19–15–0",
+                  "pts": 38
+                },
+                {
+                  "team": "Blue Jackets",
+                  "rec": "18–17–1",
+                  "pts": 37
+                },
+                {
+                  "team": "Flyers",
+                  "rec": "15–17–7",
+                  "pts": 37
+                },
+                {
+                  "team": "Penguins",
+                  "rec": "15–19–3",
+                  "pts": 33
+                }
+              ]
+            }
+          ],
+          "ranked": [
+            {
+              "team": "Hurricanes",
+              "rec": "27–6–3",
+              "pts": 57,
+              "rank": 1
+            },
+            {
+              "team": "Devils",
+              "rec": "27–11–0",
+              "pts": 54,
+              "rank": 2
+            },
+            {
+              "team": "Senators",
+              "rec": "23–10–5",
+              "pts": 51,
+              "rank": 3
+            },
+            {
+              "team": "Panthers",
+              "rec": "21–11–5",
+              "pts": 47,
+              "rank": 4
+            },
+            {
+              "team": "Lightning",
+              "rec": "20–12–5",
+              "pts": 45,
+              "rank": 5
+            },
+            {
+              "team": "Canadiens",
+              "rec": "18–12–8",
+              "pts": 44,
+              "rank": 6
+            },
+            {
+              "team": "Sabres",
+              "rec": "19–13–5",
+              "pts": 43,
+              "rank": 7
+            },
+            {
+              "team": "Islanders",
+              "rec": "18–12–7",
+              "pts": 43,
+              "rank": 8
+            },
+            {
+              "team": "Rangers",
+              "rec": "19–16–3",
+              "pts": 41,
+              "rank": 9
+            },
+            {
+              "team": "Bruins",
+              "rec": "19–17–1",
+              "pts": 39,
+              "rank": 10,
+              "boston": true
+            },
+            {
+              "team": "Capitals",
+              "rec": "19–15–0",
+              "pts": 38,
+              "rank": 11
+            },
+            {
+              "team": "Blue Jackets",
+              "rec": "18–17–1",
+              "pts": 37,
+              "rank": 12
+            },
+            {
+              "team": "Flyers",
+              "rec": "15–17–7",
+              "pts": 37,
+              "rank": 13
+            },
+            {
+              "team": "Red Wings",
+              "rec": "14–18–5",
+              "pts": 33,
+              "rank": 14
+            },
+            {
+              "team": "Penguins",
+              "rec": "15–19–3",
+              "pts": 33,
+              "rank": 15
+            },
+            {
+              "team": "Maple Leafs",
+              "rec": "12–21–6",
+              "pts": 30,
+              "rank": 16
+            }
+          ]
+        },
+        {
+          "name": "West",
+          "divisions": [
+            {
+              "name": "Central",
+              "rows": [
+                {
+                  "team": "Wild",
+                  "rec": "24–8–7",
+                  "pts": 55
+                },
+                {
+                  "team": "Avalanche",
+                  "rec": "22–9–5",
+                  "pts": 49
+                },
+                {
+                  "team": "Stars",
+                  "rec": "22–12–2",
+                  "pts": 46
+                },
+                {
+                  "team": "Predators",
+                  "rec": "19–10–8",
+                  "pts": 46
+                },
+                {
+                  "team": "Blues",
+                  "rec": "21–14–4",
+                  "pts": 46
+                },
+                {
+                  "team": "Mammoth",
+                  "rec": "20–14–5",
+                  "pts": 45
+                },
+                {
+                  "team": "Jets",
+                  "rec": "19–15–5",
+                  "pts": 43
+                },
+                {
+                  "team": "Blackhawks",
+                  "rec": "13–21–2",
+                  "pts": 28
+                }
+              ]
+            },
+            {
+              "name": "Pacific",
+              "rows": [
+                {
+                  "team": "Oilers",
+                  "rec": "27–8–4",
+                  "pts": 58
+                },
+                {
+                  "team": "Golden Knights",
+                  "rec": "20–9–9",
+                  "pts": 49
+                },
+                {
+                  "team": "Sharks",
+                  "rec": "19–18–3",
+                  "pts": 41
+                },
+                {
+                  "team": "Ducks",
+                  "rec": "18–18–3",
+                  "pts": 39
+                },
+                {
+                  "team": "Kraken",
+                  "rec": "15–14–7",
+                  "pts": 37
+                },
+                {
+                  "team": "Kings",
+                  "rec": "15–17–3",
+                  "pts": 33
+                },
+                {
+                  "team": "Flames",
+                  "rec": "14–20–4",
+                  "pts": 32
+                },
+                {
+                  "team": "Canucks",
+                  "rec": "8–29–2",
+                  "pts": 18
+                }
+              ]
+            }
+          ],
+          "ranked": [
+            {
+              "team": "Oilers",
+              "rec": "27–8–4",
+              "pts": 58,
+              "rank": 1
+            },
+            {
+              "team": "Wild",
+              "rec": "24–8–7",
+              "pts": 55,
+              "rank": 2
+            },
+            {
+              "team": "Avalanche",
+              "rec": "22–9–5",
+              "pts": 49,
+              "rank": 3
+            },
+            {
+              "team": "Golden Knights",
+              "rec": "20–9–9",
+              "pts": 49,
+              "rank": 4
+            },
+            {
+              "team": "Stars",
+              "rec": "22–12–2",
+              "pts": 46,
+              "rank": 5
+            },
+            {
+              "team": "Predators",
+              "rec": "19–10–8",
+              "pts": 46,
+              "rank": 6
+            },
+            {
+              "team": "Blues",
+              "rec": "21–14–4",
+              "pts": 46,
+              "rank": 7
+            },
+            {
+              "team": "Mammoth",
+              "rec": "20–14–5",
+              "pts": 45,
+              "rank": 8
+            },
+            {
+              "team": "Jets",
+              "rec": "19–15–5",
+              "pts": 43,
+              "rank": 9
+            },
+            {
+              "team": "Sharks",
+              "rec": "19–18–3",
+              "pts": 41,
+              "rank": 10
+            },
+            {
+              "team": "Ducks",
+              "rec": "18–18–3",
+              "pts": 39,
+              "rank": 11
+            },
+            {
+              "team": "Kraken",
+              "rec": "15–14–7",
+              "pts": 37,
+              "rank": 12
+            },
+            {
+              "team": "Kings",
+              "rec": "15–17–3",
+              "pts": 33,
+              "rank": 13
+            },
+            {
+              "team": "Flames",
+              "rec": "14–20–4",
+              "pts": 32,
+              "rank": 14
+            },
+            {
+              "team": "Blackhawks",
+              "rec": "13–21–2",
+              "pts": 28,
+              "rank": 15
+            },
+            {
+              "team": "Canucks",
+              "rec": "8–29–2",
+              "pts": 18,
+              "rank": 16
+            }
+          ]
+        }
+      ],
+      "cutNote": "Top 3 in each division plus 2 wild cards make the playoffs"
+    },
+    "nfl": {
+      "league": "nfl",
+      "cols": [
+        "W–L",
+        "GB"
+      ],
+      "confLabel": {
+        "AFC": "AFC",
+        "NFC": "NFC"
+      },
+      "conferences": [
+        {
+          "name": "AFC",
+          "divisions": [
+            {
+              "name": "AFC East",
+              "rows": [
+                {
+                  "team": "Bills",
+                  "rec": "13–2",
+                  "gb": "—"
+                },
+                {
+                  "team": "Patriots",
+                  "rec": "8–6",
+                  "gb": "4.5",
+                  "boston": true
+                },
+                {
+                  "team": "Jets",
+                  "rec": "5–9",
+                  "gb": "7.5"
+                },
+                {
+                  "team": "Dolphins",
+                  "rec": "1–13",
+                  "gb": "11.5"
+                }
+              ]
+            },
+            {
+              "name": "AFC North",
+              "rows": [
+                {
+                  "team": "Bengals",
+                  "rec": "9–5",
+                  "gb": "—"
+                },
+                {
+                  "team": "Steelers",
+                  "rec": "8–5–1",
+                  "gb": "0.5"
+                },
+                {
+                  "team": "Browns",
+                  "rec": "8–6",
+                  "gb": "1"
+                },
+                {
+                  "team": "Ravens",
+                  "rec": "4–9–1",
+                  "gb": "4.5"
+                }
+              ]
+            },
+            {
+              "name": "AFC South",
+              "rows": [
+                {
+                  "team": "Jaguars",
+                  "rec": "10–4",
+                  "gb": "—"
+                },
+                {
+                  "team": "Texans",
+                  "rec": "6–9",
+                  "gb": "4.5"
+                },
+                {
+                  "team": "Colts",
+                  "rec": "4–10",
+                  "gb": "6"
+                },
+                {
+                  "team": "Titans",
+                  "rec": "3–11",
+                  "gb": "7"
+                }
+              ]
+            },
+            {
+              "name": "AFC West",
+              "rows": [
+                {
+                  "team": "Broncos",
+                  "rec": "11–4",
+                  "gb": "—"
+                },
+                {
+                  "team": "Chiefs",
+                  "rec": "9–5",
+                  "gb": "1.5"
+                },
+                {
+                  "team": "Raiders",
+                  "rec": "5–9",
+                  "gb": "5.5"
+                },
+                {
+                  "team": "Chargers",
+                  "rec": "2–12",
+                  "gb": "8.5"
+                }
+              ]
+            }
+          ],
+          "ranked": [
+            {
+              "team": "Bills",
+              "rec": "13–2",
+              "gb": "—",
+              "rank": 1
+            },
+            {
+              "team": "Broncos",
+              "rec": "11–4",
+              "gb": "2",
+              "rank": 2
+            },
+            {
+              "team": "Jaguars",
+              "rec": "10–4",
+              "gb": "2.5",
+              "rank": 3
+            },
+            {
+              "team": "Bengals",
+              "rec": "9–5",
+              "gb": "3.5",
+              "rank": 4
+            },
+            {
+              "team": "Chiefs",
+              "rec": "9–5",
+              "gb": "3.5",
+              "rank": 5
+            },
+            {
+              "team": "Steelers",
+              "rec": "8–5–1",
+              "gb": "4",
+              "rank": 6
+            },
+            {
+              "team": "Patriots",
+              "rec": "8–6",
+              "gb": "4.5",
+              "rank": 7,
+              "boston": true
+            },
+            {
+              "team": "Browns",
+              "rec": "8–6",
+              "gb": "4.5",
+              "rank": 8
+            },
+            {
+              "team": "Texans",
+              "rec": "6–9",
+              "gb": "7",
+              "rank": 9
+            },
+            {
+              "team": "Raiders",
+              "rec": "5–9",
+              "gb": "7.5",
+              "rank": 10
+            },
+            {
+              "team": "Jets",
+              "rec": "5–9",
+              "gb": "7.5",
+              "rank": 11
+            },
+            {
+              "team": "Ravens",
+              "rec": "4–9–1",
+              "gb": "8",
+              "rank": 12
+            },
+            {
+              "team": "Colts",
+              "rec": "4–10",
+              "gb": "8.5",
+              "rank": 13
+            },
+            {
+              "team": "Titans",
+              "rec": "3–11",
+              "gb": "9.5",
+              "rank": 14
+            },
+            {
+              "team": "Chargers",
+              "rec": "2–12",
+              "gb": "10.5",
+              "rank": 15
+            },
+            {
+              "team": "Dolphins",
+              "rec": "1–13",
+              "gb": "11.5",
+              "rank": 16
+            }
+          ]
+        },
+        {
+          "name": "NFC",
+          "divisions": [
+            {
+              "name": "NFC East",
+              "rows": [
+                {
+                  "team": "Giants",
+                  "rec": "8–5–1",
+                  "gb": "—"
+                },
+                {
+                  "team": "Commanders",
+                  "rec": "6–7",
+                  "gb": "2"
+                },
+                {
+                  "team": "Cowboys",
+                  "rec": "5–9",
+                  "gb": "3.5"
+                },
+                {
+                  "team": "Eagles",
+                  "rec": "4–11",
+                  "gb": "5"
+                }
+              ]
+            },
+            {
+              "name": "NFC North",
+              "rows": [
+                {
+                  "team": "Bears",
+                  "rec": "12–3",
+                  "gb": "—"
+                },
+                {
+                  "team": "Lions",
+                  "rec": "11–3",
+                  "gb": "0.5"
+                },
+                {
+                  "team": "Vikings",
+                  "rec": "10–4",
+                  "gb": "1.5"
+                },
+                {
+                  "team": "Packers",
+                  "rec": "8–7",
+                  "gb": "4"
+                }
+              ]
+            },
+            {
+              "name": "NFC South",
+              "rows": [
+                {
+                  "team": "Panthers",
+                  "rec": "8–6",
+                  "gb": "—"
+                },
+                {
+                  "team": "Buccaneers",
+                  "rec": "5–9",
+                  "gb": "3"
+                },
+                {
+                  "team": "Falcons",
+                  "rec": "4–10",
+                  "gb": "4"
+                },
+                {
+                  "team": "Saints",
+                  "rec": "4–10",
+                  "gb": "4"
+                }
+              ]
+            },
+            {
+              "name": "NFC West",
+              "rows": [
+                {
+                  "team": "49ers",
+                  "rec": "13–1",
+                  "gb": "—"
+                },
+                {
+                  "team": "Seahawks",
+                  "rec": "10–5",
+                  "gb": "3.5"
+                },
+                {
+                  "team": "Rams",
+                  "rec": "8–7",
+                  "gb": "5.5"
+                },
+                {
+                  "team": "Cardinals",
+                  "rec": "4–10",
+                  "gb": "9"
+                }
+              ]
+            }
+          ],
+          "ranked": [
+            {
+              "team": "49ers",
+              "rec": "13–1",
+              "gb": "—",
+              "rank": 1
+            },
+            {
+              "team": "Bears",
+              "rec": "12–3",
+              "gb": "1.5",
+              "rank": 2
+            },
+            {
+              "team": "Giants",
+              "rec": "8–5–1",
+              "gb": "4.5",
+              "rank": 3
+            },
+            {
+              "team": "Panthers",
+              "rec": "8–6",
+              "gb": "5",
+              "rank": 4
+            },
+            {
+              "team": "Lions",
+              "rec": "11–3",
+              "gb": "2",
+              "rank": 5
+            },
+            {
+              "team": "Vikings",
+              "rec": "10–4",
+              "gb": "3",
+              "rank": 6
+            },
+            {
+              "team": "Seahawks",
+              "rec": "10–5",
+              "gb": "3.5",
+              "rank": 7
+            },
+            {
+              "team": "Rams",
+              "rec": "8–7",
+              "gb": "5.5",
+              "rank": 8
+            },
+            {
+              "team": "Packers",
+              "rec": "8–7",
+              "gb": "5.5",
+              "rank": 9
+            },
+            {
+              "team": "Commanders",
+              "rec": "6–7",
+              "gb": "6.5",
+              "rank": 10
+            },
+            {
+              "team": "Buccaneers",
+              "rec": "5–9",
+              "gb": "8",
+              "rank": 11
+            },
+            {
+              "team": "Cowboys",
+              "rec": "5–9",
+              "gb": "8",
+              "rank": 12
+            },
+            {
+              "team": "Falcons",
+              "rec": "4–10",
+              "gb": "9",
+              "rank": 13
+            },
+            {
+              "team": "Cardinals",
+              "rec": "4–10",
+              "gb": "9",
+              "rank": 14
+            },
+            {
+              "team": "Saints",
+              "rec": "4–10",
+              "gb": "9",
+              "rank": 15
+            },
+            {
+              "team": "Eagles",
+              "rec": "4–11",
+              "gb": "9.5",
+              "rank": 16
+            }
+          ]
+        }
+      ],
+      "cut": [
+        7
+      ],
+      "cutNote": "Top 7 make the playoffs (division winners seeded 1–4)"
+    }
+  }
+}

@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-25-celtics-mia",
+      "team": "celtics",
+      "date": "2026-12-25",
+      "home": true,
+      "opp": "Heat",
+      "oppAbbr": "MIA",
+      "bos": 131,
+      "oppScore": 85,
+      "result": "W",
+      "record": "23–8",
+      "headline": "Celtics bury Heat by 46 on Christmas for 11th straight",
+      "ot": false
+    },
+    {
       "id": "2026-12-23-celtics-por",
       "team": "celtics",
       "date": "2026-12-23",
