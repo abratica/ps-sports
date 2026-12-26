@@ -1,0 +1,3197 @@
+{
+ "nba_20261223_401910175": {
+  "name": "Portland Trail Blazers at Boston Celtics",
+  "state": "post",
+  "odds": null,
+  "pickcenter": [
+   {
+    "provider": {
+     "id": "100",
+     "name": "DraftKings",
+     "priority": 1,
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+       "rel": [
+        "light"
+       ]
+      },
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+       "rel": [
+        "dark"
+       ]
+      }
+     ]
+    },
+    "details": "BOS -10.5",
+    "overUnder": 216.5,
+    "spread": -10.5,
+    "overOdds": -108.0,
+    "underOdds": -112.0,
+    "awayTeamOdds": {
+     "favorite": false,
+     "underdog": true,
+     "moneyLine": 358,
+     "spreadOdds": -112.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/22?lang=en&region=us"
+     },
+     "teamId": "22",
+     "favoriteAtOpen": false
+    },
+    "homeTeamOdds": {
+     "favorite": true,
+     "underdog": false,
+     "moneyLine": -463,
+     "spreadOdds": -108.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/2?lang=en&region=us"
+     },
+     "teamId": "2",
+     "favoriteAtOpen": true
+    },
+    "links": [
+     {
+      "language": "en-US",
+      "rel": [
+       "home",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35229654%3Foutcomes%3D0ML87768823_1",
+      "text": "Home Bet",
+      "shortText": "Home Bet",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "away",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35229654%3Foutcomes%3D0ML87768823_3",
+      "text": "Away Bet",
+      "shortText": "Away Bet",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "homeSpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35229654%3Foutcomes%3D0HC87768823N1050_1",
+      "text": "Home Point Spread",
+      "shortText": "Home Point Spread",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "awaySpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35229654%3Foutcomes%3D0HC87768823P1050_3",
+      "text": "Away Point Spread",
+      "shortText": "Away Point Spread",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "over",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35229654%3Foutcomes%3D0OU87768823O21650_1",
+      "text": "Over Odds",
+      "shortText": "Over Odds",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "under",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35229654%3Foutcomes%3D0OU87768823U21650_3",
+      "text": "Under Odds",
+      "shortText": "Under Odds",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35229654",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false
+     }
+    ],
+    "moneyline": {
+     "displayName": "Moneyline",
+     "shortDisplayName": "ML",
+     "home": {
+      "close": {
+       "odds": "-463"
+      },
+      "open": {
+       "odds": "-413"
+      }
+     },
+     "away": {
+      "close": {
+       "odds": "+358"
+      },
+      "open": {
+       "odds": "+324"
+      }
+     }
+    },
+    "pointSpread": {
+     "displayName": "Spread",
+     "shortDisplayName": "Spread",
+     "home": {
+      "close": {
+       "line": "-10.5",
+       "odds": "-108"
+      },
+      "open": {
+       "line": "-9.5",
+       "odds": "-115"
+      }
+     },
+     "away": {
+      "close": {
+       "line": "+10.5",
+       "odds": "-112"
+      },
+      "open": {
+       "line": "+9.5",
+       "odds": "-105"
+      }
+     }
+    },
+    "total": {
+     "displayName": "Total",
+     "shortDisplayName": "Total",
+     "over": {
+      "close": {
+       "line": "o216.5",
+       "odds": "-108"
+      },
+      "open": {
+       "line": "o217.5",
+       "odds": "-110"
+      }
+     },
+     "under": {
+      "close": {
+       "line": "u216.5",
+       "odds": "-112"
+      },
+      "open": {
+       "line": "u217.5",
+       "odds": "-110"
+      }
+     }
+    },
+    "link": {
+     "text": "See More Odds",
+     "language": "en-US",
+     "rel": [
+      "main",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com",
+     "isExternal": true,
+     "isPremium": false
+    },
+    "header": {
+     "logo": {
+      "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+      "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+      "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+      "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+     },
+     "text": "Game Odds"
+    },
+    "showTeamLogos": true,
+    "footer": {
+     "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+    }
+   }
+  ],
+  "against": [
+   {
+    "team": {
+     "id": "22",
+     "uid": "s:40~l:46~t:22",
+     "displayName": "Portland Trail Blazers",
+     "abbreviation": "POR",
+     "links": [
+      {
+       "href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nba/team/schedule/_/name/por",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T21:17Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-06-25T21:18Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/por.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:14Z"
+      }
+     ]
+    },
+    "records": []
+   },
+   {
+    "team": {
+     "id": "2",
+     "uid": "s:40~l:46~t:2",
+     "displayName": "Boston Celtics",
+     "abbreviation": "BOS",
+     "links": [
+      {
+       "href": "https://www.espn.com/nba/team/_/name/bos/boston-celtics",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nba/team/schedule/_/name/bos",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T21:17Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-06-25T21:18Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      }
+     ]
+    },
+    "records": []
+   }
+  ]
+ },
+ "nba_20261225_401909098": {
+  "name": "Miami Heat at Boston Celtics",
+  "state": "post",
+  "odds": null,
+  "pickcenter": [
+   {
+    "provider": {
+     "id": "100",
+     "name": "DraftKings",
+     "priority": 1,
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+       "rel": [
+        "light"
+       ]
+      },
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+       "rel": [
+        "dark"
+       ]
+      }
+     ]
+    },
+    "details": "BOS -6.5",
+    "overUnder": 226.5,
+    "spread": -6.5,
+    "overOdds": -105.0,
+    "underOdds": -115.0,
+    "awayTeamOdds": {
+     "favorite": false,
+     "underdog": true,
+     "moneyLine": 191,
+     "spreadOdds": -110.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/14?lang=en&region=us"
+     },
+     "teamId": "14",
+     "favoriteAtOpen": false
+    },
+    "homeTeamOdds": {
+     "favorite": true,
+     "underdog": false,
+     "moneyLine": -230,
+     "spreadOdds": -110.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/nba/seasons/2027/teams/2?lang=en&region=us"
+     },
+     "teamId": "2",
+     "favoriteAtOpen": true
+    },
+    "links": [
+     {
+      "language": "en-US",
+      "rel": [
+       "home",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34510096%3Foutcomes%3D0ML85841556_1",
+      "text": "Home Bet",
+      "shortText": "Home Bet",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "away",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34510096%3Foutcomes%3D0ML85841556_3",
+      "text": "Away Bet",
+      "shortText": "Away Bet",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "homeSpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34510096%3Foutcomes%3D0HC85841556N650_1",
+      "text": "Home Point Spread",
+      "shortText": "Home Point Spread",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "awaySpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34510096%3Foutcomes%3D0HC85841556P650_3",
+      "text": "Away Point Spread",
+      "shortText": "Away Point Spread",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "over",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34510096%3Foutcomes%3D0OU85841556O22650_1",
+      "text": "Over Odds",
+      "shortText": "Over Odds",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "under",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34510096%3Foutcomes%3D0OU85841556U22650_3",
+      "text": "Under Odds",
+      "shortText": "Under Odds",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34510096",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false
+     }
+    ],
+    "moneyline": {
+     "displayName": "Moneyline",
+     "shortDisplayName": "ML",
+     "home": {
+      "close": {
+       "odds": "-230"
+      },
+      "open": {
+       "odds": "-198"
+      }
+     },
+     "away": {
+      "close": {
+       "odds": "+191"
+      },
+      "open": {
+       "odds": "+164"
+      }
+     }
+    },
+    "pointSpread": {
+     "displayName": "Spread",
+     "shortDisplayName": "Spread",
+     "home": {
+      "close": {
+       "line": "-6.5",
+       "odds": "-110"
+      },
+      "open": {
+       "line": "-5.5",
+       "odds": "-102"
+      }
+     },
+     "away": {
+      "close": {
+       "line": "+6.5",
+       "odds": "-110"
+      },
+      "open": {
+       "line": "+5.5",
+       "odds": "-118"
+      }
+     }
+    },
+    "total": {
+     "displayName": "Total",
+     "shortDisplayName": "Total",
+     "over": {
+      "close": {
+       "line": "o226.5",
+       "odds": "-105"
+      },
+      "open": {
+       "line": "o229.5",
+       "odds": "-105"
+      }
+     },
+     "under": {
+      "close": {
+       "line": "u226.5",
+       "odds": "-115"
+      },
+      "open": {
+       "line": "u229.5",
+       "odds": "-115"
+      }
+     }
+    },
+    "link": {
+     "text": "See More Odds",
+     "language": "en-US",
+     "rel": [
+      "main",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com",
+     "isExternal": true,
+     "isPremium": false
+    },
+    "header": {
+     "logo": {
+      "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+      "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+      "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+      "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+     },
+     "text": "Game Odds"
+    },
+    "showTeamLogos": true,
+    "footer": {
+     "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+    }
+   }
+  ],
+  "against": [
+   {
+    "team": {
+     "id": "14",
+     "uid": "s:40~l:46~t:14",
+     "displayName": "Miami Heat",
+     "abbreviation": "MIA",
+     "links": [
+      {
+       "href": "https://www.espn.com/nba/team/_/name/mia/miami-heat",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nba/team/schedule/_/name/mia",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T21:17Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mia.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-06-25T21:18Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/mia.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:14Z"
+      }
+     ]
+    },
+    "records": []
+   },
+   {
+    "team": {
+     "id": "2",
+     "uid": "s:40~l:46~t:2",
+     "displayName": "Boston Celtics",
+     "abbreviation": "BOS",
+     "links": [
+      {
+       "href": "https://www.espn.com/nba/team/_/name/bos/boston-celtics",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nba/team/schedule/_/name/bos",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T21:17Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-06-25T21:18Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      }
+     ]
+    },
+    "records": []
+   }
+  ]
+ },
+ "nba_20261228_401910208": {
+  "name": "Cleveland Cavaliers at Boston Celtics",
+  "state": "pre",
+  "odds": null,
+  "pickcenter": [],
+  "against": [
+   {
+    "team": {
+     "id": "5",
+     "uid": "s:40~l:46~t:5",
+     "displayName": "Cleveland Cavaliers",
+     "abbreviation": "CLE",
+     "links": [
+      {
+       "href": "https://www.espn.com/nba/team/_/name/cle/cleveland-cavaliers",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nba/team/schedule/_/name/cle",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T21:17Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/cle.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-06-25T21:18Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/cle.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      }
+     ]
+    },
+    "records": []
+   },
+   {
+    "team": {
+     "id": "2",
+     "uid": "s:40~l:46~t:2",
+     "displayName": "Boston Celtics",
+     "abbreviation": "BOS",
+     "links": [
+      {
+       "href": "https://www.espn.com/nba/team/_/name/bos/boston-celtics",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nba/team/schedule/_/name/bos",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T21:17Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-06-25T21:18Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T21:13Z"
+      }
+     ]
+    },
+    "records": []
+   }
+  ]
+ },
+ "nhl_20261222_401892984": {
+  "name": "Boston Bruins at New York Islanders",
+  "state": "post",
+  "odds": null,
+  "pickcenter": [
+   {
+    "provider": {
+     "id": "100",
+     "name": "DraftKings",
+     "priority": 1,
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+       "rel": [
+        "light"
+       ]
+      },
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+       "rel": [
+        "dark"
+       ]
+      }
+     ]
+    },
+    "details": "BOS -118",
+    "overUnder": 6.5,
+    "spread": 1.5,
+    "overOdds": 105.0,
+    "underOdds": -125.0,
+    "awayTeamOdds": {
+     "favorite": true,
+     "underdog": false,
+     "moneyLine": -118,
+     "spreadOdds": 220.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/teams/1?lang=en&region=us"
+     },
+     "teamId": "1",
+     "favoriteAtOpen": true
+    },
+    "homeTeamOdds": {
+     "favorite": false,
+     "underdog": true,
+     "moneyLine": -102,
+     "spreadOdds": -270.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/teams/12?lang=en&region=us"
+     },
+     "teamId": "12",
+     "favoriteAtOpen": false
+    },
+    "links": [
+     {
+      "language": "en-US",
+      "rel": [
+       "home",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35236801%3Foutcomes%3D0ML87784507_1",
+      "text": "Home Bet",
+      "shortText": "Home Bet",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "away",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35236801%3Foutcomes%3D0ML87784507_3",
+      "text": "Away Bet",
+      "shortText": "Away Bet",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "homeSpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35236801%3Foutcomes%3D0HC87784507P150_1",
+      "text": "Home Point Spread",
+      "shortText": "Home Point Spread",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "awaySpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35236801%3Foutcomes%3D0HC87784507N150_3",
+      "text": "Away Point Spread",
+      "shortText": "Away Point Spread",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "over",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35236801%3Foutcomes%3D0OU87784507O650_1",
+      "text": "Over Odds",
+      "shortText": "Over Odds",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "under",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35236801%3Foutcomes%3D0OU87784507U650_3",
+      "text": "Under Odds",
+      "shortText": "Under Odds",
+      "isExternal": true,
+      "isPremium": false
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35236801",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false
+     }
+    ],
+    "moneyline": {
+     "displayName": "Moneyline",
+     "shortDisplayName": "ML",
+     "home": {
+      "close": {
+       "odds": "-102"
+      },
+      "open": {
+       "odds": "-105"
+      }
+     },
+     "away": {
+      "close": {
+       "odds": "-118"
+      },
+      "open": {
+       "odds": "-115"
+      }
+     }
+    },
+    "pointSpread": {
+     "displayName": "Spread",
+     "shortDisplayName": "Spread",
+     "home": {
+      "close": {
+       "line": "+1.5",
+       "odds": "-270"
+      },
+      "open": {
+       "line": "+1.5",
+       "odds": "-245"
+      }
+     },
+     "away": {
+      "close": {
+       "line": "-1.5",
+       "odds": "+220"
+      },
+      "open": {
+       "line": "-1.5",
+       "odds": "+200"
+      }
+     }
+    },
+    "total": {
+     "displayName": "Total",
+     "shortDisplayName": "Total",
+     "over": {
+      "close": {
+       "line": "o6.5",
+       "odds": "+105"
+      },
+      "open": {
+       "line": "o6.5",
+       "odds": "-105"
+      }
+     },
+     "under": {
+      "close": {
+       "line": "u6.5",
+       "odds": "-125"
+      },
+      "open": {
+       "line": "u6.5",
+       "odds": "-115"
+      }
+     }
+    },
+    "link": {
+     "text": "See More Odds",
+     "language": "en-US",
+     "rel": [
+      "main",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com",
+     "isExternal": true,
+     "isPremium": false
+    },
+    "header": {
+     "logo": {
+      "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+      "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+      "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+      "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+     },
+     "text": "Game Odds"
+    },
+    "showTeamLogos": true,
+    "footer": {
+     "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+    }
+   }
+  ],
+  "against": [
+   {
+    "team": {
+     "id": "1",
+     "uid": "s:70~l:90~t:1",
+     "displayName": "Boston Bruins",
+     "abbreviation": "BOS",
+     "links": [
+      {
+       "href": "https://www.espn.com/nhl/team/_/name/bos/boston-bruins",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nhl/team/schedule/_/name/bos",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2025-09-25T18:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2025-09-25T18:11Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2025-09-25T18:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2025-09-25T18:12Z"
+      }
+     ]
+    },
+    "records": []
+   },
+   {
+    "team": {
+     "id": "12",
+     "uid": "s:70~l:90~t:12",
+     "displayName": "New York Islanders",
+     "abbreviation": "NYI",
+     "links": [
+      {
+       "href": "https://www.espn.com/nhl/team/_/name/nyi/new-york-islanders",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nhl/team/schedule/_/name/nyi",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-07-02T15:51Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-07-02T15:46Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-07-02T15:51Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-07-02T15:46Z"
+      }
+     ]
+    },
+    "records": []
+   }
+  ]
+ },
+ "nhl_20261226_401892995": {
+  "name": "New York Islanders at Boston Bruins",
+  "state": "pre",
+  "odds": [
+   {
+    "provider": {
+     "id": "100",
+     "name": "DraftKings",
+     "priority": 1,
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+       "rel": [
+        "light"
+       ]
+      },
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+       "rel": [
+        "dark"
+       ]
+      }
+     ]
+    },
+    "details": "BOS -125",
+    "overUnder": 6.5,
+    "spread": -1.5,
+    "awayTeamOdds": {
+     "favorite": false,
+     "underdog": true,
+     "team": {
+      "id": "12",
+      "uid": "s:70~l:90~t:12",
+      "abbreviation": "NYI",
+      "name": "Islanders",
+      "displayName": "New York Islanders",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+     },
+     "favoriteAtOpen": false
+    },
+    "homeTeamOdds": {
+     "favorite": true,
+     "underdog": false,
+     "team": {
+      "id": "1",
+      "uid": "s:70~l:90~t:1",
+      "abbreviation": "BOS",
+      "name": "Bruins",
+      "displayName": "Boston Bruins",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+     },
+     "favoriteAtOpen": true
+    },
+    "moneyline": {
+     "displayName": "Moneyline",
+     "shortDisplayName": "ML",
+     "home": {
+      "close": {
+       "odds": "-125",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "home",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0ML87801451_1",
+        "text": "Home Bet",
+        "shortText": "Home Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "home",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "-125"
+      }
+     },
+     "away": {
+      "close": {
+       "odds": "+105",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "away",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0ML87801451_3",
+        "text": "Away Bet",
+        "shortText": "Away Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "away",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "+105"
+      }
+     }
+    },
+    "pointSpread": {
+     "displayName": "Spread",
+     "shortDisplayName": "Spread",
+     "home": {
+      "close": {
+       "line": "-1.5",
+       "odds": "+185",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "homeSpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0HC87801451N150_1",
+        "text": "Home Point Spread",
+        "shortText": "Home Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:BOS-1.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "-1.5",
+       "odds": "+185"
+      }
+     },
+     "away": {
+      "close": {
+       "line": "+1.5",
+       "odds": "-225",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "awaySpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0HC87801451P150_3",
+        "text": "Away Point Spread",
+        "shortText": "Away Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:NYI+1.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "+1.5",
+       "odds": "-225"
+      }
+     }
+    },
+    "total": {
+     "displayName": "Total",
+     "shortDisplayName": "Total",
+     "over": {
+      "close": {
+       "line": "o6.5",
+       "odds": "+110",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "over",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0OU87801451O650_1",
+        "text": "Over Odds",
+        "shortText": "Over Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "over",
+          "betType": "straight",
+          "betDetails": "Over:6.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "o6.5",
+       "odds": "+110"
+      }
+     },
+     "under": {
+      "close": {
+       "line": "u6.5",
+       "odds": "-130",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "under",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0OU87801451U650_3",
+        "text": "Under Odds",
+        "shortText": "Under Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "under",
+          "betType": "straight",
+          "betDetails": "Under:6.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "u6.5",
+       "odds": "-130"
+      }
+     }
+    },
+    "link": {
+     "language": "en-US",
+     "rel": [
+      "game",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439",
+     "text": "See More Odds",
+     "shortText": "Game",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "nhl",
+       "sport": "hockey",
+       "gameId": 401892995,
+       "betSide": "none",
+       "betType": "straight"
+      }
+     }
+    },
+    "header": {
+     "logo": {
+      "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+      "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+      "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+      "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+     },
+     "text": "Game Odds"
+    },
+    "showTeamLogos": true,
+    "footer": {
+     "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+    }
+   }
+  ],
+  "pickcenter": [
+   {
+    "provider": {
+     "id": "100",
+     "name": "DraftKings",
+     "priority": 1,
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+       "rel": [
+        "light"
+       ]
+      },
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+       "rel": [
+        "dark"
+       ]
+      }
+     ]
+    },
+    "details": "BOS -125",
+    "overUnder": 6.5,
+    "spread": -1.5,
+    "overOdds": 110.0,
+    "underOdds": -130.0,
+    "awayTeamOdds": {
+     "favorite": false,
+     "underdog": true,
+     "moneyLine": 105,
+     "spreadOdds": -225.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/teams/12?lang=en&region=us"
+     },
+     "teamId": "12",
+     "favoriteAtOpen": false
+    },
+    "homeTeamOdds": {
+     "favorite": true,
+     "underdog": false,
+     "moneyLine": -125,
+     "spreadOdds": 185.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/teams/1?lang=en&region=us"
+     },
+     "teamId": "1",
+     "favoriteAtOpen": true
+    },
+    "links": [
+     {
+      "language": "en-US",
+      "rel": [
+       "home",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0ML87801451_1",
+      "text": "Home Bet",
+      "shortText": "Home Bet",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nhl",
+        "sport": "hockey",
+        "gameId": 401892995,
+        "betSide": "home",
+        "betType": "straight"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "away",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0ML87801451_3",
+      "text": "Away Bet",
+      "shortText": "Away Bet",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nhl",
+        "sport": "hockey",
+        "gameId": 401892995,
+        "betSide": "away",
+        "betType": "straight"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "homeSpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0HC87801451N150_1",
+      "text": "Home Point Spread",
+      "shortText": "Home Point Spread",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nhl",
+        "sport": "hockey",
+        "gameId": 401892995,
+        "betSide": "none",
+        "betType": "straight",
+        "betDetails": "Spread:BOS-1.5"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "awaySpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0HC87801451P150_3",
+      "text": "Away Point Spread",
+      "shortText": "Away Point Spread",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nhl",
+        "sport": "hockey",
+        "gameId": 401892995,
+        "betSide": "none",
+        "betType": "straight",
+        "betDetails": "Spread:NYI+1.5"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "over",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0OU87801451O650_1",
+      "text": "Over Odds",
+      "shortText": "Over Odds",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nhl",
+        "sport": "hockey",
+        "gameId": 401892995,
+        "betSide": "over",
+        "betType": "straight",
+        "betDetails": "Over:6.5"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "under",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0OU87801451U650_3",
+      "text": "Under Odds",
+      "shortText": "Under Odds",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nhl",
+        "sport": "hockey",
+        "gameId": 401892995,
+        "betSide": "under",
+        "betType": "straight",
+        "betDetails": "Under:6.5"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false
+     }
+    ],
+    "moneyline": {
+     "displayName": "Moneyline",
+     "shortDisplayName": "ML",
+     "home": {
+      "close": {
+       "odds": "-125",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "home",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0ML87801451_1",
+        "text": "Home Bet",
+        "shortText": "Home Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "home",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "-125"
+      }
+     },
+     "away": {
+      "close": {
+       "odds": "+105",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "away",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0ML87801451_3",
+        "text": "Away Bet",
+        "shortText": "Away Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "away",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "+105"
+      }
+     }
+    },
+    "pointSpread": {
+     "displayName": "Spread",
+     "shortDisplayName": "Spread",
+     "home": {
+      "close": {
+       "line": "-1.5",
+       "odds": "+185",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "homeSpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0HC87801451N150_1",
+        "text": "Home Point Spread",
+        "shortText": "Home Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:BOS-1.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "-1.5",
+       "odds": "+185"
+      }
+     },
+     "away": {
+      "close": {
+       "line": "+1.5",
+       "odds": "-225",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "awaySpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0HC87801451P150_3",
+        "text": "Away Point Spread",
+        "shortText": "Away Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:NYI+1.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "+1.5",
+       "odds": "-225"
+      }
+     }
+    },
+    "total": {
+     "displayName": "Total",
+     "shortDisplayName": "Total",
+     "over": {
+      "close": {
+       "line": "o6.5",
+       "odds": "+110",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "over",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0OU87801451O650_1",
+        "text": "Over Odds",
+        "shortText": "Over Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "over",
+          "betType": "straight",
+          "betDetails": "Over:6.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "o6.5",
+       "odds": "+110"
+      }
+     },
+     "under": {
+      "close": {
+       "line": "u6.5",
+       "odds": "-130",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "under",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35244439%3Foutcomes%3D0OU87801451U650_3",
+        "text": "Under Odds",
+        "shortText": "Under Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nhl",
+          "sport": "hockey",
+          "gameId": 401892995,
+          "betSide": "under",
+          "betType": "straight",
+          "betDetails": "Under:6.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "u6.5",
+       "odds": "-130"
+      }
+     }
+    },
+    "link": {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nhl/odds/_/gameId/401892995",
+     "text": "See More Odds and Props",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    },
+    "header": {
+     "logo": {
+      "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+      "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+      "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+      "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+     },
+     "text": "Game Odds"
+    },
+    "showTeamLogos": true,
+    "footer": {
+     "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+    }
+   }
+  ],
+  "against": [
+   {
+    "team": {
+     "id": "12",
+     "uid": "s:70~l:90~t:12",
+     "displayName": "New York Islanders",
+     "abbreviation": "NYI",
+     "links": [
+      {
+       "href": "https://www.espn.com/nhl/team/_/name/nyi/new-york-islanders",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nhl/team/schedule/_/name/nyi",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-07-02T15:51Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-07-02T15:46Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-07-02T15:51Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nyi.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-07-02T15:46Z"
+      }
+     ]
+    },
+    "records": []
+   },
+   {
+    "team": {
+     "id": "1",
+     "uid": "s:70~l:90~t:1",
+     "displayName": "Boston Bruins",
+     "abbreviation": "BOS",
+     "links": [
+      {
+       "href": "https://www.espn.com/nhl/team/_/name/bos/boston-bruins",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nhl/team/schedule/_/name/bos",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2025-09-25T18:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2025-09-25T18:11Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2025-09-25T18:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2025-09-25T18:12Z"
+      }
+     ]
+    },
+    "records": []
+   }
+  ]
+ },
+ "nhl_20261227_401893009": {
+  "name": "Boston Bruins at New Jersey Devils",
+  "state": "pre",
+  "odds": null,
+  "pickcenter": [],
+  "against": [
+   {
+    "team": {
+     "id": "1",
+     "uid": "s:70~l:90~t:1",
+     "displayName": "Boston Bruins",
+     "abbreviation": "BOS",
+     "links": [
+      {
+       "href": "https://www.espn.com/nhl/team/_/name/bos/boston-bruins",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nhl/team/schedule/_/name/bos",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2025-09-25T18:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2025-09-25T18:11Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2025-09-25T18:13Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/bos.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2025-09-25T18:12Z"
+      }
+     ]
+    },
+    "records": []
+   },
+   {
+    "team": {
+     "id": "11",
+     "uid": "s:70~l:90~t:11",
+     "displayName": "New Jersey Devils",
+     "abbreviation": "NJ",
+     "links": [
+      {
+       "href": "https://www.espn.com/nhl/team/_/name/nj/new-jersey-devils",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nhl/team/schedule/_/name/nj",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-07-02T15:51Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-07-02T15:46Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-07-02T15:51Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-07-02T15:46Z"
+      }
+     ]
+    },
+    "records": []
+   }
+  ]
+ },
+ "nfl_20261227_401873151": {
+  "name": "New England Patriots at New York Jets",
+  "state": "pre",
+  "odds": [
+   {
+    "provider": {
+     "id": "100",
+     "name": "DraftKings",
+     "priority": 1,
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+       "rel": [
+        "light"
+       ]
+      },
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+       "rel": [
+        "dark"
+       ]
+      }
+     ]
+    },
+    "details": "NYJ -3",
+    "overUnder": 41.5,
+    "spread": -3.0,
+    "awayTeamOdds": {
+     "favorite": false,
+     "underdog": true,
+     "team": {
+      "id": "17",
+      "uid": "s:20~l:28~t:17",
+      "abbreviation": "NE",
+      "name": "Patriots",
+      "displayName": "New England Patriots",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+     },
+     "favoriteAtOpen": true
+    },
+    "homeTeamOdds": {
+     "favorite": true,
+     "underdog": false,
+     "team": {
+      "id": "20",
+      "uid": "s:20~l:28~t:20",
+      "abbreviation": "NYJ",
+      "name": "Jets",
+      "displayName": "New York Jets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+     },
+     "favoriteAtOpen": false
+    },
+    "moneyline": {
+     "displayName": "Moneyline",
+     "shortDisplayName": "ML",
+     "home": {
+      "close": {
+       "odds": "-152",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "home",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_1",
+        "text": "Home Bet",
+        "shortText": "Home Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "home",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "+230"
+      }
+     },
+     "away": {
+      "close": {
+       "odds": "+128",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "away",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_3",
+        "text": "Away Bet",
+        "shortText": "Away Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "away",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "-285"
+      }
+     }
+    },
+    "pointSpread": {
+     "displayName": "Spread",
+     "shortDisplayName": "Spread",
+     "home": {
+      "close": {
+       "line": "-3",
+       "odds": "-105",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "homeSpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0HC84695624N300_1",
+        "text": "Home Point Spread",
+        "shortText": "Home Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:NYJ-3"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "+6.5",
+       "odds": "-110"
+      }
+     },
+     "away": {
+      "close": {
+       "line": "+3",
+       "odds": "-114",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "awaySpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0HC84695624P300_3",
+        "text": "Away Point Spread",
+        "shortText": "Away Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:NE+3"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "-6.5",
+       "odds": "-110"
+      }
+     }
+    },
+    "total": {
+     "displayName": "Total",
+     "shortDisplayName": "Total",
+     "over": {
+      "close": {
+       "line": "o41.5",
+       "odds": "-103",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "over",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0OU84695624O4150_1",
+        "text": "Over Odds",
+        "shortText": "Over Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "over",
+          "betType": "straight",
+          "betDetails": "Over:41.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "o41.5",
+       "odds": "-110"
+      }
+     },
+     "under": {
+      "close": {
+       "line": "u41.5",
+       "odds": "-117",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "under",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0OU84695624U4150_3",
+        "text": "Under Odds",
+        "shortText": "Under Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "under",
+          "betType": "straight",
+          "betDetails": "Under:41.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "u41.5",
+       "odds": "-110"
+      }
+     }
+    },
+    "link": {
+     "language": "en-US",
+     "rel": [
+      "game",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191",
+     "text": "See More Odds",
+     "shortText": "Game",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "nfl",
+       "sport": "football",
+       "gameId": 401873151,
+       "betSide": "none",
+       "betType": "straight"
+      }
+     }
+    },
+    "header": {
+     "logo": {
+      "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+      "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+      "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+      "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+     },
+     "text": "Game Odds"
+    },
+    "showTeamLogos": true,
+    "footer": {
+     "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+    }
+   }
+  ],
+  "pickcenter": [
+   {
+    "provider": {
+     "id": "100",
+     "name": "DraftKings",
+     "priority": 1,
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+       "rel": [
+        "light"
+       ]
+      },
+      {
+       "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+       "rel": [
+        "dark"
+       ]
+      }
+     ]
+    },
+    "details": "NYJ -3",
+    "overUnder": 41.5,
+    "spread": -3.0,
+    "overOdds": -103.0,
+    "underOdds": -117.0,
+    "awayTeamOdds": {
+     "favorite": false,
+     "underdog": true,
+     "moneyLine": 128,
+     "spreadOdds": -114.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/17?lang=en&region=us"
+     },
+     "teamId": "17",
+     "favoriteAtOpen": true
+    },
+    "homeTeamOdds": {
+     "favorite": true,
+     "underdog": false,
+     "moneyLine": -152,
+     "spreadOdds": -105.0,
+     "team": {
+      "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/20?lang=en&region=us"
+     },
+     "teamId": "20",
+     "favoriteAtOpen": false
+    },
+    "links": [
+     {
+      "language": "en-US",
+      "rel": [
+       "home",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_1",
+      "text": "Home Bet",
+      "shortText": "Home Bet",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nfl",
+        "sport": "football",
+        "gameId": 401873151,
+        "betSide": "home",
+        "betType": "straight"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "away",
+       "desktop",
+       "bets",
+       "draftkings"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_3",
+      "text": "Away Bet",
+      "shortText": "Away Bet",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nfl",
+        "sport": "football",
+        "gameId": 401873151,
+        "betSide": "away",
+        "betType": "straight"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "homeSpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0HC84695624N300_1",
+      "text": "Home Point Spread",
+      "shortText": "Home Point Spread",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nfl",
+        "sport": "football",
+        "gameId": 401873151,
+        "betSide": "none",
+        "betType": "straight",
+        "betDetails": "Spread:NYJ-3"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "awaySpread",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0HC84695624P300_3",
+      "text": "Away Point Spread",
+      "shortText": "Away Point Spread",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nfl",
+        "sport": "football",
+        "gameId": 401873151,
+        "betSide": "none",
+        "betType": "straight",
+        "betDetails": "Spread:NE+3"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "over",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0OU84695624O4150_1",
+      "text": "Over Odds",
+      "shortText": "Over Odds",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nfl",
+        "sport": "football",
+        "gameId": 401873151,
+        "betSide": "over",
+        "betType": "straight",
+        "betDetails": "Over:41.5"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "under",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0OU84695624U4150_3",
+      "text": "Under Odds",
+      "shortText": "Under Odds",
+      "isExternal": true,
+      "isPremium": false,
+      "tracking": {
+       "campaign": "betting-integrations",
+       "tags": {
+        "league": "nfl",
+        "sport": "football",
+        "gameId": 401873151,
+        "betSide": "under",
+        "betType": "straight",
+        "betDetails": "Under:41.5"
+       }
+      }
+     },
+     {
+      "language": "en-US",
+      "rel": [
+       "game",
+       "desktop",
+       "bets"
+      ],
+      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191",
+      "text": "Game",
+      "shortText": "Game",
+      "isExternal": true,
+      "isPremium": false
+     }
+    ],
+    "moneyline": {
+     "displayName": "Moneyline",
+     "shortDisplayName": "ML",
+     "home": {
+      "close": {
+       "odds": "-152",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "home",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_1",
+        "text": "Home Bet",
+        "shortText": "Home Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "home",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "+230"
+      }
+     },
+     "away": {
+      "close": {
+       "odds": "+128",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "away",
+         "desktop",
+         "bets",
+         "draftkings"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0ML84695624_3",
+        "text": "Away Bet",
+        "shortText": "Away Bet",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "away",
+          "betType": "straight"
+         }
+        }
+       }
+      },
+      "open": {
+       "odds": "-285"
+      }
+     }
+    },
+    "pointSpread": {
+     "displayName": "Spread",
+     "shortDisplayName": "Spread",
+     "home": {
+      "close": {
+       "line": "-3",
+       "odds": "-105",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "homeSpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0HC84695624N300_1",
+        "text": "Home Point Spread",
+        "shortText": "Home Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:NYJ-3"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "+6.5",
+       "odds": "-110"
+      }
+     },
+     "away": {
+      "close": {
+       "line": "+3",
+       "odds": "-114",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "awaySpread",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0HC84695624P300_3",
+        "text": "Away Point Spread",
+        "shortText": "Away Point Spread",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "none",
+          "betType": "straight",
+          "betDetails": "Spread:NE+3"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "-6.5",
+       "odds": "-110"
+      }
+     }
+    },
+    "total": {
+     "displayName": "Total",
+     "shortDisplayName": "Total",
+     "over": {
+      "close": {
+       "line": "o41.5",
+       "odds": "-103",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "over",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0OU84695624O4150_1",
+        "text": "Over Odds",
+        "shortText": "Over Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "over",
+          "betType": "straight",
+          "betDetails": "Over:41.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "o41.5",
+       "odds": "-110"
+      }
+     },
+     "under": {
+      "close": {
+       "line": "u41.5",
+       "odds": "-117",
+       "link": {
+        "language": "en-US",
+        "rel": [
+         "under",
+         "desktop",
+         "bets"
+        ],
+        "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34118191%3Foutcomes%3D0OU84695624U4150_3",
+        "text": "Under Odds",
+        "shortText": "Under Odds",
+        "isExternal": true,
+        "isPremium": false,
+        "tracking": {
+         "campaign": "betting-integrations",
+         "tags": {
+          "league": "nfl",
+          "sport": "football",
+          "gameId": 401873151,
+          "betSide": "under",
+          "betType": "straight",
+          "betDetails": "Under:41.5"
+         }
+        }
+       }
+      },
+      "open": {
+       "line": "u41.5",
+       "odds": "-110"
+      }
+     }
+    },
+    "link": {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nfl/odds/_/gameId/401873151",
+     "text": "See More Odds and Props",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    },
+    "header": {
+     "logo": {
+      "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+      "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+      "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+      "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+     },
+     "text": "Game Odds"
+    },
+    "showTeamLogos": true,
+    "footer": {
+     "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+    }
+   }
+  ],
+  "against": [
+   {
+    "team": {
+     "id": "17",
+     "uid": "s:20~l:28~t:17",
+     "displayName": "New England Patriots",
+     "abbreviation": "NE",
+     "links": [
+      {
+       "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nfl/team/schedule/_/name/ne",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T18:54Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T18:54Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-06-25T18:54Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T18:54Z"
+      }
+     ]
+    },
+    "records": []
+   },
+   {
+    "team": {
+     "id": "20",
+     "uid": "s:20~l:28~t:20",
+     "displayName": "New York Jets",
+     "abbreviation": "NYJ",
+     "links": [
+      {
+       "href": "https://www.espn.com/nfl/team/_/name/nyj/new-york-jets",
+       "text": "Clubhouse"
+      },
+      {
+       "href": "https://www.espn.com/nfl/team/schedule/_/name/nyj",
+       "text": "Schedule"
+      }
+     ],
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+     "logos": [
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "default"
+       ],
+       "lastUpdated": "2024-06-25T18:55Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "dark"
+       ],
+       "lastUpdated": "2024-06-25T18:59Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard"
+       ],
+       "lastUpdated": "2024-07-02T15:08Z"
+      },
+      {
+       "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/nyj.png",
+       "width": 500,
+       "height": 500,
+       "alt": "",
+       "rel": [
+        "full",
+        "scoreboard",
+        "dark"
+       ],
+       "lastUpdated": "2024-07-02T15:09Z"
+      }
+     ]
+    },
+    "records": []
+   }
+  ]
+ }
+}
