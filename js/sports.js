@@ -1193,8 +1193,8 @@
     if (t && t.over) {
       const n = (x) => String(((t.over || {})[x] || {}).line || "").replace(/^[ou]/i, "");
       const now = n("close") || (pc.overUnder != null ? String(pc.overUnder) : ""), open = n("open");
-      if (now) rows.push({ k: "Total", v: now, open, mv: open && open !== now });
-    } else if (pc.overUnder != null) rows.push({ k: "Total", v: String(pc.overUnder), open: "", mv: false });
+      if (now) rows.push({ k: "Over/under", v: now, open, mv: open && open !== now });
+    } else if (pc.overUnder != null) rows.push({ k: "Over/under", v: String(pc.overUnder), open: "", mv: false });
     const ml = pc.moneyline;
     if (ml) {
       const o = (side, x) => (((ml[side] || {})[x] || {}).odds) || "";
