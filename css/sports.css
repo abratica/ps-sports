@@ -1111,3 +1111,23 @@ body.view-sports .sb-down.rz { color: #FF5A50; }
 .cl-player .cap { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 9px 12px 11px; background: var(--card); border: 1px solid var(--rule); border-top: 0; border-radius: 0 0 12px 12px; }
 .cl-player .cap b { font: 600 15px/1.25 var(--serif); color: var(--ink); }
 .cl-player .cap small { font: 500 12.5px var(--serif); color: var(--muted); white-space: nowrap; }
+
+/* Betting lines (DraftKings, via ESPN): scoreboard, preview, recap */
+body.view-sports .sb-line { margin-top: 7px; text-align: center; font: 700 12px var(--display); letter-spacing: .05em; color: rgba(247,244,238,.72); white-space: nowrap; }
+body.view-sports .sb-line b { color: #F7F4EE; font-weight: 700; }
+body.view-sports .sb-line[hidden] { display: none; }
+.pvx-line { display: grid; grid-template-columns: auto 1fr auto; padding: 4px 14px 2px; }
+.pvx-line > div { padding: 11px 0; border-top: 1px solid var(--rule); font: 500 15px var(--serif); color: var(--ink); }
+.pvx-line > div:nth-child(-n+3) { border-top: 0; }
+.pvx-line .k { font: 700 12px var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-right: 14px; align-self: center; }
+.pvx-line .v b { font-weight: 700; }
+.pvx-line .o { font: 500 12.5px var(--serif); color: var(--muted); text-align: right; align-self: center; padding-left: 10px; }
+.pvx-line .o.mv { color: #C8102E; }
+body.view-sports .rc-line { display: flex; gap: 8px; flex-wrap: wrap; margin: -2px 0 10px; }
+body.view-sports .rc-line span { display: inline-flex; align-items: center; gap: 6px; font: 700 12px var(--display); letter-spacing: .05em; padding: 5px 9px; border-radius: 999px; background: color-mix(in srgb, var(--ink) 7%, transparent); color: var(--ink); }
+body.view-sports .rc-line i { font-style: normal; font-weight: 600; color: var(--muted); }
+body.view-sports .rc-line .no i { color: #B3261E; }
+body.view-sports .rc-line .yes i { color: #1E7B3A; }
+:root[data-theme="dark"] body.view-sports .rc-line .no i { color: #FF8A80; }
+:root[data-theme="dark"] body.view-sports .rc-line .yes i { color: #7BD88F; }
+:root[data-theme="dark"] .pvx-line .o.mv { color: #FF8A80; }

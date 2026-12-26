@@ -206,6 +206,39 @@ def build_box(league, team_key, r, ev):
             "opp": {"name": r["opp"].get("name") or r["opp"]["abbr"], "groups": o_groups}}
 
 
+def build_line(league, team_key, ev):
+    """Closing betting line for Boston (DraftKings, via ESPN): Boston's spread, the total, the book."""
+    summ = get(f"https://site.api.espn.com/apis/site/v2/sports/{PATH[league]}/summary?event={ev['id']}")
+    pcs = summ.get("pickcenter") or []
+    pc = next((x for x in pcs if "draftkings" in str((x.get("provider") or {}).get("name", "")).lower()), pcs[0] if pcs else None)
+    if not pc:
+        raise ValueError("no line in ESPN summary")
+    ab = ESPN_ABBR[team_key]
+    comp = (ev.get("competitions") or [{}])[0]
+    side = next((c.get("homeAway") for c in comp.get("competitors", []) if (c.get("team") or {}).get("abbreviation") == ab), None)
+    if side not in ("home", "away"):
+        raise ValueError("can't tell if Boston was home or away")
+    out = {"book": (pc.get("provider") or {}).get("name") or ""}
+    line = (((pc.get("pointSpread") or {}).get(side) or {}).get("close") or {}).get("line")
+    try:
+        out["spread"] = float(str(line).replace("+", ""))
+    except (TypeError, ValueError):
+        if pc.get("spread") is not None:   # ESPN's spread is the home team's
+            out["spread"] = float(pc["spread"]) * (1 if side == "home" else -1)
+    tot = str((((pc.get("total") or {}).get("over") or {}).get("close") or {}).get("line") or "").lstrip("oO")
+    try:
+        out["total"] = float(tot)
+    except ValueError:
+        if pc.get("overUnder") is not None:
+            out["total"] = float(pc["overUnder"])
+    for k in ("spread", "total"):
+        if k in out and out[k] == int(out[k]):
+            out[k] = int(out[k])
+    if "spread" not in out and "total" not in out:
+        raise ValueError("line had no spread or total")
+    return out
+
+
 def channel_id(handle, fallback):
     try:
         html = get(f"https://www.youtube.com/{handle}", as_json=False)
@@ -347,8 +380,9 @@ def main():
         need_box = not r.get("box") and league in BUILD
         vids = r.get("videos") or []
         need_vid = not vids or all(v.get("kind") == "standin" for v in vids)
-        if not need_box and not need_vid:
-            st.update(box="ok", video="ok")
+        need_line = not r.get("line")
+        if not need_box and not need_vid and not need_line:
+            st.update(box="ok", video="ok", line="ok")
             continue
         try:
             ev = find_event(league, key, game_day)
@@ -371,6 +405,17 @@ def main():
                 say(f"{key}: box score not added: {e}")
         else:
             st["box"] = "ok"
+        if need_line:
+            try:
+                r["line"] = build_line(league, key, ev)
+                changed = True
+                st["line"] = "added"
+                say(f"{key}: closing line added: {r['line']}")
+            except Exception as e:   # noqa: BLE001
+                st["line"] = f"not yet: {e}"
+                say(f"{key}: line not added: {e}")
+        else:
+            st["line"] = "ok"
         if need_vid:
             notes = []
             try:

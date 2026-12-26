@@ -54,7 +54,7 @@ The top game card's headline. On days with no results, a one-line summary of the
 
 ## Box scores and videos are also filled automatically
 
-A GitHub job (`.github/workflows/fill-games.yml` → `tools/fill_games.py`) runs on GitHub's servers right after each issue is pushed and every 20 minutes through midday. It pulls ESPN's official game data for any result with no `box` and builds it (with the add-up checks below), and finds the official full-game highlights on YouTube for any result with no video (or only a stand-in). So if you can't reach a box score source or verify a video, **leave `box` / `videos` out and move on**; don't spend time retrying. Never hand-edit `tools/fill_status.json`; it's the job's log of what it found.
+A GitHub job (`.github/workflows/fill-games.yml` → `tools/fill_games.py`) runs on GitHub's servers right after each issue is pushed and every 20 minutes through midday. It pulls ESPN's official game data for any result with no `box` and builds it (with the add-up checks below), and finds the official full-game highlights on YouTube for any result with no video (or only a stand-in). So if you can't reach a box score source or verify a video, **leave `box` / `videos` out and move on**; don't spend time retrying. The same job adds each result's closing betting line as `"line": { "spread": -10.5, "total": 216.5, "book": "DraftKings" }` (Boston's spread, from ESPN's feed), which the recap shows as covered / didn't cover and over / under. **Never write `line` yourself**, and don't mention odds or lines in recaps, previews or headlines. Never hand-edit `tools/fill_status.json`; it's the job's log of what it found.
 
 ## today (Today's games)
 

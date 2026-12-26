@@ -567,6 +567,24 @@
     return `<button type="button" class="rc-statbtn" data-rc="${esc(key)}" data-league="${esc(lg)}" data-ev="${esc(id)}">${STAT_ICON.replace('width="16" height="16"', 'width="18" height="18"')}
       <span class="t">Stats<span class="s">Box score · Plays · Clips</span></span>${chevronRight.replace("ta-chev", "rcs-chev")}</button>`;
   }
+  // Closing line vs the final: "BOS −10.5 ✗ Didn't cover", "O/U 216.5 Under · 211". Filled in by the fill job.
+  function rcLine(g) {
+    const L = g.line;
+    if (!L || g.boston.score == null || g.opp.score == null) return "";
+    const b = +g.boston.score, o = +g.opp.score;
+    const chips = [];
+    if (L.spread != null && L.spread !== "") {
+      const sp = +L.spread, m = b - o + sp;
+      const lbl = sp === 0 ? "Pick'em" : `${g.boston.abbr} ${sp > 0 ? "+" : "\u2212"}${Math.abs(sp)}`;
+      const res = m > 0 ? ["yes", "\u2713 Covered"] : m < 0 ? ["no", "\u2717 Didn\u2019t cover"] : ["", "Push"];
+      chips.push(`<span class="${res[0]}">${esc(lbl)} <i>${res[1]}</i></span>`);
+    }
+    if (L.total != null && L.total !== "") {
+      const tot = b + o, t = +L.total;
+      chips.push(`<span>O/U ${esc(t)} <i>${tot > t ? "Over" : tot < t ? "Under" : "Push"} · ${tot}</i></span>`);
+    }
+    return chips.length ? `<div class="rc-line">${chips.join("")}</div>` : "";
+  }
   function game(g, open) {
     const pli = (p) => `
       <li><span class="p-name">${esc(p.name)}</span>
@@ -590,7 +608,7 @@
     return `<details class="game rc" style="${teamVar(g.teamKey)}"${open ? " open" : ""}>
       <summary>
         <div class="rc-top"><span>${day}FINAL${otTag(g)}</span><span class="result ${esc(g.result)}">${esc(g.result)}</span></div>
-        <div class="rc-rows">${rows.map(row).join("")}</div>
+        <div class="rc-rows">${rows.map(row).join("")}</div>${rcLine(g)}
         <div class="rc-hl"><h3 class="headline">${head}</h3><span class="rc-chev" aria-hidden="true">${chevron(18)}</span></div>
         ${g.takeaway ? `<p class="rc-sum">${esc(g.takeaway)}</p>` : ""}
       </summary>
@@ -1139,6 +1157,56 @@
      storylines from the morning issue, how the teams match up (from live standings), season leaders and
      injuries (from ESPN's game feed), then this season's meetings. */
   const PV_LEAD = { nba: ["Points", "Rebounds", "Assists"], nhl: ["Goals", "Assists", "Points"], nfl: ["Passing Yards", "Rushing Yards", "Receiving Yards"] };
+  /* ── Betting lines (DraftKings, via ESPN's feed) ── */
+  const minus = (v) => String(v).replace(/^-/, "\u2212");
+  // "BOS -6.5" + 226.5  ->  "<b>BOS −6.5</b> · O/U 226.5"
+  function sbLine(o) {
+    if (!o) return "";
+    const d = String(o.details || "").trim();
+    const m = d.match(/^([A-Z]{2,4})\s+([+-]?\d+(?:\.\d+)?)$/);
+    const main = m ? `${m[1]} ${minus(m[2])}` : /^(even|pk|pick)/i.test(d) ? "Pick'em" : "";
+    const ou = o.overUnder != null && o.overUnder !== "" ? `O/U ${o.overUnder}` : "";
+    return [main && `<b>${esc(main)}</b>`, ou && esc(ou)].filter(Boolean).join(" · ");
+  }
+  // The preview's line card: spread, total and moneyline, now and at the open.
+  function pvLine(j, lg) {
+    const pcs = j.pickcenter || [];
+    const pc = pcs.find((x) => /draftkings/i.test(((x.provider || {}).name) || "")) || pcs[0];
+    if (!pc) return null;
+    const comp = ((j.header || {}).competitions || [])[0] || {};
+    const ab = (side) => (((comp.competitors || []).find((c) => c.homeAway === side) || {}).team || {}).abbreviation || side.toUpperCase();
+    const A = ab("away"), H = ab("home");
+    const fav = (o, k, pick) => {   // the side whose line is negative, e.g. "NE −6.5"
+      const a = (((o || {}).away || {})[k] || {})[pick], h = (((o || {}).home || {})[k] || {})[pick];
+      if (a == null && h == null) return "";
+      const fa = String(a || "").startsWith("-"), fh = String(h || "").startsWith("-");
+      if (!fa && !fh) return /^[+-]?0(\.0)?$/.test(String(h || a)) ? "Pick'em" : "";
+      return fa ? `${A} ${minus(a)}` : `${H} ${minus(h)}`;
+    };
+    const rows = [];
+    const ps = pc.pointSpread;
+    if (ps) {
+      const now = fav(ps, "close", "line"), open = fav(ps, "open", "line");
+      if (now) rows.push({ k: lg === "nhl" ? "Puck line" : "Spread", v: now, open, mv: open && open !== now });
+    }
+    const t = pc.total;
+    if (t && t.over) {
+      const n = (x) => String(((t.over || {})[x] || {}).line || "").replace(/^[ou]/i, "");
+      const now = n("close") || (pc.overUnder != null ? String(pc.overUnder) : ""), open = n("open");
+      if (now) rows.push({ k: "Total", v: now, open, mv: open && open !== now });
+    } else if (pc.overUnder != null) rows.push({ k: "Total", v: String(pc.overUnder), open: "", mv: false });
+    const ml = pc.moneyline;
+    if (ml) {
+      const o = (side, x) => (((ml[side] || {})[x] || {}).odds) || "";
+      const a = o("away", "close"), h = o("home", "close");
+      if (a || h) {
+        const openFav = fav(ml, "open", "odds");
+        rows.push({ k: "Moneyline", v: `${A} <b>${esc(minus(a))}</b> · ${H} <b>${esc(minus(h))}</b>`, html: true, open: openFav,
+          mv: !!openFav && (o("away", "open") !== a || o("home", "open") !== h) });
+      }
+    }
+    return rows.length ? { rows, book: ((pc.provider || {}).name) || "" } : null;
+  }
   function pvSummary(p, j) {
     const x = {};
     const pr = j.predictor;
@@ -1168,6 +1236,7 @@
           out: /^out$|reserve/i.test(status), detail: [d.type, back].filter(Boolean).join(" · ") };
       }).filter((i) => i.name);
     });
+    x.line = pvLine(j, p.lg);
     x.loaded = true;
     return x;
   }
@@ -1186,6 +1255,11 @@
         <div class="d">${pvDonut(x.pred.away, x.pred.home, A.c, H.c)}<div class="lg">${logo(p.lg, A.la, "pvx-plogo", darkTheme())}${logo(p.lg, H.la, "pvx-plogo", darkTheme())}</div></div>
         <div class="pct r">${x.pred.home.toFixed(1)}%<small>${esc(H.ab)}</small></div></div>
         <p class="pvx-src">Chance to win, according to ESPN Analytics</p></div>`;
+    }
+    if (x.line) {
+      out += `<h4 class="pv-h">The line</h4><div class="pvx-card"><div class="pvx-line">${x.line.rows.map((r) => `
+        <div class="k">${esc(r.k)}</div><div class="v">${r.html ? r.v : `<b>${esc(r.v)}</b>`}</div><div class="o${r.mv ? " mv" : ""}">${r.open ? `Opened ${esc(r.open)}` : ""}</div>`).join("")}
+        </div><p class="pvx-src">${x.line.book ? `${esc(x.line.book)} line via ESPN` : "Line via ESPN"} · updates as it moves</p></div>`;
     }
     const pv = ((PV_DATA || {}).previews || {})[p.k];
     const mine = pv && (!pv.date || pv.date === p.date) ? pv : null;
@@ -1835,6 +1909,11 @@
     const st = (ev.status && ev.status.type) || {};
     const state = st.state;
     if (ev.id) row.dataset.ev = ev.id;
+    // Before the game: the betting line (DraftKings, via ESPN) under the TV channel.
+    const lt = state === "pre" || !state ? sbLine((comp.odds || [])[0]) : "";
+    let ln = row.querySelector(".sb-line");
+    if (lt && !ln) { ln = document.createElement("div"); ln.className = "sb-line"; row.querySelector(".sb-mid").appendChild(ln); }
+    if (ln) { ln.innerHTML = lt; ln.hidden = !lt; }
     if (state === "pre" || !state) return;
     const board = row.closest(".board");
     const statsBtn = board && board.querySelector(`.sb-stats[data-team="${row.dataset.team}"]`);
@@ -1917,7 +1996,7 @@
     try {
       const comp = (ev.competitions || [])[0] || {};
       const slim = { id: ev.id, status: ev.status, links: (ev.links || []).filter((l) => (l.rel || []).includes("summary")).slice(0, 1),
-        competitions: [{ situation: comp.situation, competitors: (comp.competitors || []).map((c) => ({ homeAway: c.homeAway, score: c.score, winner: c.winner,
+        competitions: [{ situation: comp.situation, odds: (comp.odds || []).slice(0, 1).map((o) => ({ details: o.details, overUnder: o.overUnder })), competitors: (comp.competitors || []).map((c) => ({ homeAway: c.homeAway, score: c.score, winner: c.winner,
           team: { abbreviation: (c.team || {}).abbreviation, id: (c.team || {}).id }, records: c.records })) }] };
       localStorage.setItem(EV_KEY(date, team), JSON.stringify(slim));
     } catch { /* storage blocked or full: fine */ }
