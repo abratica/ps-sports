@@ -650,6 +650,11 @@
       ]
     }
   },
+  "line": {
+    "book": "DraftKings",
+    "spread": -6.5,
+    "total": 226.5
+  },
   "id": "2026-12-25-celtics-mia",
   "date": "2026-12-25"
 }

@@ -1,4 +1,10 @@
 {
-  "issue": "2026-12-25",
-  "games": {}
+  "issue": "2026-12-26",
+  "games": {
+    "celtics": {
+      "box": "ok",
+      "line": "added",
+      "video": "ok"
+    }
+  }
 }
