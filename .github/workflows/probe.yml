@@ -14,23 +14,36 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, urllib.request, os
-          os.makedirs('probe', exist_ok=True); rep=[]
-          for m in ['WKLBFM','WKLBFMAAC','WKLBFMAACIHR','WKLBFMAAC_SC','WKLB_FM']:
-              for ext in ('.aac','.mp3',''):
-                  u=f'https://playerservices.streamtheworld.com/api/livestream-redirect/{m}{ext}'
-                  try:
-                      with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0'}), timeout=8) as r:
-                          b=r.read(2048); rep.append((u, r.status, r.headers.get('Content-Type'), r.geturl()[:120], len(b)))
-                  except Exception as e: rep.append((u, str(e)[:80]))
-          for u in ['https://country1025.com/listen/','https://country1025.com/listen-live/','https://country1025.com/']:
-              try:
-                  with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0'}), timeout=15) as r:
-                      h=r.read().decode('utf8','ignore'); import re
-                      rep.append((u, r.status, r.geturl(), sorted(set(re.findall(r'https?://[^"\' <>]*(?:stream|\.aac|\.mp3|m3u8|listen)[^"\' <>]*', h)))[:25]))
-              except Exception as e: rep.append((u, str(e)[:80]))
-          json.dump(rep, open('probe/radio.json','w'), indent=1); print(rep)
+          H={'User-Agent':'Mozilla/5.0'}
+          def raw(u):
+              with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=30) as r: return r.read()
+          def get(u): return json.loads(raw(u))
+          os.makedirs('probe/logos', exist_ok=True); os.makedirs('probe/api', exist_ok=True)
+          LG={'nba':'basketball/nba','nhl':'hockey/nhl','nfl':'football/nfl'}
+          abbrs=set(); out={}
+          for lg,path in LG.items():
+              for d in ['20261222','20261223','20261224','20261225','20261226','20261227','20261228','20261229']:
+                  try: sb=get(f'https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={d}')
+                  except Exception as e: continue
+                  json.dump(sb, open(f'probe/api/sb_{lg}_{d}.json','w'))
+                  for e in sb.get('events',[]):
+                      c=e['competitions'][0]; tms=[x['team']['abbreviation'] for x in c['competitors']]
+                      if 'BOS' in tms or 'NE' in tms:
+                          abbrs.update(tms)
+                          out[f'{lg}_{d}_{e["id"]}']={'name':e['name'],'state':c['status']['type']['state'],'odds':c.get('odds')}
+                          try:
+                              s=get(f'https://site.api.espn.com/apis/site/v2/sports/{path}/summary?event={e["id"]}')
+                              json.dump(s, open(f'probe/api/sum_{lg}_{e["id"]}.json','w'))
+                              out[f'{lg}_{d}_{e["id"]}']['pickcenter']=s.get('pickcenter'); out[f'{lg}_{d}_{e["id"]}']['against']=s.get('againstTheSpread')
+                          except Exception as ex: out[f'{lg}_{d}_{e["id"]}']['sumerr']=str(ex)
+          for lg in LG:
+              for a in abbrs:
+                  for v in ('500','500-dark'):
+                      try: open(f'probe/logos/{lg}-{v}-{a.lower()}.png','wb').write(raw(f'https://a.espncdn.com/i/teamlogos/{lg}/{v}/{a.lower()}.png'))
+                      except Exception: pass
+          json.dump(out, open('probe/odds.json','w'), indent=1); print(len(out))
           PY
       - name: Commit
         run: |
           git config user.name "probe" && git config user.email "probe@users.noreply.github.com"
-          git add probe && git commit -qm "probe radio" && git push -q origin HEAD:probe-espn
+          git add probe && git commit -qm "probe odds" && git push -q origin HEAD:probe-espn
