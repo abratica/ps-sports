@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-26-bruins-nyi",
+      "team": "bruins",
+      "date": "2026-12-26",
+      "home": true,
+      "opp": "Islanders",
+      "oppAbbr": "NYI",
+      "bos": 5,
+      "oppScore": 2,
+      "result": "W",
+      "record": "20–17–1",
+      "headline": "Zacha scores twice as Bruins end four-game skid",
+      "ot": false
+    },
+    {
       "id": "2026-12-25-celtics-mia",
       "team": "celtics",
       "date": "2026-12-25",
