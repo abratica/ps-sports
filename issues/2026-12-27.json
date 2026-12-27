@@ -742,6 +742,11 @@
             }
           ]
         }
+      },
+      "line": {
+        "book": "Draft Kings",
+        "spread": -1.5,
+        "total": 6.5
       }
     }
   ],
