@@ -1,0 +1,91 @@
+{
+  "teamKey": "bruins",
+  "sport": "NHL",
+  "headline": "DiPietro stops 33 as Bruins sweep the weekend",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 4
+  },
+  "opp": {
+    "abbr": "NJ",
+    "name": "Devils",
+    "score": 1,
+    "record": "27–13–0"
+  },
+  "result": "W",
+  "record": "21–17–1",
+  "takeaway": "Michael DiPietro made 33 saves and Boston scored three times on five second-period shots in a 4–1 win at New Jersey, completing a weekend sweep and handing the Devils their fourth straight loss.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      1,
+      3,
+      0
+    ],
+    "opp": [
+      1,
+      0,
+      0
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "BOS 1, NJ 1",
+        "text": "Fraser Minten beat Jake Allen five-hole at 3:50 off James Hagens' setup, his team-leading 13th goal. Dougie Hamilton tied it on a power-play one-timer from the point at 16:14, ending a 22-game goal drought."
+      },
+      {
+        "label": "2nd period",
+        "score": "BOS 4, NJ 1",
+        "text": "Matthew Poitras stole the puck from Allen behind the net and fed Marat Khusnutdinov for an empty-net tap-in at 6:38. Poitras made it 3–1 at 11:27 after Khusnutdinov drove the net, and David Pastrnak scored on the power play with 29 seconds left, his first goal since Nov. 21."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: BOS 4, NJ 1",
+        "text": "No goals. The Devils outshot Boston 22–9 over the last two periods and 34–16 overall, but DiPietro gave up nothing after the first."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/news/boston-bruins-new-jersey-devils-game-recap-december-27-2026"
+      },
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nhl/recap?gameId=401893009"
+      },
+      {
+        "name": "CBS Sports",
+        "url": "https://www.cbssports.com/nhl/gametracker/boxscore/NHL_20261227_BOS@NJ/"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-27-boston-bruins-new-jersey-devils-game-39-recap/"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Michael DiPietro",
+      "line": "33 SV · 34 SA · .971 SV%",
+      "note": "Won both ends of the back-to-back with Jeremy Swayman out sick, stopping 56 of 59 shots over the weekend."
+    },
+    {
+      "name": "Matthew Poitras",
+      "line": "1 G · 1 A · 2 SOG · +2",
+      "note": "His steal behind the net set up the go-ahead goal, and he scored the next one, his eighth of the season."
+    },
+    {
+      "name": "Marat Khusnutdinov",
+      "line": "1 G · 1 A · 1 SOG · +2",
+      "note": "Scored the winner and drove the net to create Poitras' goal."
+    }
+  ],
+  "oppLine": "Dougie Hamilton scored on the power play, his 60th goal as a Devil; Jack Hughes had six shots, and Jake Allen made 12 saves on 16 shots.",
+  "id": "2026-12-27-bruins-nj",
+  "date": "2026-12-27"
+}

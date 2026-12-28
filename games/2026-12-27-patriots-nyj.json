@@ -1,0 +1,103 @@
+{
+  "teamKey": "patriots",
+  "sport": "NFL",
+  "headline": "Jets blank Patriots 34–0; DeVito benched",
+  "home": false,
+  "boston": {
+    "abbr": "NE",
+    "score": 0
+  },
+  "opp": {
+    "abbr": "NYJ",
+    "name": "Jets",
+    "score": 34,
+    "record": "6–9"
+  },
+  "result": "L",
+  "record": "8–7",
+  "takeaway": "The Patriots were held to 97 yards and Tommy DeVito was benched early in the fourth quarter of a 34–0 loss to the Jets, their worst loss to New York since 1993. At 8–7, they still hold the AFC's No. 7 seed.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opp": [
+      7,
+      10,
+      14,
+      3
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "NYJ 7, NE 0",
+        "text": "Milton Williams drew two 15-yard penalties on the Jets' opening drive, which ended with Geno Smith's 22-yard touchdown pass to Isaiah Williams at 7:28. Williams was later flagged for roughing the passer on the low hit that hurt Smith's knee, giving him 45 penalty yards in the quarter. Rookie Cade Klubnik replaced Smith, who was ruled out for the second half."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "NYJ 17, NE 0",
+        "text": "Klubnik found Garrett Wilson for a 5-yard touchdown at 2:09 to make it 14–0. New England went three-and-out on its two-minute drive, with DeVito sacked by Kingsley Enagbare, and Marcus Jones then fumbled a punt return at the Patriots' 27. Jason Sanders kicked a 33-yard field goal with 6 seconds left."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "NYJ 31, NE 0",
+        "text": "Braelon Allen capped a six-play, 60-yard drive with a 2-yard touchdown run at 11:49 for a 24–0 lead. Linebackers Christian Elliss (head) and Darius Muasau (shoulder) were hurt on the same drive and ruled out. The Jets then went 99 yards in 12 plays, finishing with Klubnik's 11-yard touchdown pass to Omar Cooper Jr. at 3:46."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: NYJ 34, NE 0",
+        "text": "Behren Morton replaced DeVito with 12:39 left, and most of the starting offensive line came out too. Sanders added a 35-yard field goal at 2:32."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/nfl/new-england-patriots-new-york-jets-20261227020/"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/27/sports/patriots-jets-analysis-tommy-devito/"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/27/sports/patriots-jets-game-score/"
+      },
+      {
+        "name": "Patriots Wire (Yahoo Sports)",
+        "url": "https://sports.yahoo.com/nfl/articles/7-takeaways-patriots-embarrassing-34-220039634.html"
+      },
+      {
+        "name": "ClutchPoints",
+        "url": "https://clutchpoints.com/nfl/new-england-patriots/patriots-news-tommy-devito-magic-runs-out-gets-benched-4th-quarter-jets-debacle"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Tommy DeVito",
+      "line": "9/13 · 49 YDS · 0 TD · 3 sacks",
+      "note": "The offense punted on all six of his drives, with four first downs, and he was benched with the Patriots down 31–0."
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "line": "6 CAR · 25 YDS · 4 REC · 19 YDS",
+      "note": "Led the team in carries and catches as New England had the ball for only 18 minutes."
+    },
+    {
+      "name": "Kevin Byard III",
+      "line": "1 sack · fumble recovery",
+      "note": "Recovered Breece Hall's fumble forced by Marcus Jones, but the offense took over at its own 3 and went three-and-out."
+    }
+  ],
+  "oppLine": "Cade Klubnik threw for 260 yards and two touchdowns (18-of-27) in relief of the injured Geno Smith; Garrett Wilson had seven catches for 126 yards, and Braelon Allen ran for 105.",
+  "id": "2026-12-27-patriots-nyj",
+  "date": "2026-12-27"
+}
