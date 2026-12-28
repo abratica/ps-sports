@@ -86,6 +86,593 @@
     }
   ],
   "oppLine": "Dougie Hamilton scored on the power play, his 60th goal as a Devil; Jack Hughes had six shots, and Jake Allen made 12 saves on 16 shots.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893009"
+    },
+    "boston": {
+      "name": "Bruins",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Charlie McAvoy",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                1,
+                3,
+                3,
+                "24:23"
+              ]
+            },
+            {
+              "name": "Pavel Zacha",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                0,
+                2,
+                1,
+                "21:31"
+              ]
+            },
+            {
+              "name": "Mason Lohrei",
+              "values": [
+                0,
+                0,
+                0,
+                "2",
+                1,
+                0,
+                1,
+                "20:32"
+              ]
+            },
+            {
+              "name": "Morgan Geekie",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                3,
+                "18:56"
+              ]
+            },
+            {
+              "name": "Connor Clifton",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                5,
+                1,
+                "18:53"
+              ]
+            },
+            {
+              "name": "David Pastrnak",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                2,
+                1,
+                1,
+                "18:46"
+              ]
+            },
+            {
+              "name": "Henri Jokiharju",
+              "values": [
+                0,
+                0,
+                0,
+                "2",
+                0,
+                2,
+                2,
+                "18:16"
+              ]
+            },
+            {
+              "name": "Jonathan Aspirot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                3,
+                0,
+                2,
+                "18:02"
+              ]
+            },
+            {
+              "name": "Frederic Brunet",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                1,
+                1,
+                "17:34"
+              ]
+            },
+            {
+              "name": "Fraser Minten",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                1,
+                1,
+                2,
+                "16:24"
+              ]
+            },
+            {
+              "name": "Marat Khusnutdinov",
+              "values": [
+                1,
+                1,
+                2,
+                "2",
+                1,
+                0,
+                0,
+                "15:49"
+              ]
+            },
+            {
+              "name": "JJ Peterka",
+              "values": [
+                0,
+                1,
+                1,
+                "2",
+                2,
+                1,
+                0,
+                "14:34"
+              ]
+            },
+            {
+              "name": "Casey Mittelstadt",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                0,
+                0,
+                "13:40"
+              ]
+            },
+            {
+              "name": "James Hagens",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                1,
+                0,
+                0,
+                "13:30"
+              ]
+            },
+            {
+              "name": "Matthew Poitras",
+              "values": [
+                1,
+                1,
+                2,
+                "2",
+                2,
+                0,
+                0,
+                "11:56"
+              ]
+            },
+            {
+              "name": "Ivan Ivan",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                1,
+                "11:12"
+              ]
+            },
+            {
+              "name": "Mark Kastelic",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                2,
+                0,
+                "9:52"
+              ]
+            },
+            {
+              "name": "Tanner Jeannot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                0,
+                "8:58"
+              ]
+            }
+          ],
+          "totals": [
+            4,
+            6,
+            10,
+            "",
+            16,
+            18,
+            18,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Michael DiPietro",
+              "values": [
+                34,
+                33,
+                ".971",
+                "59:35"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Devils",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Luke Hughes",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                2,
+                1,
+                0,
+                "23:51"
+              ]
+            },
+            {
+              "name": "Jack Hughes",
+              "values": [
+                0,
+                0,
+                0,
+                "-3",
+                6,
+                0,
+                1,
+                "22:38"
+              ]
+            },
+            {
+              "name": "Dougie Hamilton",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                4,
+                0,
+                2,
+                "22:37"
+              ]
+            },
+            {
+              "name": "Arseny Gritsyuk",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                4,
+                4,
+                0,
+                "20:23"
+              ]
+            },
+            {
+              "name": "Timo Meier",
+              "values": [
+                0,
+                0,
+                0,
+                "-3",
+                4,
+                1,
+                0,
+                "19:16"
+              ]
+            },
+            {
+              "name": "Jonas Siegenthaler",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                1,
+                1,
+                "18:36"
+              ]
+            },
+            {
+              "name": "Anton Silaev",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                5,
+                1,
+                "18:28"
+              ]
+            },
+            {
+              "name": "Connor Brown",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                0,
+                2,
+                "17:49"
+              ]
+            },
+            {
+              "name": "Luke Evangelista",
+              "values": [
+                0,
+                1,
+                1,
+                "-1",
+                2,
+                1,
+                0,
+                "16:41"
+              ]
+            },
+            {
+              "name": "Jesper Bratt",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                1,
+                0,
+                "16:16"
+              ]
+            },
+            {
+              "name": "Nico Hischier",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                3,
+                1,
+                0,
+                "15:31"
+              ]
+            },
+            {
+              "name": "Declan Chisholm",
+              "values": [
+                0,
+                0,
+                0,
+                "-2",
+                1,
+                0,
+                0,
+                "15:11"
+              ]
+            },
+            {
+              "name": "Evan Rodrigues",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                2,
+                0,
+                "14:38"
+              ]
+            },
+            {
+              "name": "Brenden Dillon",
+              "values": [
+                0,
+                0,
+                0,
+                "-2",
+                1,
+                0,
+                0,
+                "14:34"
+              ]
+            },
+            {
+              "name": "Anthony Mantha",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                2,
+                "12:20"
+              ]
+            },
+            {
+              "name": "Jesper Boqvist",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                1,
+                0,
+                "11:33"
+              ]
+            },
+            {
+              "name": "Amadeus Lombardi",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                1,
+                0,
+                "10:16"
+              ]
+            },
+            {
+              "name": "Stefan Noesen",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                0,
+                "9:13"
+              ]
+            }
+          ],
+          "totals": [
+            1,
+            2,
+            3,
+            "",
+            34,
+            19,
+            9,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Jake Allen",
+              "values": [
+                16,
+                12,
+                ".750",
+                "57:27"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "line": {
+    "book": "Draft Kings",
+    "spread": 1.5,
+    "total": 6.5
+  },
+  "videos": [
+    {
+      "id": "sswh2zFNPAI",
+      "title": "Bruins at Devils: game highlights",
+      "channel": "Sportsnet",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-27-bruins-nj",
   "date": "2026-12-27"
 }
