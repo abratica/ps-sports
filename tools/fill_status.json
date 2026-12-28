@@ -2,20 +2,14 @@
   "issue": "2026-12-28",
   "games": {
     "patriots": {
-      "box": "added",
-      "line": "added",
-      "video_notes": [
-        "feeds: found jv3mMxg_GZI"
-      ],
-      "video": "added jv3mMxg_GZI (New England Patriots)"
+      "box": "ok",
+      "video": "ok",
+      "line": "ok"
     },
     "bruins": {
-      "box": "added",
-      "line": "added",
-      "video_notes": [
-        "feeds: found sswh2zFNPAI"
-      ],
-      "video": "added sswh2zFNPAI (Sportsnet)"
+      "box": "ok",
+      "video": "ok",
+      "line": "ok"
     }
   }
 }
