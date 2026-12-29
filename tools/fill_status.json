@@ -1,15 +1,13 @@
 {
-  "issue": "2026-12-28",
+  "issue": "2026-12-29",
   "games": {
-    "patriots": {
+    "celtics": {
       "box": "ok",
-      "video": "ok",
-      "line": "ok"
-    },
-    "bruins": {
-      "box": "ok",
-      "video": "ok",
-      "line": "ok"
+      "line": "added",
+      "video_notes": [
+        "feeds: found OQNqbLw-ufE"
+      ],
+      "video": "added OQNqbLw-ufE (NBA)"
     }
   }
 }

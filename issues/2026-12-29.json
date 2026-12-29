@@ -568,7 +568,20 @@
             }
           ]
         }
-      }
+      },
+      "line": {
+        "book": "DraftKings",
+        "spread": -10.5,
+        "total": 221.5
+      },
+      "videos": [
+        {
+          "id": "OQNqbLw-ufE",
+          "title": "Cavaliers at Celtics: full game highlights",
+          "channel": "NBA",
+          "kind": "full"
+        }
+      ]
     }
   ],
   "teamNews": {

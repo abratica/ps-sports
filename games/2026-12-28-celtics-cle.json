@@ -514,6 +514,19 @@
       ]
     }
   },
+  "line": {
+    "book": "DraftKings",
+    "spread": -10.5,
+    "total": 221.5
+  },
+  "videos": [
+    {
+      "id": "OQNqbLw-ufE",
+      "title": "Cavaliers at Celtics: full game highlights",
+      "channel": "NBA",
+      "kind": "full"
+    }
+  ],
   "id": "2026-12-28-celtics-cle",
   "date": "2026-12-28"
 }
