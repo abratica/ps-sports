@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "teams": {
   "celtics": {
    "season": "2026–27",
@@ -276,7 +276,8 @@
      "time": "8:00 PM",
      "home": false,
      "opp": "Bulls",
-     "oppAbbr": "CHI"
+     "oppAbbr": "CHI",
+     "tv": "NBC Sports Boston"
     },
     {
      "date": "2027-01-01",

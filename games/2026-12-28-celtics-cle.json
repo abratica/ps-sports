@@ -1,0 +1,519 @@
+{
+  "teamKey": "celtics",
+  "sport": "NBA",
+  "headline": "Pritchard's seven 3s push Celtics to 12 straight",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 134
+  },
+  "opp": {
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "score": 120,
+    "record": "15–18"
+  },
+  "result": "W",
+  "record": "24–8",
+  "takeaway": "Payton Pritchard scored 15 of his 28 points in a 36–11 run that turned an 89–82 deficit late in the third into a 118–100 lead, and Boston beat Cleveland 134–120 for its 12th straight win. The Celtics are 24–8, three games clear in the East.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      31,
+      29,
+      35,
+      39
+    ],
+    "opp": [
+      26,
+      30,
+      37,
+      27
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 31, CLE 26",
+        "text": "Paul George hit two 3-pointers in the first two minutes, both set up by Jayson Tatum, for a 6–1 lead. Pritchard came off the bench to make three 3s in the quarter, the last with 2.8 seconds left for a 31–26 lead."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 60, CLE 56",
+        "text": "Luka Garza's 3 opened the quarter for a 34–26 lead. Mitchell Robinson threw down two dunks, and 3s by Derrick White, George and Tatum made it 55–47 with 2:39 left, but Cleveland closed within 60–56 at the half."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 95, CLE 93",
+        "text": "Boston turned it over seven times in the quarter, and Peyton Watson's 3 gave Cleveland its first lead, 74–73, with 5:45 left. James Harden scored 9 in the quarter during a 20–9 Cavaliers run to 89–82. Pritchard answered with two 3s and a floater with 0.9 seconds left for a 95–93 lead."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 134, CLE 120",
+        "text": "With Tatum on the bench, Boston made 6 of 7 3-pointers in the first five minutes, two each from Pritchard and Jordan Walsh and one each from White and George, and Neemias Queta's dunk made it 118–100 with 7:05 left. Harden's 3 cut it to 126–117 with 3:17 to go, but Tatum and White scored the next six points."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nba/recap/_/gameId/401910208"
+      },
+      {
+        "name": "NBA.com",
+        "url": "https://www.nba.com/celtics/news/game-recap-keys-20261228-clebos"
+      },
+      {
+        "name": "Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/28/sports/nba-game-score-celtics-cavaliers-td-garden/"
+      },
+      {
+        "name": "98.5 The Sports Hub",
+        "url": "https://985thesportshub.com/2026/12/29/celtics-jayson-tatum-stats-recap-cavaliers-record-scoring-win-streak/"
+      },
+      {
+        "name": "ESPN box score",
+        "url": "https://www.espn.com/nba/boxscore/_/gameId/401910208"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Payton Pritchard",
+      "line": "28 PTS · 5 AST · 7-of-12 3PT",
+      "note": "Scored 15 points in the 36–11 run, including the floater that put Boston ahead for good at the end of the third; his second seven-3 game this season."
+    },
+    {
+      "name": "Paul George",
+      "line": "20 PTS · 8 REB · 6 AST · 5 STL",
+      "note": "Finished a game-best plus-20; NBA.com says he is the fifth Celtic to reach those totals in one game."
+    },
+    {
+      "name": "Neemias Queta",
+      "line": "16 PTS · 7 REB · 7-of-9 FG",
+      "note": "Scored 8 in the third quarter with four offensive rebounds on the night, and his dunk capped the run at 118–100."
+    }
+  ],
+  "oppLine": "Donovan Mitchell and James Harden scored 24 each (Mitchell 7-of-19), Evan Mobley added 21 points and 8 rebounds, and Peyton Watson had 17 off the bench.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910208"
+    },
+    "boston": {
+      "name": "Celtics",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Paul George",
+              "values": [
+                35,
+                20,
+                8,
+                6,
+                "8-16",
+                "4-8",
+                "0-0",
+                5,
+                1,
+                2,
+                20
+              ]
+            },
+            {
+              "name": "Jayson Tatum",
+              "values": [
+                34,
+                22,
+                4,
+                7,
+                "6-17",
+                "2-8",
+                "8-10",
+                0,
+                0,
+                5,
+                4
+              ]
+            },
+            {
+              "name": "Neemias Queta",
+              "values": [
+                23,
+                16,
+                7,
+                1,
+                "7-9",
+                "0-0",
+                "2-2",
+                0,
+                1,
+                0,
+                12
+              ]
+            },
+            {
+              "name": "Derrick White",
+              "values": [
+                33,
+                12,
+                3,
+                7,
+                "4-10",
+                "2-5",
+                "2-2",
+                0,
+                0,
+                1,
+                18
+              ]
+            },
+            {
+              "name": "Jordan Walsh",
+              "values": [
+                18,
+                8,
+                3,
+                1,
+                "3-6",
+                "2-5",
+                "0-0",
+                0,
+                1,
+                0,
+                17
+              ]
+            },
+            {
+              "name": "Payton Pritchard",
+              "values": [
+                34,
+                28,
+                3,
+                5,
+                "10-16",
+                "7-12",
+                "1-1",
+                1,
+                0,
+                3,
+                10
+              ]
+            },
+            {
+              "name": "Mitchell Robinson",
+              "values": [
+                20,
+                10,
+                6,
+                0,
+                "3-4",
+                "0-0",
+                "4-12",
+                2,
+                0,
+                0,
+                -2
+              ]
+            },
+            {
+              "name": "Sam Hauser",
+              "values": [
+                17,
+                6,
+                2,
+                1,
+                "2-6",
+                "2-6",
+                "0-0",
+                1,
+                0,
+                1,
+                -2
+              ]
+            },
+            {
+              "name": "Baylor Scheierman",
+              "values": [
+                16,
+                7,
+                4,
+                4,
+                "3-7",
+                "1-4",
+                "0-0",
+                1,
+                0,
+                0,
+                -12
+              ]
+            },
+            {
+              "name": "Luka Garza",
+              "values": [
+                5,
+                3,
+                1,
+                1,
+                "1-2",
+                "1-2",
+                "0-0",
+                0,
+                0,
+                0,
+                4
+              ]
+            },
+            {
+              "name": "Hugo Gonzalez",
+              "values": [
+                5,
+                2,
+                1,
+                0,
+                "0-1",
+                "0-1",
+                "2-2",
+                0,
+                0,
+                0,
+                1
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            134,
+            42,
+            33,
+            "47-94",
+            "21-51",
+            "19-29",
+            10,
+            3,
+            12,
+            ""
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Cavaliers",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Jarrett Allen",
+              "values": [
+                27,
+                10,
+                6,
+                4,
+                "4-7",
+                "0-0",
+                "2-4",
+                1,
+                0,
+                2,
+                0
+              ]
+            },
+            {
+              "name": "Evan Mobley",
+              "values": [
+                34,
+                21,
+                8,
+                5,
+                "6-12",
+                "2-6",
+                "7-10",
+                1,
+                0,
+                0,
+                -17
+              ]
+            },
+            {
+              "name": "James Harden",
+              "values": [
+                36,
+                24,
+                5,
+                4,
+                "6-14",
+                "3-8",
+                "9-10",
+                1,
+                1,
+                4,
+                1
+              ]
+            },
+            {
+              "name": "Donovan Mitchell",
+              "values": [
+                36,
+                24,
+                3,
+                5,
+                "7-19",
+                "2-10",
+                "8-9",
+                2,
+                0,
+                1,
+                -11
+              ]
+            },
+            {
+              "name": "Sam Merrill",
+              "values": [
+                32,
+                15,
+                6,
+                3,
+                "5-11",
+                "5-10",
+                "0-0",
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "name": "Peyton Watson",
+              "values": [
+                30,
+                17,
+                5,
+                2,
+                "7-10",
+                "3-5",
+                "0-0",
+                0,
+                0,
+                1,
+                -1
+              ]
+            },
+            {
+              "name": "Craig Porter Jr.",
+              "values": [
+                18,
+                0,
+                2,
+                1,
+                "0-1",
+                "0-1",
+                "0-0",
+                1,
+                1,
+                2,
+                -7
+              ]
+            },
+            {
+              "name": "Tyrese Proctor",
+              "values": [
+                12,
+                5,
+                1,
+                0,
+                "2-3",
+                "1-2",
+                "0-0",
+                0,
+                0,
+                0,
+                -18
+              ]
+            },
+            {
+              "name": "Thomas Bryant",
+              "values": [
+                11,
+                2,
+                1,
+                0,
+                "1-4",
+                "0-2",
+                "0-0",
+                0,
+                0,
+                0,
+                -15
+              ]
+            },
+            {
+              "name": "Meleek Thomas",
+              "values": [
+                6,
+                2,
+                2,
+                0,
+                "1-3",
+                "0-1",
+                "0-0",
+                1,
+                1,
+                2,
+                -2
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            120,
+            39,
+            24,
+            "39-84",
+            "16-45",
+            "26-33",
+            7,
+            3,
+            12,
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-28-celtics-cle",
+  "date": "2026-12-28"
+}

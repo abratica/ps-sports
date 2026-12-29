@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "id": "2026-12-28-celtics-cle",
+      "team": "celtics",
+      "date": "2026-12-28",
+      "home": true,
+      "opp": "Cavaliers",
+      "oppAbbr": "CLE",
+      "bos": 134,
+      "oppScore": 120,
+      "result": "W",
+      "record": "24–8",
+      "headline": "Pritchard's seven 3s push Celtics to 12 straight",
+      "ot": false
+    },
+    {
       "id": "2026-12-27-patriots-nyj",
       "team": "patriots",
       "date": "2026-12-27",
