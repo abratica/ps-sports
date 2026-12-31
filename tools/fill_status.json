@@ -1,4 +1,11 @@
 {
-  "issue": "2026-12-30",
-  "games": {}
+  "issue": "2026-12-31",
+  "games": {
+    "celtics": {
+      "error": "scoreboard: ''"
+    },
+    "bruins": {
+      "error": "scoreboard: ''"
+    }
+  }
 }
