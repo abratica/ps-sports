@@ -1,0 +1,668 @@
+{
+  "teamKey": "bruins",
+  "headline": "Oilers' early power plays sink Bruins",
+  "home": true,
+  "boston": {
+    "abbr": "BOS",
+    "score": 1
+  },
+  "opp": {
+    "abbr": "EDM",
+    "score": 4,
+    "name": "Oilers",
+    "record": "29–9–4"
+  },
+  "result": "L",
+  "record": "21–18–1",
+  "takeaway": "Edmonton scored twice on first-period power plays and Devon Levi stopped 27 of 28 shots as the Oilers won 4–1, ending Boston's two-game win streak and leaving the Bruins three points out of a playoff spot.",
+  "videos": [
+    {
+      "id": "c7DcPhAfoy4",
+      "title": "Oilers vs. Bruins: NHL highlights",
+      "channel": "NHL",
+      "kind": "full"
+    }
+  ],
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3"
+    ],
+    "boston": [
+      1,
+      0,
+      0
+    ],
+    "opp": [
+      2,
+      0,
+      2
+    ],
+    "sections": [
+      {
+        "label": "1st period",
+        "score": "EDM 2, BOS 1",
+        "text": "Henri Jokiharju's high-sticking minor came three minutes in, and Evan Bouchard scored 19 seconds into the power play when the puck bounced off Jonathan Aspirot and over Michael DiPietro. Tanner Jeannot tipped in the tying goal at 8:05, but Justin Brazeau redirected Leon Draisaitl's pass on another power play 54 seconds later."
+      },
+      {
+        "label": "2nd period",
+        "score": "EDM 2, BOS 1",
+        "text": "Boston put 13 shots on Levi without scoring. DiPietro kept it a one-goal game with a stop on Connor McDavid's backhand when he cut in alone midway through the period."
+      },
+      {
+        "label": "3rd period",
+        "score": "Final: EDM 4, BOS 1",
+        "text": "A bad Bruins line change let Bouchard spring Colton Dach with a long pass, and Dach scored at 8:29 for a 3–1 lead. Vasily Podkolzin added an empty-netter at 17:23; Boston went 0-for-3 on the power play."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nhl/recap/_/gameId/401893032"
+      },
+      {
+        "name": "NHL.com",
+        "url": "https://www.nhl.com/bruins/news/bruins-fall-4-1-to-oilers-something-we-can-build-off-as-a-group"
+      },
+      {
+        "name": "Boston Hockey Now",
+        "url": "https://bostonhockeynow.com/2026-12-31-bruins-postgame-oilers-lapses-individual-mistakes-still-positives/"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Michael DiPietro",
+      "line": "24 SV · 27 SA · .889 SV%",
+      "note": "Made his third straight start, a first in his NHL career, and kept Boston within a goal into the third."
+    },
+    {
+      "name": "Tanner Jeannot",
+      "line": "1 G · 2 SOG · 5 HIT · 12:59 TOI",
+      "note": "Scored his third goal of the season, and his fourth line was Boston's best at 5-on-5."
+    },
+    {
+      "name": "David Pastrnak",
+      "line": "0 PTS · 5 SOG · 3 HIT · −1",
+      "note": "Led Boston in shots but couldn't solve Levi, including on three power plays."
+    }
+  ],
+  "oppLine": "Evan Bouchard had a goal and an assist, Connor McDavid had two assists to stretch his points streak to 18 games, and Devon Levi made 27 saves.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893032"
+    },
+    "boston": {
+      "name": "Bruins",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Charlie McAvoy",
+              "values": [
+                0,
+                0,
+                0,
+                "-2",
+                0,
+                0,
+                1,
+                "25:05"
+              ]
+            },
+            {
+              "name": "Mason Lohrei",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                1,
+                0,
+                "23:12"
+              ]
+            },
+            {
+              "name": "David Pastrnak",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                5,
+                3,
+                1,
+                "22:00"
+              ]
+            },
+            {
+              "name": "Pavel Zacha",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                2,
+                1,
+                1,
+                "19:15"
+              ]
+            },
+            {
+              "name": "JJ Peterka",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                3,
+                0,
+                0,
+                "17:32"
+              ]
+            },
+            {
+              "name": "Connor Clifton",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                0,
+                0,
+                1,
+                "16:47"
+              ]
+            },
+            {
+              "name": "Henri Jokiharju",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                1,
+                0,
+                "16:30"
+              ]
+            },
+            {
+              "name": "Fraser Minten",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                3,
+                2,
+                1,
+                "16:26"
+              ]
+            },
+            {
+              "name": "Jonathan Aspirot",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                3,
+                0,
+                2,
+                "16:25"
+              ]
+            },
+            {
+              "name": "Frederic Brunet",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                0,
+                0,
+                "16:07"
+              ]
+            },
+            {
+              "name": "Morgan Geekie",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                0,
+                1,
+                "15:22"
+              ]
+            },
+            {
+              "name": "Casey Mittelstadt",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                1,
+                0,
+                0,
+                "14:16"
+              ]
+            },
+            {
+              "name": "James Hagens",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                0,
+                0,
+                "14:03"
+              ]
+            },
+            {
+              "name": "Marat Khusnutdinov",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                0,
+                0,
+                "13:22"
+              ]
+            },
+            {
+              "name": "Tanner Jeannot",
+              "values": [
+                1,
+                0,
+                1,
+                "0",
+                2,
+                5,
+                0,
+                "12:59"
+              ]
+            },
+            {
+              "name": "Matthew Poitras",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                0,
+                "11:50"
+              ]
+            },
+            {
+              "name": "Ivan Ivan",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                1,
+                0,
+                0,
+                "11:41"
+              ]
+            },
+            {
+              "name": "Mark Kastelic",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                2,
+                4,
+                0,
+                "10:44"
+              ]
+            }
+          ],
+          "totals": [
+            1,
+            2,
+            3,
+            "",
+            28,
+            17,
+            8,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Michael DiPietro",
+              "values": [
+                27,
+                24,
+                ".889",
+                "59:40"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Oilers",
+      "groups": [
+        {
+          "label": "Skaters",
+          "columns": [
+            "G",
+            "A",
+            "PTS",
+            "+/-",
+            "SOG",
+            "HIT",
+            "BLK",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Evan Bouchard",
+              "values": [
+                1,
+                1,
+                2,
+                "1",
+                5,
+                0,
+                2,
+                "26:09"
+              ]
+            },
+            {
+              "name": "Ryan Shea",
+              "values": [
+                0,
+                1,
+                1,
+                "0",
+                2,
+                0,
+                1,
+                "25:16"
+              ]
+            },
+            {
+              "name": "Connor McDavid",
+              "values": [
+                0,
+                2,
+                2,
+                "1",
+                4,
+                0,
+                0,
+                "22:44"
+              ]
+            },
+            {
+              "name": "Mattias Ekholm",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                3,
+                1,
+                0,
+                "22:39"
+              ]
+            },
+            {
+              "name": "Connor Murphy",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                0,
+                1,
+                0,
+                "21:54"
+              ]
+            },
+            {
+              "name": "Leon Draisaitl",
+              "values": [
+                0,
+                1,
+                1,
+                "1",
+                4,
+                0,
+                1,
+                "21:25"
+              ]
+            },
+            {
+              "name": "Kasperi Kapanen",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                3,
+                1,
+                1,
+                "17:52"
+              ]
+            },
+            {
+              "name": "Ryan Nugent-Hopkins",
+              "values": [
+                0,
+                2,
+                2,
+                "1",
+                0,
+                1,
+                0,
+                "17:37"
+              ]
+            },
+            {
+              "name": "Vasily Podkolzin",
+              "values": [
+                1,
+                0,
+                1,
+                "2",
+                2,
+                3,
+                1,
+                "16:27"
+              ]
+            },
+            {
+              "name": "Colton Dach",
+              "values": [
+                1,
+                0,
+                1,
+                "1",
+                1,
+                6,
+                2,
+                "14:07"
+              ]
+            },
+            {
+              "name": "Mathieu Joseph",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                0,
+                0,
+                "14:07"
+              ]
+            },
+            {
+              "name": "Alex Formenton",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                1,
+                4,
+                3,
+                "13:41"
+              ]
+            },
+            {
+              "name": "Jason Dickinson",
+              "values": [
+                0,
+                0,
+                0,
+                "0",
+                0,
+                3,
+                0,
+                "13:06"
+              ]
+            },
+            {
+              "name": "Jake Walman",
+              "values": [
+                0,
+                0,
+                0,
+                "1",
+                0,
+                0,
+                0,
+                "11:28"
+              ]
+            },
+            {
+              "name": "Justin Brazeau",
+              "values": [
+                1,
+                0,
+                1,
+                "-1",
+                3,
+                1,
+                2,
+                "8:45"
+              ]
+            },
+            {
+              "name": "Joshua Brown",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                1,
+                2,
+                "8:42"
+              ]
+            },
+            {
+              "name": "Owen Michaels",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                0,
+                0,
+                "8:06"
+              ]
+            },
+            {
+              "name": "Matt Savoie",
+              "values": [
+                0,
+                0,
+                0,
+                "-1",
+                0,
+                0,
+                0,
+                "7:55"
+              ]
+            }
+          ],
+          "totals": [
+            4,
+            8,
+            12,
+            "",
+            28,
+            22,
+            15,
+            ""
+          ]
+        },
+        {
+          "label": "Goalies",
+          "columns": [
+            "SA",
+            "SV",
+            "SV%",
+            "TOI"
+          ],
+          "rows": [
+            {
+              "name": "Devon Levi",
+              "values": [
+                28,
+                27,
+                ".964",
+                "60:00"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2026-12-30-bruins-edm",
+  "date": "2026-12-30"
+}
