@@ -1,0 +1,558 @@
+{
+  "teamKey": "celtics",
+  "headline": "George's perfect half keeps the streak rolling at 14",
+  "home": false,
+  "boston": {
+    "abbr": "BOS",
+    "score": 121
+  },
+  "opp": {
+    "abbr": "UTA",
+    "score": 107,
+    "name": "Jazz",
+    "record": "9–26"
+  },
+  "result": "W",
+  "record": "26–8",
+  "takeaway": "Paul George made all seven of his first-half shots on the way to 33 points, and the Celtics, resting Jayson Tatum, pulled away from Utah for a 14th straight win and their sixth in a row on the road.",
+  "report": {
+    "periods": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "boston": [
+      35,
+      39,
+      23,
+      24
+    ],
+    "opp": [
+      28,
+      36,
+      24,
+      19
+    ],
+    "sections": [
+      {
+        "label": "1st quarter",
+        "score": "BOS 35, UTA 28",
+        "text": "Jordan Walsh hit two early threes, and Paul George's three made it 19–9 and forced a Utah timeout. Mo Bamba's two dunks tied it 22–22, but Luka Garza's three and a George three just before the buzzer sent Boston up 35–28."
+      },
+      {
+        "label": "2nd quarter",
+        "score": "BOS 74, UTA 64",
+        "text": "Cam Thomas hit a three and a jumper to put Utah ahead 44–41, and the lead changed hands until Svi Mykhailiuk's three made it 55–54 Jazz with 3:30 left. Boston closed the half on a 20–9 run, with Derrick White scoring 11 and George finishing the half with 25 points on 7-of-7 shooting. Jaren Jackson Jr. and Neemias Queta each drew a technical after a scuffle in the quarter."
+      },
+      {
+        "label": "3rd quarter",
+        "score": "BOS 97, UTA 88",
+        "text": "Utah kept it within single digits and got to 92–88 on Mykhailiuk's jumper with 2:24 left. Chris Cenac Jr.'s alley-oop dunk and White's three-point play gave Boston a 97–88 lead after three."
+      },
+      {
+        "label": "4th quarter",
+        "score": "Final: BOS 121, UTA 107",
+        "text": "After a Thomas jumper, Boston scored 12 straight, five from Cenac, capped by White's three for a 109–90 lead with 9:14 left. The Jazz got within 113–103, but White and Payton Pritchard answered with threes. George left in the quarter after falling on his left elbow and didn't return."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AP (ESPN)",
+        "url": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight"
+      },
+      {
+        "name": "ESPN play-by-play",
+        "url": "https://www.espn.com/nba/playbyplay/_/gameId/401910240"
+      },
+      {
+        "name": "NBC Sports",
+        "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-02/paul-george-elbow-scores-33-leaves-during-4th"
+      }
+    ]
+  },
+  "performers": [
+    {
+      "name": "Paul George",
+      "line": "33 PTS · 10-16 FG · 4-9 3PT · 9-10 FT · 8 REB · 4 AST",
+      "note": "Scored 25 in the first half without a miss, the first Celtic since at least 1997 to do it on 100% shooting; left late after hitting his elbow."
+    },
+    {
+      "name": "Derrick White",
+      "line": "28 PTS · 9 REB · 7 AST · 9-20 FG · 7-7 FT",
+      "note": "Scored 11 in the 20–9 run that closed the first half and hit the three that capped the fourth-quarter 12–0 burst."
+    },
+    {
+      "name": "Chris Cenac Jr.",
+      "line": "7 PTS · 3-3 FG · 4 REB · 2 STL · 15 MIN",
+      "note": "Scored five straight points to start the fourth-quarter run that put it away."
+    }
+  ],
+  "oppLine": "Cam Thomas scored 17 off the bench; Svi Mykhailiuk (4-of-10 from three) and Keyonte George had 14 each, and Lauri Markkanen went 4-of-13 for 12.",
+  "box": {
+    "source": {
+      "name": "ESPN",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910240"
+    },
+    "boston": {
+      "name": "Celtics",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Paul George",
+              "values": [
+                35,
+                33,
+                8,
+                4,
+                "10-16",
+                "4-9",
+                "9-10",
+                1,
+                0,
+                2,
+                "+21"
+              ]
+            },
+            {
+              "name": "Neemias Queta",
+              "values": [
+                19,
+                4,
+                5,
+                1,
+                "1-5",
+                "0-3",
+                "2-2",
+                1,
+                2,
+                1,
+                "+9"
+              ]
+            },
+            {
+              "name": "Derrick White",
+              "values": [
+                37,
+                28,
+                9,
+                7,
+                "9-20",
+                "3-9",
+                "7-7",
+                1,
+                1,
+                4,
+                "+16"
+              ]
+            },
+            {
+              "name": "Baylor Scheierman",
+              "values": [
+                31,
+                4,
+                5,
+                3,
+                "1-4",
+                "0-2",
+                "2-2",
+                0,
+                0,
+                2,
+                "+9"
+              ]
+            },
+            {
+              "name": "Jordan Walsh",
+              "values": [
+                17,
+                12,
+                3,
+                0,
+                "5-9",
+                "2-4",
+                "0-0",
+                0,
+                0,
+                0,
+                "+14"
+              ]
+            },
+            {
+              "name": "Payton Pritchard",
+              "values": [
+                31,
+                10,
+                4,
+                6,
+                "4-11",
+                "2-7",
+                "0-0",
+                0,
+                1,
+                2,
+                "-2"
+              ]
+            },
+            {
+              "name": "Sam Hauser",
+              "values": [
+                24,
+                0,
+                1,
+                3,
+                "0-6",
+                "0-5",
+                "0-0",
+                0,
+                0,
+                0,
+                "+12"
+              ]
+            },
+            {
+              "name": "Chris Cenac Jr.",
+              "values": [
+                15,
+                7,
+                4,
+                2,
+                "3-3",
+                "1-1",
+                "0-0",
+                2,
+                1,
+                0,
+                "+4"
+              ]
+            },
+            {
+              "name": "Luka Garza",
+              "values": [
+                14,
+                11,
+                4,
+                2,
+                "4-6",
+                "2-4",
+                "1-2",
+                0,
+                0,
+                0,
+                "+1"
+              ]
+            },
+            {
+              "name": "Hugo Gonzalez",
+              "values": [
+                12,
+                7,
+                3,
+                0,
+                "3-5",
+                "1-3",
+                "0-1",
+                0,
+                0,
+                1,
+                "-5"
+              ]
+            },
+            {
+              "name": "Ron Harper Jr.",
+              "values": [
+                5,
+                5,
+                0,
+                0,
+                "2-2",
+                "1-1",
+                "0-0",
+                0,
+                0,
+                0,
+                "-9"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            121,
+            46,
+            28,
+            "42-87",
+            "16-48",
+            "21-24",
+            5,
+            5,
+            12,
+            ""
+          ]
+        }
+      ]
+    },
+    "opp": {
+      "name": "Jazz",
+      "groups": [
+        {
+          "label": "",
+          "columns": [
+            "MIN",
+            "PTS",
+            "REB",
+            "AST",
+            "FG",
+            "3PT",
+            "FT",
+            "STL",
+            "BLK",
+            "TO",
+            "+/-"
+          ],
+          "starters": 5,
+          "rows": [
+            {
+              "name": "Lauri Markkanen",
+              "values": [
+                34,
+                12,
+                2,
+                2,
+                "4-13",
+                "3-11",
+                "1-1",
+                1,
+                0,
+                1,
+                "-13"
+              ]
+            },
+            {
+              "name": "Jaren Jackson Jr.",
+              "values": [
+                20,
+                10,
+                1,
+                2,
+                "2-7",
+                "0-1",
+                "6-7",
+                1,
+                1,
+                1,
+                "-9"
+              ]
+            },
+            {
+              "name": "Svi Mykhailiuk",
+              "values": [
+                29,
+                14,
+                4,
+                4,
+                "4-12",
+                "4-10",
+                "2-2",
+                1,
+                0,
+                2,
+                "-15"
+              ]
+            },
+            {
+              "name": "Josh Okogie",
+              "values": [
+                21,
+                8,
+                4,
+                3,
+                "2-5",
+                "2-3",
+                "2-2",
+                2,
+                0,
+                1,
+                "-10"
+              ]
+            },
+            {
+              "name": "Keyonte George",
+              "values": [
+                28,
+                14,
+                3,
+                5,
+                "4-12",
+                "3-9",
+                "3-3",
+                0,
+                0,
+                1,
+                "-23"
+              ]
+            },
+            {
+              "name": "Brice Sensabaugh",
+              "values": [
+                27,
+                9,
+                6,
+                3,
+                "4-9",
+                "1-4",
+                "0-0",
+                1,
+                0,
+                1,
+                "-3"
+              ]
+            },
+            {
+              "name": "Mo Bamba",
+              "values": [
+                25,
+                10,
+                9,
+                1,
+                "4-7",
+                "0-1",
+                "2-2",
+                0,
+                1,
+                1,
+                "-12"
+              ]
+            },
+            {
+              "name": "Cam Thomas",
+              "values": [
+                23,
+                17,
+                5,
+                3,
+                "7-13",
+                "1-3",
+                "2-2",
+                1,
+                1,
+                1,
+                "0"
+              ]
+            },
+            {
+              "name": "Isaiah Collier",
+              "values": [
+                18,
+                6,
+                1,
+                6,
+                "2-5",
+                "1-2",
+                "1-2",
+                2,
+                0,
+                1,
+                "+7"
+              ]
+            },
+            {
+              "name": "Kyle Filipowski",
+              "values": [
+                10,
+                5,
+                3,
+                0,
+                "2-2",
+                "1-1",
+                "0-0",
+                0,
+                0,
+                1,
+                "+2"
+              ]
+            },
+            {
+              "name": "Harrison Ingram",
+              "values": [
+                2,
+                0,
+                0,
+                0,
+                "0-0",
+                "0-0",
+                "0-0",
+                0,
+                0,
+                0,
+                "+2"
+              ]
+            },
+            {
+              "name": "Jonas Aidoo",
+              "values": [
+                2,
+                2,
+                0,
+                0,
+                "1-1",
+                "0-0",
+                "0-0",
+                0,
+                0,
+                0,
+                "+2"
+              ]
+            },
+            {
+              "name": "Chucky Hepburn",
+              "values": [
+                2,
+                0,
+                0,
+                0,
+                "0-0",
+                "0-0",
+                "0-0",
+                0,
+                0,
+                0,
+                "+2"
+              ]
+            }
+          ],
+          "totals": [
+            "",
+            107,
+            38,
+            29,
+            "36-86",
+            "16-45",
+            "19-21",
+            9,
+            3,
+            11,
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  "id": "2027-01-01-celtics-uta",
+  "date": "2027-01-01"
+}
